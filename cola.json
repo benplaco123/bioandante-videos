@@ -12,18 +12,6 @@
   "portada": "cucharilla-plastico-cerebro-portada.jpg"
  },
  {
-  "nombre": "crispr-explicado",
-  "hora": "2026-11-29T20:36:00+01:00",
-  "video": "crispr-explicado.mp4",
-  "texto": "CRISPR, explicado: unas tijeras que leen el ADN ✂️🧬\n\nLas bacterias guardan un trocito de cada virus que las ataca, como un álbum de fotos de enemigos. Si el virus vuelve, la proteína Cas9 lleva esa «foto», encuentra el ADN que coincide letra a letra y lo corta. Lo descubrió un español, Francis Mojica, estudiando microbios de las salinas de Santa Pola (Alicante).\n\nSi cambias la foto, Cas9 corta el gen que tú elijas. Así se apagan genes para saber qué hacen, se tratan enfermedades y, con las versiones nuevas, se corrige una letra mal escrita sin cortar. Ya hay un tratamiento aprobado en Europa, para la anemia falciforme.\n\nFuentes:\n· Mojica et al., J Mol Evol 2005 · doi 10.1007/s00239-004-0046-3\n· Jinek et al., Science 2012 · doi 10.1126/science.1225829\n· Komor et al., Nature 2016 · doi 10.1038/nature17946\n· Frangoul et al., NEJM 2024 · doi 10.1056/NEJMoa2309676\n\nInformación divulgativa: no sustituye la consulta con tu médico.\n\nSígueme para más ciencia explicada fácil 🧪\n\n#CRISPR #ciencia #divulgacion #biologia #genetica #ADN #ciencianoesaburrida #FrancisMojica #edicióngenética",
-  "titulo": "CRISPR, explicado: unas tijeras que leen el ADN ✂️🧬",
-  "instagram": true,
-  "facebook": true,
-  "youtube": true,
-  "prueba": false,
-  "portada": "crispr-explicado-portada.jpg"
- },
- {
   "nombre": "edicion-embriones",
   "hora": "2026-11-30T20:36:00+01:00",
   "video": "edicion-embriones.mp4",
