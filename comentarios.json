@@ -1,6 +1,30 @@
 [
  {
   "red": "instagram",
+  "id": "18131965174877669",
+  "quien": "bluestallion_",
+  "texto": "Además de que muchos africanos trabajan más que él, no sé quién es él para decir que no son españoles.",
+  "hora": "2026-11-30T10:59:03+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18159818767526281",
+  "quien": "shade_persia",
+  "texto": "En países tan involucionados como Canadá para tener la residencia no puedes tener enfermedades que supongan un coste alto al contribuyente canadiense. Por tanto nadie irregular",
+  "hora": "2026-11-30T10:57:17+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18211631860370636",
   "quien": "omar_rf95",
   "texto": null,
@@ -346,6 +370,10 @@
    {
     "quien": "bio.andante",
     "texto": "@emedehector con cualquier cosa que compren aquí contribuyen con el IVA"
+   },
+   {
+    "quien": "emedehector",
+    "texto": "@bio.andante no al mismo nivel que el resto de ciudadanos. Una compra puntual no es sinónimo de una contribución cívica a la generación y disfrute de recursos"
    }
   ],
   "respondido": true,
