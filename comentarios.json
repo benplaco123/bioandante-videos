@@ -1,6 +1,66 @@
 [
  {
   "red": "instagram",
+  "id": "17920806366515476",
+  "quien": "lidialles",
+  "texto": "Hay que leerse un libro",
+  "hora": "2026-11-30T15:25:01+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "17996519160114468",
+  "quien": "juani9275",
+  "texto": "De verdad ha dicho eso??? Este hombre entiende de algo???",
+  "hora": "2026-11-30T15:11:50+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "17884260702546184",
+  "quien": "anitadiazescriche",
+  "texto": "Abascal no tiene capacidad de entender eso",
+  "hora": "2026-11-30T15:09:33+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18121243523056762",
+  "quien": "annatorrexano",
+  "texto": "Nos quieren ver abajo pero ellos no sabes que es de ahí de donde venimos …….!!!!",
+  "hora": "2026-11-30T15:07:33+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18109055054334140",
+  "quien": "antonio7621736",
+  "texto": "No entra sale por donde ha entrado y chimpum",
+  "hora": "2026-11-30T15:06:32+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18145697686725572",
   "quien": "nhoajt",
   "texto": "Mejor!!! Dejarle que sea nacional y veremos que es lo que pasa con el gasto nacional… si es que cuando no se sabe… solo se dicen tonterías. Pero que no se preocupe nadie que lo mismo con el gran recorte no llega ni para los nacionales! 🔥",
@@ -18,8 +78,17 @@
   "texto": "Siento mucho el disgusto progres!",
   "hora": "2026-11-30T14:54:26+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@__sucede_ más lo sentiremos nosotros cuando te toque pagarte una prueba en un hospital de tu bolsillo para que hagan negocio los colegas de esta gentuza, dueños de las privadas"
+   },
+   {
+    "quien": "__sucede_",
+    "texto": "@bio.andante Déjate de cuentos,  eso se lo cuentas a los niños o a los cuatro limitados que te siguen, ok?"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -42,8 +111,13 @@
   "texto": "@d.abreuc3 Afortunadamente van a gobernar, JAJAJAJAJA",
   "hora": "2026-11-30T14:45:18+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@angelinapetit44 cuando te toque a ti pagarte las pruebas también nos reiremos todos"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -339,6 +413,10 @@
    {
     "quien": "bio.andante",
     "texto": "@rachguemes cualquier cosa que compren aquí lleva IVA por lo que impuestos sí que pagan que van a financiar la sanidad también"
+   },
+   {
+    "quien": "rachguemes",
+    "texto": "@bio.andante y? Eso se da por hecho, faltaría más que no pagaran el IVA de lo que consuman. Aparte de pagar el IVA hay que cotizar"
    }
   ],
   "respondido": true,
@@ -10830,6 +10908,10 @@
    {
     "quien": "elinstagrz",
     "texto": "@asociacionavanzamedica un dato que a lo mejor te gusta: la mayoría de inmigrantes irregulares entran por Aeropuertos, el de Madrid sobre todo, un 60%. No veo a los de Vox, si consideran que ese es el problema real manifestando por fuera del Aeropuerto. Es así porque no aportan ni un dato, ni en economía (puro Populismo), ni en tema de inmigración (puro racismo). Yo soy de Canarias, no veo las salas de espera llenas de personas de color negro (que vienen en edad de trabajar ), si veo blancos Belgas, ingleses, etc ... jubilados haciendo un uso desmedido de la Sanidad y de los Servicios sociales"
+   },
+   {
+    "quien": "theviolentenderness",
+    "texto": "@asociacionavanzamedica no lo hicieron los otros, lo van a hacer estos…ahora veremos como defiende vox a los médicos 🤣"
    }
   ],
   "respondido": true,
@@ -11337,6 +11419,10 @@
    {
     "quien": "h.ribera",
     "texto": "@guijora Callate 🦊"
+   },
+   {
+    "quien": "__sucede_",
+    "texto": "@retaqueras Por ser mujer, y por definición. 😂"
    }
   ],
   "respondido": true,
@@ -11658,6 +11744,10 @@
    {
     "quien": "dieguilluuuu",
     "texto": "@alexandra_hdez_makeupstudio había mucho asintomático"
+   },
+   {
+    "quien": "antonio7621736",
+    "texto": "@dieguilluuuu y las chinches"
    }
   ],
   "respondido": true,
