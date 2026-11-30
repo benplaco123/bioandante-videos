@@ -1,6 +1,66 @@
 [
  {
   "red": "instagram",
+  "id": "18067054460795480",
+  "quien": "m95_inst",
+  "texto": "Cómo que trabajadores? No sabe con qué se financia la sanidad? Se aplaude una ignorancia supina…",
+  "hora": "2026-11-30T09:03:28+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18075388364498287",
+  "quien": "brittanybanes",
+  "texto": "Aún recuerdo el caso de una chica latina que en esos años falleció de una simple gripe por no poder permitirse pagar un médico privado. Esto es un atraso. Para todos.",
+  "hora": "2026-11-30T08:57:29+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "17996779248063628",
+  "quien": "monkeybark",
+  "texto": "k",
+  "hora": "2026-11-30T08:55:03+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18125235070941819",
+  "quien": "siomara_morales",
+  "texto": "Pero es que a ese nivel este no llega ni de coñaaa ... El no ha pensado ni la mitad de lo que dice",
+  "hora": "2026-11-30T08:53:25+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18080942099462977",
+  "quien": "lauriss.aru",
+  "texto": "Osea los que vivimos y cotizamos y además pagamos impuestos en españa, tenemos que pagar la sanidad de los que vienen de fuera??? Pero de verdad lo veis normal?. Lo que abascal dijo, es que, una cosa es que a una persona le de un infarto o tenga una urgencia grave. Se le atiende sea quien sea y venga de donde venga. Pero, lo que no es normal, es que estemos pagando los tratamientos de todo Marruecos. Porque eso tiene un coste, y ese coste lo estanos pagando los españoles con impuestos cada vez mas elevados. Y eso, no es ser ni racista ni fascista, es no querer vivir y trabajar para otros. Y en ningún momento se ha dicho que se vaya a privatizar la sanidad. Lo que se ha explicado es que no puede venir todo el que quiera de fuera a tirar de nuestros servicios y no aportar nada . De hecho, en paises como Australia y Japón, no se permite la entrada de extranjeros ( pasados 3 meses), sin que tegan visado de estudiante,de matrimonio o de trabajo. Y oh que casualidad! Están entre los paisen con menor índice de criminalidad a nivel mundial",
+  "hora": "2026-11-30T08:53:06+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18141725317648002",
   "quien": "santicodinach",
   "texto": "No te esfuerces. No lo van a oir. Tienen una bandera metida en las orejas",
@@ -42,8 +102,13 @@
   "texto": "Es justicia social y civismo contribuir antes de recibir",
   "hora": "2026-11-30T08:15:43+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@emedehector con cualquier cosa que compren aquí contribuyen con el IVA"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
