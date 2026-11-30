@@ -1,13 +1,50 @@
 [
  {
   "red": "instagram",
+  "id": "18148947091580038",
+  "quien": "victoria_fedz",
+  "texto": "Para toda África dice 🤣 esto es lo más racista que veremos hoy, está claro que a este señor los únicos inmigrantes/(Migrantes) que le molestan son los de África. Los blancos cristianos todos bienvenidos ! Andaaaaaaaa😢😂😂😂 se le ve el plumero !",
+  "hora": "2026-11-30T14:19:30+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18098556011399032",
+  "quien": "saideta17",
+  "texto": "Uhmmm si no entran ilegales sin control no pasa eso.... 😂 muchas de esas enfermedades no existían en españa ya... si existen es porque no hay un control, antes de dejar entrar a nadie debe pasar una cuarentena... pensar es gratis hazlo",
+  "hora": "2026-11-30T14:15:00+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "17981934125932391",
   "quien": "fro_ntman7",
   "texto": "Pues fácil , los inmigrantes no nacionales enfermos se les envía a su país y q les atiendan allí. Aquí solo inmigrantes q trabajen y aporten , no que cuesten dinero.",
   "hora": "2026-11-30T13:56:33+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@fro_ntman7 si compran cosas aquí pagan IVA y por tanto parte del coste"
+   },
+   {
+    "quien": "fro_ntman7",
+    "texto": "@bio.andante si ese IVA proviene de las cosas que compran con dinero de ayudas … lo mismo da, no entra dinero nuevo , si no que están consumiendo una sanidad  q ellos han pagado en parte con nuestro dinero. No es suficiente ."
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "@fro_ntman7 tranquilo que fachascal ya os va a solucionar la vida a todos ya veréis 😂😂😂😂😂"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -198,8 +235,13 @@
   "texto": "Medicina para todos sí, pero si no eres español y no cotizas en España lo pagas. Si no te gusta: puerta",
   "hora": "2026-11-30T12:05:55+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@rachguemes cualquier cosa que compren aquí lleva IVA por lo que impuestos sí que pagan que van a financiar la sanidad también"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -920,7 +962,12 @@
   "texto": "Para toda Africa no, pero para todo EEUU si",
   "hora": "2026-11-30T06:44:23+0000",
   "oculto": false,
-  "respuestas": [],
+  "respuestas": [
+   {
+    "quien": "sebax07_6",
+    "texto": "@eddie_foddie mejor dicho para toda israel"
+   }
+  ],
   "respondido": false,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
@@ -6072,6 +6119,18 @@
    {
     "quien": "eduardobarradas21",
     "texto": "@natural_selection19  y sigues 16 cuentas? Ok ok cuenta Fake😂"
+   },
+   {
+    "quien": "victoria_fedz",
+    "texto": "@natural_selection19 👏👏👏"
+   },
+   {
+    "quien": "natural_selection19",
+    "texto": "@victoria_fedz🙏👏"
+   },
+   {
+    "quien": "natural_selection19",
+    "texto": "@eduardobarradas21 sigo a la cuenta de mi esposa, de algunos familiares de ella y algunos amigos. No entiendo tu obsesión por las redes sociales, eres viejo ya"
    }
   ],
   "respondido": true,
@@ -7746,6 +7805,10 @@
    {
     "quien": "ginesu.93",
     "texto": "@bio.andante infórmate bien"
+   },
+   {
+    "quien": "sebax07_6",
+    "texto": "Haber iluminado, informanos tu si tanto sabes"
    }
   ],
   "respondido": true,
@@ -11458,6 +11521,10 @@
    {
     "quien": "david_parfer",
     "texto": "@dieguilluuuu el fascismo de izquierdas, claro está"
+   },
+   {
+    "quien": "c.ti.cmp01_",
+    "texto": "@dieguilluuuu me gustaría saber xq no estás a favor de esto...cuando resulta que tú estás pagando todos los meses y te dan cita para dentro de 2 años.... Lo siento, pero deberían de tener sanidad pública los que la financien..."
    }
   ],
   "respondido": true,
