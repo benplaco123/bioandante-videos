@@ -1,6 +1,18 @@
 [
  {
   "red": "instagram",
+  "id": "18129394162931127",
+  "quien": "marbenq2",
+  "texto": "Lo dirás por lo que has contribuido tú",
+  "hora": "2026-12-01T18:31:51+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18133820977836137",
   "quien": "manuelro928",
   "texto": "Para eso freijo dice que solo pasarán las urgencias",
@@ -2057,6 +2069,10 @@
    {
     "quien": "ainhoa_llc02",
     "texto": "@franlavapies España no es el único país del mundo en el cual está implantado el modelo sanitario Beveridge, también lo está en Reino Unido, Suecia, Noruega, Dinamarca, Portugal…"
+   },
+   {
+    "quien": "d_alvarrider",
+    "texto": "@franlavapies literalmente no ha hecho nada de lo que has dicho, y es difícil con la novela que has puesto, no ha dicho nada de tu postura ni de tu ideología, ha respondido directamente a lo que le has preguntado"
    }
   ],
   "respondido": true,
@@ -3958,6 +3974,10 @@
    {
     "quien": "d_alvarrider",
     "texto": "@lauriss.aru pero tú te has visto el vídeo? Vale, que el inmigrante ilegal no vaya a que lo traten, y entonces contagie a 10 españoles, eso te parece mejor???"
+   },
+   {
+    "quien": "lauriss.aru",
+    "texto": "@d_alvarrider lo que me parece mejor es que deje de entrar tanta gente a vivir del esfuerzo de otros. Así no tendríamos ningún problema ni de contagios ni nada. Ahora, si se les sigue atendiendo, pues barra libre"
    }
   ],
   "respondido": true,
@@ -10208,6 +10228,14 @@
    {
     "quien": "lavieavecyalal",
     "texto": "No te vayas a poner malo y que te tenga que atender el eh, luego en el hospital cuando estés malito no le vayas a decir que no eres médico 😂😂"
+   },
+   {
+    "quien": "juanpichaco",
+    "texto": "@lavieavecyalal no problem. Mi tarjeta me da para eso y más...tenemos estudios."
+   },
+   {
+    "quien": "natural_selection19",
+    "texto": "A mí como médico no me da ni para una artroscopia de rodilla, así que o usted no sabe de precios o los médicos somos muy pobres (hablo de 15-20k)"
    }
   ],
   "respondido": true,
@@ -12067,40 +12095,6 @@
    {
     "quien": "bio.andante",
     "texto": "Si te ha gustado, compártelo y sígueme para más 🔁🙏🏻"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "17912799681657010",
-  "quien": "maria_abraxas",
-  "texto": "Sobre todo la sanidad pagada por ti que no has trabajado en la vida.\nLos que sí lo hemos hecho decimos. con nuestro voto, qué tipo de sanidad queremos.\nNos vemos en las urnas",
-  "hora": "2026-11-23T14:53:36+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "Si te ha gustado, compártelo y sígueme para más 🔁😊"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18654527347037583",
-  "quien": "diario.de.una.acogida",
-  "texto": "Todos a votar!!!!!",
-  "hora": "2026-11-23T14:49:21+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "Si te ha gustado, ¡compártelo y sígueme para más! 🔁"
    }
   ],
   "respondido": true,
