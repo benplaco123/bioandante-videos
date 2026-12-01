@@ -86,5 +86,17 @@
   "youtube": true,
   "prueba": false,
   "portada": "giredestrant-portada.jpg"
+ },
+ {
+  "nombre": "pastilla-mosquito",
+  "hora": "2026-12-07T20:36:00+01:00",
+  "video": "pastilla-mosquito.mp4",
+  "texto": "Tu insulina no funciona en pastilla. Un mosquito acaba de multiplicarla por 16 🦟💊\n\nLa insulina es una proteína grande y el intestino casi no la deja pasar: por eso quien tiene diabetes se la inyecta. Un equipo se fijó en los mosquitos, que al picar vibran la trompa unas 10–15 veces por segundo para entrar casi sin resistencia.\n\n📄 Lo que hicieron, figura a figura:\n1️⃣ Una pastilla blanda dentro de una cápsula normal: se abre en el intestino, un imán la guía, se pega a la pared y un aparato que se lleva puesto la hace vibrar desde fuera (sin pilas dentro del cuerpo).\n2️⃣ En intestino de cerdo, con vibración pasó ~12 veces más insulina.\n3️⃣ En conejos con diabetes tipo 1, la insulina se absorbió ~16 veces más que tragada sin más (biodisponibilidad relativa ~16 %), y el azúcar bajó durante 8 horas casi como con una inyección.\n4️⃣ No se vieron daños en el intestino ni en otros órganos, y la pastilla salió sola en ~23 horas.\n\n⚠️ Lo que NO dice: son conejos, no personas. La dosis por boca fue 8 veces la de la inyección, porque aún se pierde la mayor parte. Hay que localizar la pastilla con rayos X y llevar un aparato externo.\n\n📚 Fuente: Zhang C, Zhao G, Lyu Y, et al. «Mosquito-inspired gentle vibration enhances oral absorption of macromolecular drugs at the mucoadhesive interface». Science Advances, 27 nov 2026. doi:10.1126/sciadv.aej8962\n🖼️ Figuras: Zhang et al., Science Advances 2026, licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/), vía PubMed Central (PMC13814103).\n\nInformación divulgativa: no sustituye la consulta con tu médico.\n\n¿Te tomarías una pastilla que vibra dentro de ti para no pincharte? 👇\n\n#diabetes #insulina #ciencia #divulgacion #biomedicina #paper #mosquito #farmacologia",
+  "titulo": "Insulina en pastilla ×16 gracias a un mosquito 🦟💊",
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "portada": "pastilla-mosquito-portada.jpg"
  }
 ]
