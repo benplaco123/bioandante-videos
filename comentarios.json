@@ -1,6 +1,30 @@
 [
  {
   "red": "instagram",
+  "id": "18130807048883613",
+  "quien": "tormalinaverde",
+  "texto": "Meningitis",
+  "hora": "2026-12-01T05:52:05+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "17948450670384972",
+  "quien": "saraymedina81",
+  "texto": "Prefiero pagar sanidad a cualquiera que el bono térmico a un tío que tiene un chalet de 1 millón de euros. No sé, llámame loca.",
+  "hora": "2026-12-01T05:42:45+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18459041800125610",
   "quien": "guernat",
   "texto": "👏👏👏",
@@ -18,8 +42,13 @@
   "texto": "Si CONTROLAS FRONTERAS, quien esté en España estará cubierto por la SSocial y/o por su seguro privado. No le veo fallas.",
   "hora": "2026-12-01T01:58:27+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@frajper ahora que van a gobernar Fachascal y Atonop At lo tienen fácil y 0 exusas para que todo vaya como la seda en este país que además gobiernan mayoría comunidades. A ver que excusa buscamos ahora"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -12380,40 +12409,6 @@
    {
     "quien": "bio.andante",
     "texto": "Si te ha gustado, compártelo y sígueme para más 🔁🙏🏻"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18133491478869698",
-  "quien": "belen_fisio",
-  "texto": "Por eso el 29N hay que votar a la izquierda para que señores con Fachascal no nos gobiernen.",
-  "hora": "2026-11-23T06:28:39+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "Si te ha gustado, compártelo y sígueme para más 🔁😊"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18030169331864623",
-  "quien": "luismarin622020",
-  "texto": "Es corto",
-  "hora": "2026-11-23T06:17:18+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@luismarin622020 😅 sígueme que yo voy con datos largos"
    }
   ],
   "respondido": true,
