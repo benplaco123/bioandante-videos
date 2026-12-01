@@ -1,6 +1,30 @@
 [
  {
   "red": "instagram",
+  "id": "17911102629605936",
+  "quien": "soyunhadaytuno",
+  "texto": "Este señor sabe tanto como su amiga de Huesca",
+  "hora": "2026-12-01T16:51:41+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "17922824694532150",
+  "quien": "albert_agr_210",
+  "texto": "Habría que hacer justicia como en la revolución de octubre",
+  "hora": "2026-12-01T16:34:33+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "«El pecho lo he perdido yo.» 2.317 mujeres no recibieron la llamada a ",
+  "enlace": "https://www.instagram.com/reel/DgaUXpsAfDo/"
+ },
+ {
+  "red": "instagram",
   "id": "18068112605632275",
   "quien": "daksinho",
   "texto": "@tcristinaaaa el tío este ha borrado los comentarios, que sepas que los turistas tienen un control distinto a los ilegales, y si tienes capacidad de hacer turismo seguramente tendrás una salud medianamente normal, así que no estás siendo honesta contigo misma. Lo triste es que la cura es muy sencilla pero no quieres verla",
@@ -3553,6 +3577,10 @@
    {
     "quien": "bio.andante",
     "texto": "@swapmuah_ 😅 yo me quedo con los datos. sígueme que sigo"
+   },
+   {
+    "quien": "daksinho",
+    "texto": "@swapmuah_ tu parece que no entiendes que los extranjeros saturan la vida a los españoles. No son ingenieros y doctores, viene inmigración de poca calidad, nos reemplazan en los trabajos de fácil acceso porque aceptan salarios y condiciones peores, mandan dinero a su país y vienen más. Imagina una españa con 20 millones de personas menos, sería una gozada"
    }
   ],
   "respondido": true,
@@ -12036,23 +12064,6 @@
    {
     "quien": "bio.andante",
     "texto": "@j_reyes_neo 😅 mejor datos que insultos, sígueme que subo más"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18119785405832641",
-  "quien": "amadoramerigo",
-  "texto": "Ahora lo llamaremos el dientes Pantojo,se pasa el dia enseñando que se ha puesto fundas.Con que dinero?",
-  "hora": "2026-11-23T14:10:52+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@amadoramerigo 😂 yo me quedo con los datos. sígueme que traigo más"
    }
   ],
   "respondido": true,
