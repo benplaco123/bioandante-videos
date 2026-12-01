@@ -1,6 +1,30 @@
 [
  {
   "red": "instagram",
+  "id": "18082521221399141",
+  "quien": "carla_presti",
+  "texto": "Bestia",
+  "hora": "2026-12-01T17:17:44+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18140871040727791",
+  "quien": "carlosjoaquim8344",
+  "texto": "Morreremos todo com a extrema direita  isso é certo.",
+  "hora": "2026-12-01T16:59:36+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "17911102629605936",
   "quien": "soyunhadaytuno",
   "texto": "Este señor sabe tanto como su amiga de Huesca",
@@ -18,8 +42,17 @@
   "texto": "Habría que hacer justicia como en la revolución de octubre",
   "hora": "2026-12-01T16:34:33+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@albert_agr_210 que harías tú ?"
+   },
+   {
+    "quien": "albert_agr_210",
+    "texto": "@bio.andante castigar a los culpables... Ya basta de favorecer a unos porque sean de un color u otro"
+   }
+  ],
+  "respondido": true,
   "video": "«El pecho lo he perdido yo.» 2.317 mujeres no recibieron la llamada a ",
   "enlace": "https://www.instagram.com/reel/DgaUXpsAfDo/"
  },
@@ -3861,6 +3894,10 @@
    {
     "quien": "chloemetalfashionbadajoz",
     "texto": "@lauriss.aru pero a qué hospital vas tú qué está media África? 😂😂😂 Yo jamás he coincidido con ninguno. Si los que vienen son jóvenes en su mayoría y esos no al médico!!!"
+   },
+   {
+    "quien": "yasodharagarcia",
+    "texto": "@brais_rof esque si la entrada está regulada , que es lo que tiene que pasar , por ende , no puede haber contagios . Es pura lógica. Pero es lo que no entendéis"
    }
   ],
   "respondido": true,
@@ -12047,23 +12084,6 @@
    {
     "quien": "bio.andante",
     "texto": "@4bejaroja por eso hay que contarlo, para que la gente lo vea con datos 🙌 sígueme que sigo"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "17999701524107765",
-  "quien": "j_reyes_neo",
-  "texto": "Yo prefiero q no haya retrasados queriendo dirigir un país , sale más barato",
-  "hora": "2026-11-23T14:16:40+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@j_reyes_neo 😅 mejor datos que insultos, sígueme que subo más"
    }
   ],
   "respondido": true,
