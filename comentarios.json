@@ -1,6 +1,18 @@
 [
  {
   "red": "instagram",
+  "id": "18128731174912890",
+  "quien": "desyhernandezafonso",
+  "texto": "Si",
+  "hora": "2026-12-01T14:22:24+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18121132928009172",
   "quien": "dongonzalo11",
   "texto": "Y la cantidad de guiris que vienen a operarse? No creéis q esa factura no nos corresponde? Por favor, responder solo contribuyentes reales 👏😂",
@@ -54,8 +66,13 @@
   "texto": "Sea como sea pero por favor reducid la lista de espera porque vamos a morir todos mientras esperamos. (Usuaria con más de 30 años cotizados)",
   "hora": "2026-12-01T13:39:40+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@in_temperie tranquila que ahora Fachascal y compañía lo van a arreglar jaja"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -390,7 +407,12 @@
   "texto": "Es lo que tiene hacer un programa electoral en la barra de un bar",
   "hora": "2026-12-01T10:29:52+0000",
   "oculto": false,
-  "respuestas": [],
+  "respuestas": [
+   {
+    "quien": "meryzion",
+    "texto": "@marinaa_castillo a mi que me decis, si yo no soy medico ✨"
+   }
+  ],
   "respondido": false,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
@@ -2796,51 +2818,6 @@
  },
  {
   "red": "instagram",
-  "id": "17961090459330266",
-  "quien": "daksinho",
-  "texto": "Prefiero cada uno en su país, esto es como en Estados Unidos que se han disparado enfermedades extintas ya, porque han llegado miles de personas de países que aún las tenían. Y están echando la culpa a los padres que han bajado el ritmo de vacunación de sus hijos en vez de a los inmigrantes que no deberían estar allí.",
-  "hora": "2026-11-30T12:22:27+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@daksinho el brote de sarampión de Texas en 2025 fue en una comunidad de allí sin vacunar, no de inmigrantes 🙂 por eso importa tanto vacunar y diagnosticar a todos. sígueme que traigo más datos"
-   },
-   {
-    "quien": "daksinho",
-    "texto": "@bio.andante como los brotes de sarna y varicela en Ceuta 🙂 enfermedades que se transmiten de persona a persona y estaban erradicadas, aparecen miles de inmigrantes de países pobres, y contagia a los nativos. Pero mágicamente es culpa de los nativos 🧠"
-   },
-   {
-    "quien": "bolboreta82",
-    "texto": "@daksinho la gente se va a mover quieras tú o no. Lo que hacemos con eso es lo que cuenta."
-   },
-   {
-    "quien": "simongrauruiz",
-    "texto": "@daksinho estás hablando del fentanilo?"
-   },
-   {
-    "quien": "esolamar",
-    "texto": "@daksinho será que no hay brotes de varicela o sarna en diferentes partes de España.... ahora se ve que el parásito o el virus ve un pasaporte o una persona racializada y dice para allá que voy.... porque ni puta idea tienes amigo"
-   },
-   {
-    "quien": "asierarbizu",
-    "texto": "@daksinho que chorradas dices, si en USA no entra ni Dios."
-   },
-   {
-    "quien": "tcristinaaaa",
-    "texto": "@daksinho madre mía, o sea tampoco quieres turistas ni nada porque claro también pueden traer enfermedades. Lo peor es que lo tuyo no tiene cura."
-   },
-   {
-    "quien": "totis71",
-    "texto": "@daksinho nos podría contar cómo se informa usted?"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
   "id": "17898124398615912",
   "quien": "p09061",
   "texto": "Gentuza",
@@ -3120,6 +3097,10 @@
    {
     "quien": "bio.andante",
     "texto": "@shade_persia al entrar se puede filtrar, sí 🙂 el lío es el que ya está aquí sin papeles y enferma. mejor que lo vea un médico pronto, no? sígueme que traigo más"
+   },
+   {
+    "quien": "shade_persia",
+    "texto": "@bio.andante es que no tienen que entrar sin papeles"
    }
   ],
   "respondido": true,
@@ -3620,6 +3601,10 @@
    {
     "quien": "lauriss.aru",
     "texto": "@magdamateu habria que ver de esas personas cuantas están en una verdadera situación de vulnerabilidad, y cuantas directamente pasan de trabajar y prefieren vivir de ayudas. De todas formas, a la gente española hay que tragarla por así decirlo. Y no es que tenga nada en contra de la inmigración, pero venir aqui sin ninguna intención de aportar nada y vivir a base de ayudas, no me parece, llamame loca"
+   },
+   {
+    "quien": "chloemetalfashionbadajoz",
+    "texto": "@lauriss.aru pero a qué hospital vas tú qué está media África? 😂😂😂 Yo jamás he coincidido con ninguno. Si los que vienen son jóvenes en su mayoría y esos no al médico!!!"
    }
   ],
   "respondido": true,
@@ -12130,23 +12115,6 @@
  },
  {
   "red": "instagram",
-  "id": "18113571569593177",
-  "quien": "guillermotp2022",
-  "texto": "La sanidad la pagan todos los que trabajan no solo los españoles",
-  "hora": "2026-11-23T12:59:36+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "Si te ha gustado, compártelo y sígueme para más 🔁😊"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
   "id": "18096892670657821",
   "quien": "mtostaperez20",
   "texto": "Pero no hay empleo....",
@@ -12161,23 +12129,6 @@
   "respondido": true,
   "video": "🧪 ¿Cuántos trabajos puedes hacer por 1.300 € al mes? En algunos labora",
   "enlace": "https://www.instagram.com/reel/Df7qoEWCU7n/"
- },
- {
-  "red": "instagram",
-  "id": "18079533149784547",
-  "quien": "marlovi2509",
-  "texto": "Eres un caradura, tío. Un descarado al que solo le interesa el dinero, pero no los españoles. Un fraude total.",
-  "hora": "2026-11-23T12:50:46+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "Si te ha gustado, ¡compártelo y sígueme para más! 🔁"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
  {
   "red": "facebook",
