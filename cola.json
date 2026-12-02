@@ -38,19 +38,6 @@
   "par": "grupo-sanguineo-hijo"
  },
  {
-  "nombre": "axolote",
-  "hora": "2026-12-02T19:55:00+01:00",
-  "video": "axolote.mp4",
-  "portada": "axolote-portada.jpg",
-  "texto": "🦎 Le cortas una pata y vuelve a crecer entera. Sin cicatriz.\n\nEl axolote, un anfibio mexicano, regenera patas, cola, médula espinal y parte del corazón. Cuando pierde una pata, una piel especial tapa la herida y debajo se juntan células que forman un bulto: el blastema.\n\nLo raro: cada célula recuerda qué era. La de músculo vuelve a hacer músculo; la de nervio, nervio. Y recuerda dónde estaba: si cortas por el codo, la pata crece desde el codo.\n\n¿Quién decide si sale pata o cicatriz? Los macrófagos, células del sistema inmune. Si se los quitan al principio, no sale pata: sale cicatriz, como en nosotros. Hay laboratorios buscando qué hacen distinto.\n\nY algo nos queda: en niños pequeños, la puntita del dedo puede volver a crecer.\n\nLo malo: en libertad casi no quedan. Solo viven en los canales de Xochimilco, al sur de Ciudad de México, y están en peligro crítico.\n\nFuentes:\n· Kragl M et al. Cells keep a memory of their tissue origin during axolotl limb regeneration. Nature 2009\n· Godwin JW et al. Macrophages are required for adult salamander limb regeneration. PNAS 2013\n· Cano-Martínez A et al. Functional and structural regeneration in the axolotl heart. Arch Cardiol Mex 2010\n· Laflamme MA, Murry CE. Heart regeneration. Nature 2011\n· Illingworth CM. Trapped fingers and amputated finger tips in children. J Pediatr Surg 1974\n· UICN, Lista Roja: Ambystoma mexicanum\n\nMándaselo a alguien con el corazón roto 💔\nSígueme para más ciencia explicada fácil 🧪\n\n#axolote #ajolote #regeneracion #biologia #ciencia #divulgacion #xochimilco #celulasmadre #sistemainmune #cienciaenespañol #bioandante",
-  "titulo": "🦎 Le cortas una pata y vuelve a crecer entera. Sin cicatriz.",
-  "instagram": true,
-  "facebook": true,
-  "youtube": true,
-  "prueba": false,
-  "par": "axolote"
- },
- {
   "nombre": "axolote-b",
   "hora": "2026-12-04T20:36:00+01:00",
   "video": "axolote-b.mp4",
@@ -98,5 +85,19 @@
   "youtube": true,
   "prueba": false,
   "portada": "pastilla-mosquito-portada.jpg"
+ },
+ {
+  "nombre": "axolote",
+  "hora": "2026-12-02T19:18:58+00:00",
+  "video": "axolote.mp4",
+  "portada": "axolote-portada.jpg",
+  "texto": "🦎 Le cortas una pata y vuelve a crecer entera. Sin cicatriz.\n\nEl axolote, un anfibio mexicano, regenera patas, cola, médula espinal y parte del corazón. Cuando pierde una pata, una piel especial tapa la herida y debajo se juntan células que forman un bulto: el blastema.\n\nLo raro: cada célula recuerda qué era. La de músculo vuelve a hacer músculo; la de nervio, nervio. Y recuerda dónde estaba: si cortas por el codo, la pata crece desde el codo.\n\n¿Quién decide si sale pata o cicatriz? Los macrófagos, células del sistema inmune. Si se los quitan al principio, no sale pata: sale cicatriz, como en nosotros. Hay laboratorios buscando qué hacen distinto.\n\nY algo nos queda: en niños pequeños, la puntita del dedo puede volver a crecer.\n\nLo malo: en libertad casi no quedan. Solo viven en los canales de Xochimilco, al sur de Ciudad de México, y están en peligro crítico.\n\nFuentes:\n· Kragl M et al. Cells keep a memory of their tissue origin during axolotl limb regeneration. Nature 2009\n· Godwin JW et al. Macrophages are required for adult salamander limb regeneration. PNAS 2013\n· Cano-Martínez A et al. Functional and structural regeneration in the axolotl heart. Arch Cardiol Mex 2010\n· Laflamme MA, Murry CE. Heart regeneration. Nature 2011\n· Illingworth CM. Trapped fingers and amputated finger tips in children. J Pediatr Surg 1974\n· UICN, Lista Roja: Ambystoma mexicanum\n\nMándaselo a alguien con el corazón roto 💔\nSígueme para más ciencia explicada fácil 🧪\n\n#axolote #ajolote #regeneracion #biologia #ciencia #divulgacion #xochimilco #celulasmadre #sistemainmune #cienciaenespañol #bioandante",
+  "titulo": "🦎 Le cortas una pata y vuelve a crecer entera. Sin cicatriz.",
+  "instagram": false,
+  "facebook": false,
+  "youtube": true,
+  "prueba": false,
+  "par": "axolote",
+  "intentos": 1
  }
 ]
