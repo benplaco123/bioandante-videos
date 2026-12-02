@@ -1,6 +1,18 @@
 [
  {
   "red": "instagram",
+  "id": "18663526786025404",
+  "quien": "rosams23",
+  "texto": "Yo lo que prefiero son diagnósticos, atención, quitar listas de espera y demás para españoles primero.",
+  "hora": "2026-12-02T21:38:47+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18120538457600643",
   "quien": "minerva.1213",
   "texto": "NUESTRA SANIDAD HAY QUE PROTEGERLA Y DEFENDERLA,!",
@@ -11098,6 +11110,10 @@
    {
     "quien": "gud4ry",
     "texto": "@enmesteve quien gestiona tu comunidad?"
+   },
+   {
+    "quien": "chiripatelie",
+    "texto": "@natural_selection19 ❤️"
    }
   ],
   "respondido": true,
@@ -11513,27 +11529,6 @@
    {
     "quien": "bio.andante",
     "texto": "Si te ha gustado, compártelo y sígueme para más 🔁"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18084975776436340",
-  "quien": "vianny.dp",
-  "texto": "El que no sabe nada de economía (Abascal) no sabe que la mejor forma de reducir costes en la sanidad pública es la prevención, no las urgencias.",
-  "hora": "2026-11-24T08:35:15+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "Si te ha gustado, compártelo y sígueme para más 🔁🙏🏻"
-   },
-   {
-    "quien": "vianny.dp",
-    "texto": "@bio.andante ya lo hice"
    }
   ],
   "respondido": true,
