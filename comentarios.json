@@ -1,6 +1,30 @@
 [
  {
   "red": "instagram",
+  "id": "18020867450747957",
+  "quien": "baby.deerbaby",
+  "texto": "No lo van a entender.",
+  "hora": "2026-12-03T15:03:50+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
+  "id": "18118728716143191",
+  "quien": "salmaeseg",
+  "texto": "No les da para pensar tanto",
+  "hora": "2026-12-03T14:40:57+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18043835603845312",
   "quien": "daferu56",
   "texto": null,
@@ -174,7 +198,12 @@
   "texto": "Yo lo que prefiero son diagnósticos, atención, quitar listas de espera y demás para españoles primero.",
   "hora": "2026-12-02T21:38:47+0000",
   "oculto": false,
-  "respuestas": [],
+  "respuestas": [
+   {
+    "quien": "baby.deerbaby",
+    "texto": "Lo que viene siendo xenofobia, vaya."
+   }
+  ],
   "respondido": false,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
@@ -11446,40 +11475,6 @@
    {
     "quien": "bio.andante",
     "texto": "@j_valiente_ eso primero, siempre 🙌 lo del contagio es para el que no se convence con eso. sígueme"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18184400977430677",
-  "quien": "mohamedofficial01",
-  "texto": "Para que te dan ibuprofeno y parecetamol para todas las enfermedades necesitas un pasaporte español ?",
-  "hora": "2026-11-24T11:08:12+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "Si te ha gustado, compártelo y sígueme para más 🔁😊"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "17980544352169284",
-  "quien": "1unik_clara",
-  "texto": "Si no eres millonario NECESITAS servicios públicos de calidad #nopasaran #votoutil #votaizquierda29n #lafuerzadelagente #yosoyzurdo #españadeizquierdas",
-  "hora": "2026-11-24T11:05:16+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "Si te ha gustado, ¡compártelo y sígueme para más! 🔁"
    }
   ],
   "respondido": true,
