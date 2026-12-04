@@ -15,6 +15,7 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'benplaco123/bioandante-videos')
 WEB = f"https://{REPO.split('/')[0]}.github.io/{REPO.split('/')[1]}/"
 DIAG = os.environ.get('DIAG') == '1'
 PRUEBA = os.environ.get('PRUEBA') == '1' or DIAG
+REPASO = os.environ.get('REPASO') == '1'   # one-off: read ~2 months of DMs and record in dm.json who already got it by hand; sends nothing
 NO_SIGUE = 'Aún no me sigues 🙂 Sígueme en @bio.andante y vuelve a escribirme «LISTO», y te lo mando.'
 AHORA = datetime.datetime.now(datetime.timezone.utc)
 ahora = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
@@ -29,7 +30,7 @@ A = {'envio_auto': False, 'tope_dia': 80, 'tope_vuelta': 4, 'pausa_segundos': [2
 if os.path.exists('dm_ajustes.json'): A.update(json.load(open('dm_ajustes.json')))
 sino = lambda env, v: os.environ.get(env, '1' if v else '0') == '1'
 ENVIO_AUTO, AVISO_PUBLICO = sino('ENVIO_AUTO', A['envio_auto']), sino('AVISO_PUBLICO', A['aviso_publico'])
-TOPE_DIA, TOPE_VUELTA = int(os.environ.get('TOPE_DIA', A['tope_dia'])), int(os.environ.get('TOPE', A['tope_vuelta']))
+TOPE_DIA, TOPE_VUELTA = int(os.environ.get('TOPE_DIA', A['tope_dia'])), 0 if REPASO else int(os.environ.get('TOPE', A['tope_vuelta']))
 
 def abre(req):
     try: return json.loads(urllib.request.urlopen(req, timeout=60).read())
@@ -115,7 +116,7 @@ def otro_de(c):
 # 1 · who wrote LISTO (or the keyword) by DM: deliver, the window that closes first goes first
 pend = {sid: p for sid, p in st['personas'].items() if not p.get('enviado')}
 cands, fuera, a_mano = [], 0, 0
-conv = [] if PARADO[0] else conversaciones(24 * 60 if DIAG else 24, 1200 if DIAG else 300)
+conv = [] if PARADO[0] else conversaciones(24 * 60 if DIAG or REPASO else 24, 1200 if DIAG or REPASO else 300)
 lim24 = hace(23.5)   # a margin: Meta counts 24 h from their last message, and a run takes minutes
 diag = {'conversaciones leídas': len(conv), 'pendientes': len(pend), 'pendientes con conversación': 0, 'nunca contestaron': 0,
         'contestaron otra cosa': 0, 'escribieron LISTO o TUBO': 0, 'de esos, aún en plazo (24 h)': 0,
@@ -158,7 +159,7 @@ for c in conv:
     if p: diag['de esos, aún en plazo (24 h)'] += 1
     cands.append((ultimo, sid, clave, o.get('username') or (p or {}).get('usuario'), piden))
 cands.sort()
-if DIAG: print('DM diagnóstico:', json.dumps(diag, ensure_ascii=False, sort_keys=False))
+if DIAG or REPASO: print('DM diagnóstico:', json.dumps(diag, ensure_ascii=False, sort_keys=False))
 
 for ultimo, sid, clave, usuario, piden in cands if ENVIO_AUTO else []:
     if quedan() <= 0: break

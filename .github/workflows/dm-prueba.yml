@@ -1,16 +1,25 @@
 name: dm-prueba
 # Read-only check of the resources-by-DM bot: counts (no names) who wrote LISTO and who is still within Meta's 24 h,
-# and lists what one run would send. Sends nothing and commits nothing. Run it from Actions → dm-prueba → Run workflow.
-on: workflow_dispatch
-permissions: {contents: read}
+# and lists what one run would send. Sends nothing. With «repaso», it also records in dm.json who already got it by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      repaso: {description: 'Apuntar en dm.json a quien ya se lo mandaste a mano (no envía nada)', type: boolean, default: false}
+permissions: {contents: write}
 jobs:
   prueba:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: |
-          DIAG=1 python3 dm_recursos.py
-          PRUEBA=1 ENVIO_AUTO=1 python3 dm_recursos.py
+          if [ "${{ inputs.repaso }}" = "true" ]; then
+            REPASO=1 python3 dm_recursos.py
+            git config user.name bioandante-bot; git config user.email bot@users.noreply.github.com
+            git add dm.json; git diff --cached --quiet || (git commit -qm "dm: apuntados los respondidos a mano" && for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done)
+          else
+            DIAG=1 python3 dm_recursos.py
+            PRUEBA=1 ENVIO_AUTO=1 python3 dm_recursos.py
+          fi
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}

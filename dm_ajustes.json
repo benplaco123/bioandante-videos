@@ -1,5 +1,5 @@
 {
- "envio_auto": false,
+ "envio_auto": true,
  "tope_dia": 80,
  "tope_vuelta": 4,
  "pausa_segundos": [20, 50],
