@@ -1,0 +1,16 @@
+name: dm-prueba
+# Read-only check of the resources-by-DM bot: counts (no names) who wrote LISTO and who is still within Meta's 24 h,
+# and lists what one run would send. Sends nothing and commits nothing. Run it from Actions → dm-prueba → Run workflow.
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          DIAG=1 python3 dm_recursos.py
+          PRUEBA=1 ENVIO_AUTO=1 python3 dm_recursos.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}

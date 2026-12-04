@@ -1,0 +1,9 @@
+{
+ "envio_auto": false,
+ "tope_dia": 80,
+ "tope_vuelta": 4,
+ "pausa_segundos": [20, 50],
+ "aviso_publico": true,
+ "horas_parado_si_limite": 3,
+ "horas_parado_si_bloqueo": 24
+}
