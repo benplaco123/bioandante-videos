@@ -1,6 +1,30 @@
 [
  {
   "red": "instagram",
+  "id": "18142330576730051",
+  "quien": "dabuherito",
+  "texto": "Tres años de anastrozol llevo y con un montón de efectos secundarios 😞.",
+  "hora": "2026-12-04T11:21:55+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Cáncer de mama: 25 años esperando una pastilla mejor 💊🎗️\n\nEl cáncer de",
+  "enlace": "https://www.instagram.com/reel/Dgf5f5zICTN/"
+ },
+ {
+  "red": "instagram",
+  "id": "18133276267883026",
+  "quien": "maribeldominguezmesa",
+  "texto": "😢",
+  "hora": "2026-12-04T11:03:08+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "18171899632471504",
   "quien": "fede.cabezas",
   "texto": "Amigo estos videos los haces vos? Estan increíbles, felicitaciones!!",
@@ -135,6 +159,14 @@
    {
     "quien": "carlosbl4",
     "texto": "@bio.andante claro que sí, llévatelo a un caso extremo. Espera que te pongo otro. Con esta situación y las listas de espera si tienes una enfermedad grave hasta que se den cuenta de ella te vas al cajón."
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "@carlosbl4 es que los casos extremos existen por desgracia. Lo que dices es cierto también, yo no digo que la sanidad esté en su mejor momento pero no toda la culpa la tienen los inmigrantes"
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "@carlosbl4 gracias por tu comentario y aporte de todas formas! Es bueno debatir y tener puntos de vistas distintos y constructivos"
    }
   ],
   "respondido": true,
@@ -152,27 +184,6 @@
    {
     "quien": "bio.andante",
     "texto": "@ramon_palomo_laburu bien visto 👌 se paga con impuestos de todos, también el IVA del que compra el pan. dale a seguir, que vienen más datos así"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18173886211513757",
-  "quien": "tuprofeinvestigadora",
-  "texto": "Universal también para los rubitos de norte de Europa no? Porque esos vienen a aprovecharse de operaciones de cadera o corazón donde allí en su propio país pagarían una pasta y aquí se lo hacen gratis porque tienen pisito en la playa. Pisito que por cierto podría ser tu segunda vivienda vacacional pero ya vienen ellos también a aprovecharse. Os animo a daros un paseíto por la costa de Málaga y, ahora, también de Granada. Cuando vas al ambulatorio todos son jubiletas nórdicos, alemanes etc",
-  "hora": "2026-12-03T22:21:43+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@tuprofeinvestigadora a esos se les factura a su país con la tarjeta europea 🙂 otra cosa es que se cobre bien, ahí hay margen de mejora. te leo, y si te van estos debates, sígueme"
-   },
-   {
-    "quien": "bio.andante",
-    "texto": "@tuprofeinvestigadora a esos se les factura a su país con la tarjeta europea 🙂 otra cosa es que se cobre bien, ahí hay margen de mejora. pásalo con 🔁 y sígueme, que hay más"
    }
   ],
   "respondido": true,
@@ -465,6 +476,10 @@
    {
     "quien": "usersaraii",
     "texto": "@bio.andante IVA pagamos todos, queramos o no 😂😂 incluso el turista que viene medio día de escala"
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "@usersaraii exacto así es"
    }
   ],
   "respondido": true,
@@ -1428,6 +1443,10 @@
    {
     "quien": "bio.andante",
     "texto": "@charlygood713 muchas gracias !!"
+   },
+   {
+    "quien": "charlygood713",
+    "texto": "@bio.andante 💪 a ti por compartir tu trabajo!"
    }
   ],
   "respondido": true,
@@ -1526,8 +1545,13 @@
   "texto": "Por eso, cada inmigrante pa su casa",
   "hora": "2026-12-01T21:56:43+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@mia_solengue mientras estén aquí respiran el mismo aire en el metro 🙂 qué hacemos con ellos mientras tanto? dale a 🔁 y sígueme para no perderte el siguiente"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1538,8 +1562,13 @@
   "texto": "Pero yo fui de Canarias a Barcelona y casi no me dan ni antibiótico porque es con receta",
   "hora": "2026-12-01T21:49:05+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@ma.ria966 uf, eso es otro problema, el de las recetas entre comunidades 🙂 si quieres más así, dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1550,8 +1579,13 @@
   "texto": "Este no se ha leído la constitución?",
   "hora": "2026-12-01T20:52:02+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@servera.restauro 🙂 sígueme, que hay más 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1562,8 +1596,13 @@
   "texto": "Qué rabia tener que justificárselo a los fachas con el argumento del beneficio propio porque con el de la empatía no lo entienden",
   "hora": "2026-12-01T20:49:35+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@aliciagil95 a veces funciona mejor el argumento del bolsillo 🙂 compártelo con 🔁 y quédate por aquí siguiéndome 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1574,8 +1613,13 @@
   "texto": "👏👏👏",
   "hora": "2026-12-01T20:48:53+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@natali_flv 👏 dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1586,8 +1630,13 @@
   "texto": "Si es que no dan para más",
   "hora": "2026-12-01T20:46:29+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@srtajihan 😅 mejor con datos. sígueme y te llegan más 😄"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1615,8 +1664,13 @@
   "texto": "Yo lo que quiero es que mejoren la sanidad, en Investigacióny Desarrolo, aparatología, que los médicos no trabajen de lo mismo en la privada y después no rindan donde se les paga con dinero de todos, mejorar en instalaciones, que estar mal y por encima en pésimas condiciones no ayuda 😢",
   "hora": "2026-12-01T20:41:17+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@rocpm000 todo eso hace falta, de acuerdo 🙂 y la prevención es de lo más rentable de la lista. qué pondrías primero? compártelo con 🔁 y quédate por aquí siguiéndome 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1627,8 +1681,13 @@
   "texto": "Tengo dudas de que los votantes de VOX hayan sido capaces de entender el razonamiento",
   "hora": "2026-12-01T20:34:24+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@magdalena.hg por eso lo cuento con datos 🙂 compártelo con 🔁 y sígueme para el próximo"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1639,8 +1698,13 @@
   "texto": "Abascal no tiene ni idea de nada, como él mismo ha reconocido en varias entrevistas. Bueno, hay una cosa de la que sí sabe mucho: odiar.",
   "hora": "2026-12-01T20:34:22+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@yvonne_fs mejor con datos que con nombres 🙂 si te van estos datos, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1651,8 +1715,13 @@
   "texto": "Por que seguimos perdiendo tiempo en explicar a los que se pusieron a buscar chips en vacunas nada sobre ciencia?? Al subn9rm4l se le trata como lo que es, y luego que vayan de víctimas si quieren. Que se abrochen fuerte la pulsera.",
   "hora": "2026-12-01T20:29:52+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@payoclo mejor explicar con calma que insultar 🙂 pásalo con 🔁 y sígueme, que hay más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1663,8 +1732,13 @@
   "texto": "Que esperamos de un ignorante supino como es Abascal.",
   "hora": "2026-12-01T20:09:36+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@altaandero 😅 mejor con datos. si te ha gustado, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1675,8 +1749,13 @@
   "texto": "Yo quiero un vecino diagnósticado, pero si trae algo diagnósticado que no le operan en su país de origen tampoco veo justo que se lo tengan que pagar en mi país, que muy bonito eso de la Sanidad gratis, pero no lo es, y está colapsada, y los médicos cansados y hartos de tantas horas, primero una buena Sanidad y luego damos el mensaje de que es para todos.",
   "hora": "2026-12-01T19:54:03+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@soniacofer91 lo de venir a operarse hay que controlarlo, en eso de acuerdo 🙂 pero es otro tema que la tuberculosis de quien ya vive aquí. tú cómo lo separarías? compártelo con 🔁 y sígueme para el próximo"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1687,8 +1766,13 @@
   "texto": "Y si los inmigrantes trabajan, y va un español que no trabaja, a quien se le atiende?",
   "hora": "2026-12-01T19:32:49+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@danicc_08 a los dos 🙂 en urgencias se atiende por gravedad, no por pasaporte. sígueme para no perderte el próximo"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1699,8 +1783,13 @@
   "texto": "Es que Abascal a parte de no ser economista, no saber de incendios, de trenes, de política, tampoco es médico.",
   "hora": "2026-12-01T19:17:08+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@lureka67 😂 sígueme, que vienen más así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1711,8 +1800,13 @@
   "texto": "Y los aportes de los inmigrantes no cuentan ?",
   "hora": "2026-12-01T19:14:14+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@w.marielis claro que cuentan: cotizan y pagan IVA como todos 🙂 dale a seguir, que vienen más datos así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1723,8 +1817,13 @@
   "texto": "No olvidamos a Alpha Pam",
   "hora": "2026-12-01T19:03:05+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@nuriigd 🕯️ Alpha Pam murió de tuberculosis sin atención en 2013. por eso lo cuento. sígueme"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1735,8 +1834,13 @@
   "texto": "Lo dirás por lo que has contribuido tú",
   "hora": "2026-12-01T18:31:51+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@marbenq2 mejor con datos 🙂 sígueme, que hay más 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1747,8 +1851,13 @@
   "texto": "Para eso freijo dice que solo pasarán las urgencias",
   "hora": "2026-12-01T18:19:13+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@manuelro928 solo urgencias es llegar tarde y más caro 🙂 sígueme, que de esto hay mucho más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1759,8 +1868,13 @@
   "texto": "Pues echarlos y punto! Ni sanidad ni residencia",
   "hora": "2026-12-01T18:17:16+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@sergixn mientras estén aquí respiran el mismo aire 🙂 qué hacemos con ellos hasta entonces? pásalo con 🔁 y sígueme, que hay más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1771,8 +1885,13 @@
   "texto": "El camino más corto para la extinción. Gracias señor Abascal. La sanidad para quién la pueda pagar, al igual que la educación. Es lo votado por el pueblo. \"A mí las \"cadenas \"... No evolucionamos.",
   "hora": "2026-12-01T17:53:58+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@franciscomanuel1717 😔 dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1783,8 +1902,13 @@
   "texto": "Provoacarà una altra pandèmia",
   "hora": "2026-12-01T17:42:29+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@oriolvicenteh ojalá no 🙏 la prevención es la mejor defensa. quédate por aquí y sígueme, que hay más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1795,8 +1919,13 @@
   "texto": "Bestia",
   "hora": "2026-12-01T17:17:44+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@carla_presti sin insultos 🙂 mejor con datos. sígueme y te llegan los siguientes 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1807,8 +1936,13 @@
   "texto": "Morreremos todo com a extrema direita  isso é certo.",
   "hora": "2026-12-01T16:59:36+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@carlosjoaquim8344 melhor com dados 🙂 segue-me que trago mais"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1819,8 +1953,13 @@
   "texto": "Este señor sabe tanto como su amiga de Huesca",
   "hora": "2026-12-01T16:51:41+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@soyunhadaytuno 😂 sígueme y te llegan más 😄"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1856,8 +1995,13 @@
   "texto": "@tcristinaaaa el tío este ha borrado los comentarios, que sepas que los turistas tienen un control distinto a los ilegales, y si tienes capacidad de hacer turismo seguramente tendrás una salud medianamente normal, así que no estás siendo honesta contigo misma. Lo triste es que la cura es muy sencilla pero no quieres verla",
   "hora": "2026-12-01T16:26:46+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@daksinho gracias por aclararlo 🙂 dale a 🔁 y sígueme para no perderte el siguiente"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1868,8 +2012,13 @@
   "texto": "Npi tiene este señoro",
   "hora": "2026-12-01T16:22:33+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@dac_taladriz62 😅 si te ha gustado, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1880,8 +2029,13 @@
   "texto": "A ver si ahora le vais a pedir q piense a este señor.....",
   "hora": "2026-12-01T16:18:57+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@fulgen410 😂 sígueme, que vienen más así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1892,8 +2046,13 @@
   "texto": "El tipo ni sabe como se financia en SU PAÍS la sanidad. Al igual que todos los que lo votan.",
   "hora": "2026-12-01T16:09:48+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@leandrodiazciao por eso conviene contarlo 🙂 se paga con impuestos generales. si quieres más así, dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1904,8 +2063,13 @@
   "texto": "Que se queden en sus países, aquí cobran",
   "hora": "2026-12-01T16:02:10+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@jjus1976 el que trabaja aquí cotiza aquí 🙂 si te van estos datos, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1916,8 +2080,13 @@
   "texto": "Jajajaajja que los de fuera no trabajan verd??? Solo cotizamos los nacionales. Con 2 coj0n3s jajajaja… cuando llegaron el miedo era que nos quitaban el trabajo… ahora las ayudas…. A ver si os aclaráis",
   "hora": "2026-12-01T15:48:31+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@soryla87 😂 sígueme, que hay más 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1928,8 +2097,13 @@
   "texto": "Él sí que está enfermo!!!!😢",
   "hora": "2026-12-01T15:48:08+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@silbya_bs 😢 sin insultos, mejor con datos. sígueme para no perderte el próximo"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1940,8 +2114,13 @@
   "texto": "Eso no va a pasar porque, antes de nada, van a limpiar la gente que vive en España que no es española... y a los que son españoles pero que a ellos no les parecen, también! Jajajajaja el Spanish ICE se avecina!",
   "hora": "2026-12-01T15:42:58+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@ahora_soy_mara violencia nunca 🙏 dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1952,8 +2131,13 @@
   "texto": "👏👏👏👏👏",
   "hora": "2026-12-01T15:31:17+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@isacoragui 👏 sígueme y te llegan más 😄"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1964,8 +2148,13 @@
   "texto": "Es que no le da pa más de verdad",
   "hora": "2026-12-01T15:29:58+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@laurintilde 😅 si te ha gustado, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1976,8 +2165,13 @@
   "texto": "El video es espectacular y divulgación, pero los votantes de vox no lo van a entender, quizá con menos datos y así con marionetas tipo elmo...",
   "hora": "2026-12-01T15:23:41+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@wendigo_lengendario 😂 gracias! lo de las marionetas lo apunto. dale a 🔁 y sígueme para no perderte el siguiente"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -1988,8 +2182,13 @@
   "texto": "Necedad",
   "hora": "2026-12-01T15:18:34+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@vir_the_sea 🙂 sígueme, que vienen más así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2000,8 +2199,13 @@
   "texto": "En serlo le vas a explicar algo de Medicina preventiva?😂",
   "hora": "2026-12-01T15:17:06+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@amaliamgvazquez 😂 sígueme, que hay más 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2012,20 +2216,13 @@
   "texto": "Es tan memo que no ve más allá de las consecuencias de sus palabras",
   "hora": "2026-12-01T15:12:28+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18081251225441191",
-  "quien": "xdianaxr",
-  "texto": "Quién ha votado esta mierda? En serio",
-  "hora": "2026-12-01T15:11:13+0000",
-  "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@montse.s_library por eso conviene mirar las consecuencias con datos 🙂 dale a seguir, que vienen más datos así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2036,8 +2233,13 @@
   "texto": "Esq no da para más.....🙄🙄",
   "hora": "2026-12-01T15:07:52+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@isarodcan 😅 dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2048,8 +2250,13 @@
   "texto": "Casting, dos tolis muy tolis ....",
   "hora": "2026-12-01T14:59:16+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@pepe.reina009 😂 sígueme y te llegan más 😄"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2060,8 +2267,13 @@
   "texto": "Jajajaja, vaya GILIPOLLEZ😂😂😂",
   "hora": "2026-12-01T14:56:27+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@santi_james_r 😂 sin insultos, mejor con datos. quédate por aquí y sígueme, que hay más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2072,8 +2284,13 @@
   "texto": "Si",
   "hora": "2026-12-01T14:22:24+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@desyhernandezafonso 🙌 si te ha gustado, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2084,8 +2301,13 @@
   "texto": "Y la cantidad de guiris que vienen a operarse? No creéis q esa factura no nos corresponde? Por favor, responder solo contribuyentes reales 👏😂",
   "hora": "2026-12-01T13:50:52+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@dongonzalo11 a los europeos se les factura a su país con la tarjeta europea 🙂 otra cosa es cobrarlo bien, ahí sí hay que mejorar. qué propondrías? compártelo con 🔁 y quédate por aquí siguiéndome 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2096,8 +2318,13 @@
   "texto": "Si abascal coge tuberculosis de uno de África?😂",
   "hora": "2026-12-01T13:50:04+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@fareena.fa pues lo mismo que a cualquiera: por eso conviene que todo el mundo tenga médico 🙂 sígueme y te llegan los siguientes 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2108,8 +2335,13 @@
   "texto": "No tiene ni idea este Sr.",
   "hora": "2026-12-01T13:49:27+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@marina_salas_moreno 🙂 sígueme, que vienen más así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2120,8 +2352,13 @@
   "texto": "En el trabajo? Sí trabaja  tiene sanidad.  Sí no hay ilegales en el territorio nacional y no se puede entrar en el país sin un control médico, ya no entra gente con tuberculosis.",
   "hora": "2026-12-01T13:47:44+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@meri_ta_20 el control en frontera ayuda, de acuerdo 🙂 pero la tuberculosis puede estar dormida años y salir después. y el que ya está aquí qué? compártelo con 🔁 y sígueme para el próximo"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2149,8 +2386,13 @@
   "texto": "Solidaridad TU DINERO. Robo EL DINERO DE OTRO",
   "hora": "2026-12-01T13:38:09+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@martinrecar con tu dinero sale más barato prevenir que curar tarde 🙂 si quieres más así, dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2161,8 +2403,13 @@
   "texto": "Es que dicen idioteces..",
   "hora": "2026-12-01T13:34:07+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@sanchezcastrodiego mejor con datos 🙂 sígueme, que hay más 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2173,8 +2420,13 @@
   "texto": "También pueden hacer como hacemos muchos españoles que hemos emigrado, pagar un seguro y así tienes derecho a sanidad... Yo he tenido que emigrar a Francia y no vengo aquí por la cara para que me den sanidad gratuita, trabajo y descuento como todo Dios y pagó mi seguro médico... Y aparte en España Hacienda me pide que declare lo que gano aquí al 19%.... Para que carajos voy a declarar en España? Para que luego se utilice por ejemplo para pagar casos como esos y yo ni disfruto de esa sanidad??",
   "hora": "2026-12-01T13:30:58+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@elii.gomess en Francia el sin papeles también tiene atención básica (la AME) 🙂 pero entiendo lo que dices del seguro. dónde pondrías tú la línea? pásalo con 🔁 y sígueme, que hay más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2185,8 +2437,13 @@
   "texto": "@bio.andante entiendo el punto pero creo que es caer en su discurso y que hay que hacer hincapié siempre en los derechos humanos, más allá del pragmatismo",
   "hora": "2026-12-01T13:30:19+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@keliawhatever tienes razón, los derechos humanos van primero 🙌 el argumento del bolsillo es para quien no los escucha. compártelo con 🔁 y quédate por aquí siguiéndome 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2197,8 +2454,13 @@
   "texto": "🔥🔥",
   "hora": "2026-12-01T13:28:54+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@madredeloinfinito 🔥 dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2209,8 +2471,13 @@
   "texto": "Prefieren el odio",
   "hora": "2026-12-01T13:24:14+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@rubofenix 😔 sígueme y te llegan más 😄"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2221,8 +2488,13 @@
   "texto": "Cuando este 'señor' no cure a alguien con ébola y se le acerque y se lo calce... Se va a acordar!. Hay que ser inhumano para negarle una atención médica a alguien. Además muchos de los que él no considera españoles, están pagando la sanidad pública más que él! Y no cobran la ayuda térmica que él a pesar de votar en contra la recibe!!! . Absolutamente vergonzoso todo",
   "hora": "2026-12-01T13:21:17+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@l_vegas_r y muchos de ellos cotizan 🙂 por eso lo cuento. si te van estos datos, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2233,8 +2505,13 @@
   "texto": "Todo mentira....trabajo en urgencias hospitalarias de un conocido hospital de Madrid y todos los boxes con españoles geriátricos...la inmigración apenas usa nuestros recursos porque vienen de países donde no tienen esos hábitos...este miente más que habla!!!!",
   "hora": "2026-12-01T13:10:38+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@hortalina_siempre gracias por contarlo desde dentro 🙌 los inmigrantes de media son más jóvenes y usan menos la sanidad. compártelo con 🔁 y sígueme para el próximo"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2245,8 +2522,13 @@
   "texto": "Creo que más que el Africano, es el Alemán que viene de vacaciones solo para ir al hospital.",
   "hora": "2026-12-01T13:10:19+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@martin.sr95 😅 a esos se les factura a su país, aunque cobrarlo bien es otro tema. sígueme para no perderte el próximo"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2257,8 +2539,13 @@
   "texto": "No tienen neuronas 🤦‍♀️",
   "hora": "2026-12-01T13:10:01+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@chelosansano 😅 sin insultos, mejor con datos. dale a seguir, que vienen más datos así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2269,8 +2556,13 @@
   "texto": "Ponlo entero no hagas recortes que lo explica bien y da ejemplos. No seáis manipuladores",
   "hora": "2026-12-01T12:54:05+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@braatasende91 el corte es la parte de la sanidad, que es de lo que va el vídeo 🙂 sígueme, que de esto hay mucho más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2281,8 +2573,13 @@
   "texto": "👏👏👏👏👏👏claro que si",
   "hora": "2026-12-01T12:47:03+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@poljs 👏 si te ha gustado, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2293,8 +2590,13 @@
   "texto": "Efectivamente, para este tipo no le da el cerebro",
   "hora": "2026-12-01T12:27:13+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@ana9maria9 😅 mejor con datos. sígueme, que vienen más así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2305,8 +2607,13 @@
   "texto": "Hay que ser ignorante",
   "hora": "2026-12-01T12:18:19+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@beasanluc 🙂 sígueme, que hay más 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2317,8 +2624,13 @@
   "texto": "Perooo,¿ Abascal sabe que sanidad y SS,son diferentes y se financian de forma diferente!? Y que sanidad se financia además de con impuestos directos como el IRPF,con indirectos como el IVA,que pagamos absolutamente todos en casa compra que realizamos,por tanto los inmigrantes no regulares también colaboran con la sanidad, porque también pagan IVA",
   "hora": "2026-12-01T11:49:09+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@candeli_z_unitas justo eso: la sanidad se paga con impuestos generales, IVA incluido 🙌 pásalo con 🔁 y sígueme, que hay más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2329,8 +2641,13 @@
   "texto": "Como debe ser",
   "hora": "2026-12-01T11:36:46+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@myself.v_ 🙌 dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2341,8 +2658,13 @@
   "texto": "Si hay control migratorio eficiente, un migrante con tuberculosis no debería entrar.",
   "hora": "2026-12-01T11:29:37+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@mnt_frog ayuda, pero la tuberculosis puede estar dormida años y despertar después 🙂 y el que ya está aquí qué? dale a 🔁 y sígueme para no perderte el siguiente"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2353,8 +2675,13 @@
   "texto": "La constitución bien gracias.....",
   "hora": "2026-12-01T11:18:37+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@fany__funny 😅 sígueme y te llegan más 😄"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2365,8 +2692,13 @@
   "texto": "Todos, absolutamente todos los que han votado a la derecha… son y serán, a mi juicio, responsables de las consecuencias de las políticas que han respaldado.\n\nY espera a que se enteren de cuántas de las 17 comunidades autónomas, más Ceuta y Melilla, llevan años gobernadas por el PP… algunas incluso con Vox. 😂😂\n\n¡Que empiece el espectáculo! 🍿",
   "hora": "2026-12-01T11:15:49+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@actaactual por eso conviene votar con datos 🙂 quédate por aquí y sígueme, que hay más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2377,8 +2709,13 @@
   "texto": "No ha dicho todos los Españoles eeee, cuidadito ha dicho los que son humildes....como se mide eso?",
   "hora": "2026-12-01T11:00:50+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@ayaros.r buena pregunta 🙂 si te ha gustado, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2389,8 +2726,13 @@
   "texto": "Que tenga papeles y pague sus impuestos y verás como si se le trata y si no que pague ya está bien sociatas",
   "hora": "2026-12-01T10:47:17+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@_manusant__ el que tiene papeles y trabaja ya tiene médico 🙂 la pregunta es el que no, que respira el mismo aire. qué harías con él? compártelo con 🔁 y quédate por aquí siguiéndome 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2401,8 +2743,13 @@
   "texto": "aparte de esto, quien se haya creído que lo que le quiten a los migrantes se lo van a dar a ellos, apañao va",
   "hora": "2026-12-01T10:47:01+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@manolo_inutil 😅 sígueme, que vienen más así"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2413,8 +2760,13 @@
   "texto": "Virgen Santa!! En q manos estamos!!!",
   "hora": "2026-12-01T10:44:36+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@montseguti_ 😔 sígueme, que hay más 😉"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2425,8 +2777,13 @@
   "texto": "Qué mal repartida está la salud. Un saludo a Semper!!",
   "hora": "2026-12-01T10:43:07+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@mauxa74 😂 dale a seguir 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -2437,8 +2794,13 @@
   "texto": "Las enfermedades no son racistas",
   "hora": "2026-12-01T10:41:57+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@wavonible 💯 dale a 🔁 y sígueme para no perderte el siguiente"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
