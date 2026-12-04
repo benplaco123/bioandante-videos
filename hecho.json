@@ -701,5 +701,10 @@
   "nombre": "cellgemma-holo",
   "hora_real": "2026-12-04T16:53:10.019846+00:00",
   "youtube": "FALLO HTTP Error 400: Bad Request"
+ },
+ {
+  "nombre": "cellgemma",
+  "hora_real": "2026-12-04T19:36:25.025998+00:00",
+  "instagram": "https://www.instagram.com/reel/DgieGuGuX6o/"
  }
 ]
