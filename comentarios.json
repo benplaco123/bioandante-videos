@@ -1,6 +1,18 @@
 [
  {
   "red": "instagram",
+  "id": "18161343946518575",
+  "quien": "mbpaco",
+  "texto": null,
+  "hora": "2026-12-04T02:32:45+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
+  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
+ },
+ {
+  "red": "instagram",
   "id": "17967399495249318",
   "quien": "laurara77",
   "texto": "👏👏👏",
@@ -4525,6 +4537,10 @@
    {
     "quien": "andrejordan_91",
     "texto": "@j.a.aunon abunda la ignorancia, el desconocimiento y el odio, por eso España pasara a ser como Venezuela y Argentina, porque su población sólo ve el furbol, los toros y la tortilla de patatas."
+   },
+   {
+    "quien": "mbpaco",
+    "texto": "@rachguemes díselo a los guiris quhacen turismo para operarse en España"
    }
   ],
   "respondido": true,
@@ -11282,23 +11298,6 @@
    {
     "quien": "bio.andante",
     "texto": "@iisa.barroso y allí volvió por bajar las vacunas, justo lo que no queremos aquí 🙈 sígueme para más"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
-  "id": "18114585701615106",
-  "quien": "david.pr.f",
-  "texto": "Menudo iluminado que pretende gobernar el país... No tiene ni puta idea de lo que habla, no sabe ni dónde tiene la cara, el barbitas...",
-  "hora": "2026-11-24T14:22:53+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@david.pr.f 😅 mejor con datos que convencen más. sígueme que hay más"
    }
   ],
   "respondido": true,
