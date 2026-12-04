@@ -678,5 +678,13 @@
   "nombre": "giredestrant",
   "hora_real": "2026-12-03T20:42:09.274419+00:00",
   "youtube": "FALLO HTTP Error 400: Bad Request"
+ },
+ {
+  "nombre": "cellgemma-holo",
+  "hora_real": "2026-12-04T15:49:12.393588+00:00",
+  "instagram": "https://www.instagram.com/reel/DgiEGg9gChV/",
+  "facebook": "https://www.facebook.com/reel/1137797759015696",
+  "youtube": "FALLO HTTP Error 400: Bad Request",
+  "facebook_portada": "ok"
  }
 ]
