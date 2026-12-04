@@ -726,6 +726,10 @@
    {
     "quien": "bio.andante",
     "texto": "@luismind5296 el turismo sanitario existe y hay que cobrarlo bien, en eso de acuerdo 🙂 pero es otra cosa que dejar sin médico al que ya vive aquí. tú cómo lo separarías? pásalo con 🔁 y sígueme, que hay más"
+   },
+   {
+    "quien": "luismind5296",
+    "texto": "@bio.andante pues fácil, fecha de entrada en el pais y vida laboral, entrada breve ( 3 meses, que es el maximo legal) sin trabajo pues paga la factura"
    }
   ],
   "respondido": true,
@@ -2139,6 +2143,10 @@
    {
     "quien": "bio.andante",
     "texto": "@ahora_soy_mara violencia nunca 🙏 dale a seguir 🙌"
+   },
+   {
+    "quien": "ahora_soy_mara",
+    "texto": "@bio.andante eso es lo que han dicho que van a hacer... no es cosa mía!"
    }
   ],
   "respondido": true,
@@ -2555,6 +2563,10 @@
    {
     "quien": "bio.andante",
     "texto": "@martin.sr95 😅 a esos se les factura a su país, aunque cobrarlo bien es otro tema. sígueme para no perderte el próximo"
+   },
+   {
+    "quien": "martin.sr95",
+    "texto": "@bio.andante sí, pero luego se quedan, se compran pisos a tocateja... Que la costa del sol hay carteles de tráfico en sueco"
    }
   ],
   "respondido": true,
@@ -3509,6 +3521,10 @@
    {
     "quien": "bio.andante",
     "texto": "@alex_derflinder el que no tiene papeles no puede pagar, y la tuberculosis no espera 🙂 qué hacemos mientras tanto? compártelo con 🔁 y sígueme para el próximo"
+   },
+   {
+    "quien": "alex_derflinder",
+    "texto": "@bio.andante echarlo o que lo pague su país de origen"
    }
   ],
   "respondido": true,
@@ -4715,6 +4731,10 @@
    {
     "quien": "bio.andante",
     "texto": "@franlavapies 🙂 sígueme, que vienen más así"
+   },
+   {
+    "quien": "franlavapies",
+    "texto": "@bio.andante 😂😂, que bien te viene la polémica para el algoritmo, eh? Si necesitas ayuda para tener visualizaciones, me avisas por DM y nos organizamos"
    }
   ],
   "respondido": true,
@@ -8704,8 +8724,13 @@
   "texto": "Lo básico.",
   "hora": "2026-11-28T13:45:42+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@rafael.gar.ra 🙂 sígueme y te llegan más 😄"
+   }
+  ],
+  "respondido": true,
   "video": "🧪 ¿Cuántos trabajos puedes hacer por 1.300 € al mes? En algunos labora",
   "enlace": "https://www.instagram.com/reel/Df7qoEWCU7n/"
  },
@@ -9165,8 +9190,13 @@
   "texto": "Alguno defiende que los científicos dicen que es normal que el clima cambie, y que a la mañana salga el sol y por la tarde llueva... No se hasta que punto apoyarán la ciencia....",
   "hora": "2026-11-28T00:57:47+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@jose_aon 😅 el clima cambia en siglos, no en una tarde. sígueme, que de esto hay mucho más"
+   }
+  ],
+  "respondido": true,
   "video": "🔬🗳️ ¿Qué propone cada partido para la ciencia el 29-N? Esto es lo que ",
   "enlace": "https://www.instagram.com/p/Df7ZYkWDWC8/"
  },
@@ -9376,8 +9406,13 @@
   "texto": "Gracias …. En realidad es un adjetivo que significa tardo, lento o torpe para comprender algo o actuar. También se aplica a animales o movimientos pesados y poco ágiles …. No es un insulto …. Es sólo una descripción de Lis antónimos espabilado, despierto, rápido, ágil …. Wue en este caso no corresponden 😂😂😂",
   "hora": "2026-11-27T16:04:25+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@mariajosevalleslopez gracias por la explicación 🙂 quédate por aquí y sígueme, que hay más"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -9770,8 +9805,13 @@
   "texto": "ciudadanos de otros países abusan del sistema para recibir tratamientos complejos y costosos que no son cubiertos en sus naciones de origen.",
   "hora": "2026-11-27T03:49:05+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@katliner pasa a veces y hay que cobrarlo, de acuerdo 🙂 pero es otro tema que lo contagioso, que es lo del vídeo. compártelo con 🔁 y quédate por aquí siguiéndome 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
   "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
  },
@@ -12644,23 +12684,6 @@
  },
  {
   "red": "instagram",
-  "id": "18158384800542666",
-  "quien": "samfernaandezzz",
-  "texto": "Abascal debería haber contestado: “no lo sé, no soy médico”… y quedarse en su casa porque no sabe de nada",
-  "hora": "2026-11-24T15:11:16+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "si te ha gustado dale a 🔁🙏🏻"
-   }
-  ],
-  "respondido": true,
-  "video": "Las enfermedades no tienen pasaporte 🦠🛂\n\nAbascal dice que la sanidad s",
-  "enlace": "https://www.instagram.com/reel/Df3C48XgbGb/"
- },
- {
-  "red": "instagram",
   "id": "17954304186342939",
   "quien": "isalogrosanorellana",
   "texto": "A ella le gustan las familias normativas esas que en divorcios,herencias etc se despellejan vivos esas sí que son las más bonitas y las más comunes ,verdad señora ayuso",
@@ -12704,8 +12727,13 @@
   "texto": "Cuando aterrizaban gastaban menos",
   "hora": "2026-11-23T23:49:11+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@ernestoperez09269 😂 si te ha gustado, sígueme 🙌"
+   }
+  ],
+  "respondido": true,
   "video": "Nací tarde para el Apolo. Demasiado pronto para viajar a las estrellas",
   "enlace": "https://www.instagram.com/reel/Df8J8yyC5lt/"
  },
@@ -12774,18 +12802,6 @@
    }
   ],
   "respondido": true,
-  "video": "Nací tarde para el Apolo. Demasiado pronto para viajar a las estrellas",
-  "enlace": "https://www.instagram.com/reel/Df8J8yyC5lt/"
- },
- {
-  "red": "instagram",
-  "id": "18228621238337420",
-  "quien": "luis_sebastian_jojoa",
-  "texto": "Quita tus comentarios de mierda.. interrumpen en video",
-  "hora": "2026-11-22T20:28:36+0000",
-  "oculto": false,
-  "respuestas": [],
-  "respondido": false,
   "video": "Nací tarde para el Apolo. Demasiado pronto para viajar a las estrellas",
   "enlace": "https://www.instagram.com/reel/Df8J8yyC5lt/"
  },
@@ -14225,8 +14241,13 @@
   "texto": "🇺🇸💪🏻🇺🇸💪🏻🇺🇸💪🏻💪🏻💪🏻🇺🇸",
   "hora": "2026-11-17T00:44:30+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "Bioandante",
+    "texto": "💪 Síguenos que traemos más ciencia"
+   }
+  ],
+  "respondido": true,
   "video": "Por primera vez en la historia, una torre ha atrapado al vuelo una nav",
   "enlace": "https://www.facebook.com/reel/1141833445442576/"
  },
