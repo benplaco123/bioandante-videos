@@ -100,7 +100,7 @@
  },
  {
   "nombre": "cellgemma-holo",
-  "hora": "2026-12-04T16:09:12+00:00",
+  "hora": "2026-12-04T16:31:35+00:00",
   "video": "cellgemma-holo.mp4",
   "portada": "cellgemma-holo-portada.jpg",
   "texto": "Hay tumores que el sistema inmune no ve. Google ha usado una inteligencia artificial para encenderlos 🎯🧬\n\nLas células CAR-T son soldados del sistema inmune entrenados para cazar tumores. Se guían por una señal en la superficie del tumor, una proteína llamada GPNMB. El problema: algunos tumores casi no la tienen, son invisibles para ellos, y los soldados pasan de largo.\n\nAhí entra CellGemma, el nuevo modelo de Google DeepMind. Cada célula tiene unos 20.000 genes, como recetas, y según cuáles estén encendidos es de piel, de hígado o de tumor. CellGemma lee esa lista como una frase y predice qué cambia cuando entra un fármaco. Aprendió de más de 564 millones de estados de células.\n\nCon ella buscaron, entre unos 15.000 fármacos y más de un millón de pruebas virtuales, los que hacen que el tumor encienda su señal. Luego lo probaron de verdad en el laboratorio, con células de cáncer de tiroides: varios funcionaron, el tumor se llenó de señales y las CAR-T lo destruyeron.\n\nCon prudencia: es una prueba de concepto en células en una placa, no en personas, y no es un tratamiento. Los resultados los cuenta Google, que creó el modelo, y aún los tiene que revisar la comunidad científica.\n\n¿Conoces a alguien que trabaje con células? Etiquétalo 👇 y compártelo con 🔁 si te ha parecido interesante.\n\nFuentes:\n· Google DeepMind · presentación de CellGemma (blog), 1 dic 2026\n· Google DeepMind · página del modelo CellGemma\n· Preprint: «Predicting Transcriptional Responses to Diverse Perturbations with CellGemma»\n\nInformación divulgativa: no sustituye la consulta con tu médico.\n\n#cart #inmunoterapia #cellgemma #googledeepmind #inteligenciaartificial #cancer #ciencia #divulgacion #biologia #ciencianoesaburrida",
@@ -110,6 +110,6 @@
   "youtube": true,
   "prueba": true,
   "par": "cellgemma",
-  "intentos": 1
+  "intentos": 2
  }
 ]
