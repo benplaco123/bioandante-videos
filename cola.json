@@ -13,7 +13,7 @@
  },
  {
   "nombre": "grupo-sanguineo-hijo",
-  "hora": "2026-12-04T20:36:00+01:00",
+  "hora": "2026-12-09T20:36:00+01:00",
   "video": "grupo-sanguineo-hijo.mp4",
   "portada": "grupo-sanguineo-hijo-portada.jpg",
   "texto": "¿Qué grupo sanguíneo puede tener tu hijo? 🩸\n\nDos padres del grupo A pueden tener un hijo del grupo 0, y no hay ningún misterio. Tu grupo depende de unos azúcares que tus glóbulos rojos llevan por fuera. Los pega una proteína, y de su gen tenemos dos copias: una de mamá y otra de papá. La copia A pega el azúcar A, la B pega el B, y la copia 0 está rota: no pega nada.\n\nCon una sola copia que funcione ya tienes la marca, así que puedes ser A y llevar un 0 escondido. Si los dos padres lo llevan, 1 de cada 4 hijos será del grupo 0.\n\n🧮 He hecho una calculadora: pones el grupo de los dos y te dice qué puede salir. Comenta GRUPO y te la mando por mensaje.\n\n(El Rh, el + o el −, va en otro gen, pero sigue la misma lógica.)\n\nFuente: Yamamoto et al., Nature 1990: la copia 0 del gen ABO tiene una deleción que deja la proteína sin funcionar.\n\n¿Tú de qué grupo eres? 👇\n\n#gruposanguineo #genetica #biologia #ciencia #divulgacion #herencia #embarazo #ciencianoesaburrida",
@@ -26,7 +26,7 @@
  },
  {
   "nombre": "grupo-sanguineo-hijo-b",
-  "hora": "2026-12-05T20:36:00+01:00",
+  "hora": "2026-12-09T20:36:00+01:00",
   "video": "grupo-sanguineo-hijo-b.mp4",
   "portada": "grupo-sanguineo-hijo-b-portada.jpg",
   "texto": "Tu hijo puede tener un grupo sanguíneo que no tenéis ni tu pareja ni tú 🧬\n\nNo es un error del laboratorio: es genética pura. Cada glóbulo rojo lleva por fuera unas marcas de azúcar: la A, la B, las dos o ninguna (grupo 0). Las pone una enzima, y su gen lo heredas por duplicado, uno de cada progenitor.\n\nEse gen tiene tres versiones: A, B y 0, que viene estropeada y no pone ninguna marca. Basta una versión que funcione para tener la marca… por eso mucha gente del grupo A o B lleva un 0 escondido sin saberlo.\n\nPadre A y madre B, cada uno con su 0 escondido: el bebé puede salir A, B, AB o 0. ¡Los cuatro!\n\n🧮 Comenta GRUPO y te mando mi calculadora: metes los dos grupos y ves todas las posibilidades.\n\n¿En tu familia ha pasado? Cuéntamelo 👇\n\n#sangre #genesyherencia #maternidad #paternidad #curiosidades #cienciaparatodos #bioandante",
@@ -76,7 +76,7 @@
  },
  {
   "nombre": "cellgemma",
-  "hora": "2026-12-04T21:30:00+01:00",
+  "hora": "2026-12-04T20:36:00+01:00",
   "video": "cellgemma.mp4",
   "texto": "Una IA probó 15.000 fármacos contra el cáncer… dentro de un ordenador 🧬💊\n\nGoogle DeepMind acaba de presentar CellGemma, una IA que aprende cómo cambia una célula cuando le echas un fármaco. Cada célula tiene unos 20.000 genes, que son como recetas: según cuáles tenga encendidas, es de piel, de hígado o de tumor. CellGemma lee esa lista como una frase, igual que un chat lee palabras, y predice qué genes suben o bajan con cada tratamiento. La entrenaron con más de 564 millones de estados de células.\n\nPara ponerla a prueba la usaron con las células CAR-T, soldados del sistema inmune que cazan tumores buscando una señal (una proteína llamada GPNMB). Pero algunos tumores casi no la tienen, y los soldados pasan de largo. La IA probó unos 15.000 fármacos en simulación, más de un millón de pruebas virtuales, para encontrar los que encienden esa señal. Después, en el laboratorio, con células de cáncer de tiroides, varios de esos fármacos funcionaron: el tumor se llenó de señales y las CAR-T eliminaron las células tumorales.\n\nCon prudencia: fue una prueba de concepto de laboratorio, en células en una placa, no en personas. No es un tratamiento ni un fármaco aprobado. Los resultados los cuenta Google, que es quien creó el modelo, y todavía los tiene que comprobar la comunidad científica.\n\n¿Trabajas con células? Etiqueta a quien lo haga 👇\n\nFuentes:\n· Google DeepMind · presentación de CellGemma (blog), 1 dic 2026\n· Google DeepMind · página del modelo CellGemma\n· Preprint: «Predicting Transcriptional Responses to Diverse Perturbations with CellGemma»\n\nInformación divulgativa: no sustituye la consulta con tu médico.\n\n#cellgemma #googledeepmind #inteligenciaartificial #cancer #cart #inmunoterapia #ciencia #divulgacion #biologia #ciencianoesaburrida",
   "titulo": "Una IA probó 15.000 fármacos contra el cáncer 🧬💊",
