@@ -1,25 +1,26 @@
 name: dm-prueba
-# Read-only check of the resources-by-DM bot: counts (no names) who wrote LISTO and who is still within Meta's 24 h,
-# and lists what one run would send. Sends nothing. With «repaso», it also records in dm.json who already got it by hand.
+# prueba: read-only; counts (no names) who wrote LISTO and who is still within Meta's 24 h, and lists what one run would send.
+# repaso: records in dm.json who already got it by hand (sends nothing).
+# reintento: tries those who wrote LISTO even if their 24 h closed (Meta usually refuses; the log gives their id for sending by hand).
 on:
   workflow_dispatch:
     inputs:
-      repaso: {description: 'Apuntar en dm.json a quien ya se lo mandaste a mano (no envía nada)', type: boolean, default: false}
+      modo: {description: 'prueba (no envía), repaso (no envía) o reintento', type: choice, options: [prueba, repaso, reintento], default: prueba}
 permissions: {contents: write}
+concurrency: dm-prueba
 jobs:
   prueba:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: |
-          if [ "${{ inputs.repaso }}" = "true" ]; then
-            REPASO=1 python3 dm_recursos.py
-            git config user.name bioandante-bot; git config user.email bot@users.noreply.github.com
-            git add dm.json; git diff --cached --quiet || (git commit -qm "dm: apuntados los respondidos a mano" && for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done)
-          else
-            DIAG=1 python3 dm_recursos.py
-            PRUEBA=1 ENVIO_AUTO=1 python3 dm_recursos.py
-          fi
+          case "${{ inputs.modo }}" in
+            repaso) REPASO=1 python3 dm_recursos.py ;;
+            reintento) REINTENTO=1 TOPE=20 AVISO_PUBLICO=0 python3 dm_recursos.py ;;
+            *) DIAG=1 python3 dm_recursos.py; PRUEBA=1 ENVIO_AUTO=1 python3 dm_recursos.py; exit 0 ;;
+          esac
+          git config user.name bioandante-bot; git config user.email bot@users.noreply.github.com
+          git add dm.json; git diff --cached --quiet || (git commit -qm "dm: ${{ inputs.modo }}" && for i in 1 2 3 4 5; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done)
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}

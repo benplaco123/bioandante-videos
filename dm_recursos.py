@@ -16,6 +16,7 @@ WEB = f"https://{REPO.split('/')[0]}.github.io/{REPO.split('/')[1]}/"
 DIAG = os.environ.get('DIAG') == '1'
 PRUEBA = os.environ.get('PRUEBA') == '1' or DIAG
 REPASO = os.environ.get('REPASO') == '1'   # one-off: read ~2 months of DMs and record in dm.json who already got it by hand; sends nothing
+REINTENTO = os.environ.get('REINTENTO') == '1'   # one-off, asked by the user: also try those whose 24 h already closed (Meta usually refuses)
 NO_SIGUE = 'Aún no me sigues 🙂 Sígueme en @bio.andante y vuelve a escribirme «LISTO», y te lo mando.'
 AHORA = datetime.datetime.now(datetime.timezone.utc)
 ahora = lambda: datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
@@ -23,6 +24,7 @@ hace = lambda h: (AHORA - datetime.timedelta(hours=h)).isoformat()[:19]
 HOY = AHORA.strftime('%Y-%m-%d')
 norm = lambda s: unicodedata.normalize('NFD', (s or '')).encode('ascii', 'ignore').decode().upper()
 oc = lambda u: (u or '?')[:3] + '…'   # the run logs are public (public repo): never a full username
+quien = lambda u, sid: f'{oc(u)} [{sid}]' if REINTENTO else oc(u)   # the IG id means nothing outside dm.json: lets the user find them
 
 # settings: dm_ajustes.json; each one can be overridden by an environment variable for a single test
 A = {'envio_auto': False, 'tope_dia': 80, 'tope_vuelta': 4, 'pausa_segundos': [20, 50], 'aviso_publico': True,
@@ -86,7 +88,8 @@ def escribe(path, data, que):
     else: print('  ok', que)
     return r
 
-manda = lambda sid, message, que: escribe(f'{U}/messages', {'recipient': json.dumps(sid), 'message': json.dumps(message)}, que)
+manda = lambda sid, message, que, **extra: escribe(f'{U}/messages', {'recipient': json.dumps(sid), 'message': json.dumps(message), **extra}, que)
+HUMANO = {'messaging_type': 'MESSAGE_TAG', 'tag': 'HUMAN_AGENT'}   # Meta allows a person's own reply up to 7 days, if the app has that permission
 
 R = json.load(open('recursos.json'))
 # TUBO, but also Tuboo, Tubi, Tuboooo, Tubooo9, tubos (19 nov: seven people wrote it like that and never got their DM); not tuberculosis
@@ -116,7 +119,7 @@ def otro_de(c):
 # 1 · who wrote LISTO (or the keyword) by DM: deliver, the window that closes first goes first
 pend = {sid: p for sid, p in st['personas'].items() if not p.get('enviado')}
 cands, fuera, a_mano = [], 0, 0
-conv = [] if PARADO[0] else conversaciones(24 * 60 if DIAG or REPASO else 24, 1200 if DIAG or REPASO else 300)
+conv = [] if PARADO[0] else conversaciones(24 * 60 if DIAG or REPASO or REINTENTO else 24, 1200 if DIAG or REPASO or REINTENTO else 300)
 lim24 = hace(23.5)   # a margin: Meta counts 24 h from their last message, and a run takes minutes
 diag = {'conversaciones leídas': len(conv), 'pendientes': len(pend), 'pendientes con conversación': 0, 'nunca contestaron': 0,
         'contestaron otra cosa': 0, 'escribieron LISTO o TUBO': 0, 'de esos, aún en plazo (24 h)': 0,
@@ -155,7 +158,9 @@ for c in conv:
         if p and not PRUEBA: p['enviado'] = 'a mano'
         continue
     if p: diag['escribieron LISTO o TUBO'] += 1
-    if ultimo < lim24: fuera += 1; continue
+    if ultimo < lim24:
+        fuera += 1
+        if not REINTENTO: continue
     if p: diag['de esos, aún en plazo (24 h)'] += 1
     cands.append((ultimo, sid, clave, o.get('username') or (p or {}).get('usuario'), piden))
 cands.sort()
@@ -171,9 +176,10 @@ for ultimo, sid, clave, usuario, piden in cands if ENVIO_AUTO else []:
         p = st['personas'][sid] = {'usuario': usuario, 'clave': clave, 'pedido': min(m['created_time'][:19] for m in piden), 'origen': 'dm'}
     p = p if p is not None else {}
     fr = call(sid, fields='is_user_follow_business')
-    if 'error' in fr and tipo_error(fr) != 'límite': print('  no se pudo mirar si sigue', oc(usuario), fr['error'][:120]); continue
+    if 'error' in fr and tipo_error(fr) != 'límite': print('  no se pudo mirar si sigue', quien(usuario, sid), fr['error'][:120]); continue
     # the user (17 nov): trust LISTO. Meta often refuses this one check for hours (a tiny per-app quota) while messages still go out
     sigue = True if 'error' in fr else fr.get('is_user_follow_business')
+    if REINTENTO: print('  sigue:', 'no se sabe (límite de Meta)' if 'error' in fr else ('sí' if sigue else 'NO'), quien(usuario, sid))
     if not PRUEBA: p['visto'], p['revisado'] = nuevo, ahora()[:19]
     rec = R[clave]
     if sigue:
@@ -181,15 +187,19 @@ for ultimo, sid, clave, usuario, piden in cands if ENVIO_AUTO else []:
         if rec.get('enlace'):   # HTML tool: the link goes inside the thanks ({enlace})
             r = manda({'id': sid}, {'text': rec['gracias'].replace('{enlace}', rec['enlace'] if rec['enlace'].startswith('http') else WEB + rec['enlace'])}, f'{clave} (enlace) a {oc(usuario)}')
         else:
-            r = manda({'id': sid}, {'attachment': {'type': 'image', 'payload': {'url': WEB + rec['imagen']}}}, f'{clave} (imagen) a {oc(usuario)}')
-            if r and 'error' not in r: manda({'id': sid}, {'text': rec['gracias']}, f'{clave} (gracias) a {oc(usuario)}')
+            img = {'attachment': {'type': 'image', 'payload': {'url': WEB + rec['imagen']}}}
+            r = manda({'id': sid}, img, f'{clave} (imagen) a {quien(usuario, sid)}')
+            extra = {}
+            if REINTENTO and r and r.get('tipo') == 'fuera de plazo' and ultimo > hace(24 * 7):
+                extra = HUMANO; r = manda({'id': sid}, img, f'{clave} (imagen, respuesta personal) a {quien(usuario, sid)}', **extra)
+            if r and 'error' not in r: manda({'id': sid}, {'text': rec['gracias']}, f'{clave} (gracias) a {quien(usuario, sid)}', **extra)
         if r and 'error' not in r:
             if not PRUEBA: p['enviado'] = ahora()
         elif r and r.get('tipo') in ('fuera de plazo', 'no disponible') and not PRUEBA: p['sin_entrega'] = r['tipo']
     elif not p.get('aviso_no_sigue'):
-        r = manda({'id': sid}, {'text': NO_SIGUE}, f'aún no sigue: {oc(usuario)}')
+        r = manda({'id': sid}, {'text': NO_SIGUE}, f'aún no sigue: {quien(usuario, sid)}')
         if r and 'error' not in r and not PRUEBA: p['aviso_no_sigue'] = ahora()
-    else: print('  sigue sin seguir', oc(usuario))
+    else: print('  sigue sin seguir', quien(usuario, sid))
     if PARADO[0]: break
 
 # 2 · comments that ask for a resource (Instagram only lets you answer privately within 7 days)
