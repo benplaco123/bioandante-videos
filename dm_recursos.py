@@ -146,6 +146,11 @@ for c in conv:
     primero = desde if p else min(m['created_time'][:19] for m in piden)
     if any((m.get('from') or {}).get('id') != sid and m['created_time'][:19] > primero and (m.get('message') or '') not in auto for m in msgs):
         a_mano += 1
+        if DIAG:
+            for m in msgs:
+                if (m.get('from') or {}).get('id') != sid and m['created_time'][:19] > primero and (m.get('message') or '') not in auto:
+                    k = 'nuestro: ' + ((m.get('message') or '(sin texto: imagen)')[:45]) + (' | pedido ' + (p or {}).get('pedido', '')[:10])
+                    diag.setdefault('a mano', {})[k] = diag.setdefault('a mano', {}).get(k, 0) + 1
         if p and not PRUEBA: p['enviado'] = 'a mano'
         continue
     if p: diag['escribieron LISTO o TUBO'] += 1
