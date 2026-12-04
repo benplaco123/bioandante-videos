@@ -97,5 +97,17 @@
   "youtube": true,
   "prueba": false,
   "portada": "cafe-al-bano-portada.jpg"
+ },
+ {
+  "nombre": "alcohol-moderado",
+  "hora": "2026-12-10T20:36:00+01:00",
+  "video": "alcohol-moderado.mp4",
+  "portada": "alcohol-moderado-portada.jpg",
+  "texto": "¿Una copa de vino al día es buena para el corazón? 🍷 107 estudios dicen que no protege.\n\n📌 Muchos estudios antiguos metían en el grupo de «no bebedores» a gente que había dejado el alcohol porque ya estaba enferma. Así, beber poco parecía proteger.\n📌 Al separar a esos exbebedores, la protección desaparece: no hay menos mortalidad por debajo de 25 g de alcohol al día · Zhao et al., JAMA Network Open 2023 (107 estudios, 4,8 millones de personas).\n🧬 Los estudios genéticos, que evitan buena parte de esa trampa, tampoco encuentran protección frente al ictus · Millwood et al., The Lancet 2019.\n📌 Con 2 bebidas al día, el riesgo de morir por causas del alcohol a lo largo de la vida es de unas 40 por cada 1.000 personas (≈1 de cada 25), en hombres y en mujeres · George et al., J Stud Alcohol Drugs 2026.\n📌 Incluso con 1 al día hay más muertes por cirrosis, cáncer de boca y de esófago, y accidentes. En menores de 40, ningún efecto protector.\n🍺 Una «bebida» son 13,6 g de alcohol: una lata de cerveza (355 ml) o una copa de vino (150 ml).\n\n⚠️ No toda la evidencia coincide: un informe de las Academias Nacionales de EE. UU. (2024) vio algo menos de mortalidad con consumo moderado, pero con solo 3-4 estudios y más riesgo de cáncer de mama. Las cifras de 2026 son un modelo con datos de EE. UU., no tu riesgo personal, y tienen márgenes amplios.\n\nMándaselo a quien siempre dice lo de la copa de vino 🔁 y sígueme para más ciencia sin humo.\n\nInformación divulgativa: no sustituye la consulta con tu médico.\n\n📄 Zhao J et al. JAMA Netw Open 2023;6(3):e236185\n📄 George S et al. J Stud Alcohol Drugs 2026;87(4):621-638. DOI 10.15288/jsad.25-00435\n📄 Millwood IY et al. Lancet 2019 (China Kadoorie Biobank)\n\n#alcohol #vino #cerveza #salud #ciencia #divulgacion #mitos #corazon",
+  "titulo": "¿Una copa de vino al día es buena para el corazón? 🍷",
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false
  }
 ]
