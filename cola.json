@@ -74,19 +74,6 @@
   "prueba": false
  },
  {
-  "nombre": "natural-quimico",
-  "hora": "2026-12-05T19:59:03+00:00",
-  "video": "natural-quimico.mp4",
-  "texto": "🌿 Que no te engañen con lo «natural»: natural no significa sano.\n\n☠️ A Sócrates lo mató la cicuta, una planta (Platón, Fedón).\n🍇 La belladona es de las plantas más venenosas de Europa… y de ella sale la atropina que se usa en quirófanos.\n🦠 La sustancia más tóxica que se conoce, la toxina botulínica, la fabrica una bacteria. En dosis diminutas es el bótox.\n💜 La dedalera envenena, y en 1785 William Withering la usó para tratar enfermos del corazón: de ahí viene la digoxina.\n🍊 Y la vitamina C de laboratorio es exactamente la misma molécula que la de la naranja.\n\nNatural o de laboratorio no te dice si algo es bueno o malo. Lo que importa es qué es y cuánto: «la dosis hace el veneno» (Paracelso, 1538).\n\nImágenes: láminas de O. W. Thomé (1885) y F. E. Köhler (1887), grabado de Paracelso de A. Hirschvogel (1538) y micrografía de los CDC (dominio público) · Sócrates, grabado de F. Bartolozzi (Yale Center for British Art, CC0).\n\n¿Qué producto «100 % natural» te han intentado vender? Te leo 👇\nSígueme para más ciencia explicada fácil 🧪\n\n#natural #quimica #toxicologia #plantas #medicamentos #salud #bulos #divulgacion #ciencia #bioandante",
-  "titulo": "🌿 Que no te engañen con lo «natural»: natural no significa sano.",
-  "instagram": false,
-  "facebook": false,
-  "youtube": true,
-  "prueba": false,
-  "portada": "natural-quimico-portada.jpg",
-  "intentos": 1
- },
- {
   "nombre": "medicos-cobaya-3d-horizontal",
   "hora": "2026-12-05T20:21:30+00:00",
   "video": "medicos-cobaya-3d-horizontal.mp4",
@@ -121,5 +108,18 @@
   "youtube": true,
   "prueba": false,
   "intentos": 1
+ },
+ {
+  "nombre": "natural-quimico",
+  "hora": "2026-12-05T20:26:38+00:00",
+  "video": "natural-quimico.mp4",
+  "texto": "🌿 Que no te engañen con lo «natural»: natural no significa sano.\n\n☠️ A Sócrates lo mató la cicuta, una planta (Platón, Fedón).\n🍇 La belladona es de las plantas más venenosas de Europa… y de ella sale la atropina que se usa en quirófanos.\n🦠 La sustancia más tóxica que se conoce, la toxina botulínica, la fabrica una bacteria. En dosis diminutas es el bótox.\n💜 La dedalera envenena, y en 1785 William Withering la usó para tratar enfermos del corazón: de ahí viene la digoxina.\n🍊 Y la vitamina C de laboratorio es exactamente la misma molécula que la de la naranja.\n\nNatural o de laboratorio no te dice si algo es bueno o malo. Lo que importa es qué es y cuánto: «la dosis hace el veneno» (Paracelso, 1538).\n\nImágenes: láminas de O. W. Thomé (1885) y F. E. Köhler (1887), grabado de Paracelso de A. Hirschvogel (1538) y micrografía de los CDC (dominio público) · Sócrates, grabado de F. Bartolozzi (Yale Center for British Art, CC0).\n\n¿Qué producto «100 % natural» te han intentado vender? Te leo 👇\nSígueme para más ciencia explicada fácil 🧪\n\n#natural #quimica #toxicologia #plantas #medicamentos #salud #bulos #divulgacion #ciencia #bioandante",
+  "titulo": "🌿 Que no te engañen con lo «natural»: natural no significa sano.",
+  "instagram": false,
+  "facebook": false,
+  "youtube": true,
+  "prueba": false,
+  "portada": "natural-quimico-portada.jpg",
+  "intentos": 2
  }
 ]
