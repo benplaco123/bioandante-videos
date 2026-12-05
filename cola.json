@@ -122,7 +122,7 @@
  },
  {
   "nombre": "medicos-cobaya-3d",
-  "hora": "2026-12-05T17:41:46+00:00",
+  "hora": "2026-12-05T18:03:12+00:00",
   "video": "medicos-cobaya-3d.mp4",
   "portada": "medicos-cobaya-3d-portada.jpg",
   "titulo": "El médico que se bebió el vómito de un enfermo (y tenía razón)",
@@ -154,6 +154,6 @@
   "facebook": false,
   "youtube": true,
   "prueba": false,
-  "intentos": 2
+  "intentos": 3
  }
 ]
