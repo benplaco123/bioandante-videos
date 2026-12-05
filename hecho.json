@@ -726,5 +726,13 @@
   "nombre": "medicos-cobaya-3d",
   "hora_real": "2026-12-05T18:04:55.813091+00:00",
   "youtube": "FALLO HTTP Error 400: Bad Request"
+ },
+ {
+  "nombre": "natural-quimico",
+  "hora_real": "2026-12-05T19:39:03.026773+00:00",
+  "instagram": "https://www.instagram.com/reel/DglDNMevBVd/",
+  "facebook": "https://www.facebook.com/reel/1325496523045199",
+  "youtube": "FALLO HTTP Error 400: Bad Request",
+  "facebook_portada": "ok"
  }
 ]
