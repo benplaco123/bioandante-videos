@@ -744,5 +744,10 @@
   "nombre": "natural-quimico",
   "hora_real": "2026-12-05T20:06:38.244213+00:00",
   "youtube": "FALLO HTTP Error 400: Bad Request"
+ },
+ {
+  "nombre": "medicos-cobaya-3d-horizontal",
+  "hora_real": "2026-12-05T20:22:08.618072+00:00",
+  "youtube": "FALLO HTTP Error 400: Bad Request"
  }
 ]
