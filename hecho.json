@@ -774,5 +774,10 @@
   "nombre": "medicos-cobaya-3d",
   "hora_real": "2026-12-06T09:42:58.933043+00:00",
   "youtube": "FALLO HTTP Error 401: Unauthorized"
+ },
+ {
+  "nombre": "medicos-cobaya-3d-horizontal",
+  "hora_real": "2026-12-06T09:48:20.168029+00:00",
+  "youtube": "FALLO HTTP Error 401: Unauthorized"
  }
 ]
