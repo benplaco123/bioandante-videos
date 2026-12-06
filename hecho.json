@@ -769,5 +769,10 @@
   "nombre": "medicos-cobaya-3d-horizontal",
   "hora_real": "2026-12-05T21:03:53.960165+00:00",
   "youtube": "FALLO HTTP Error 400: Bad Request"
+ },
+ {
+  "nombre": "medicos-cobaya-3d",
+  "hora_real": "2026-12-06T09:42:58.933043+00:00",
+  "youtube": "FALLO HTTP Error 401: Unauthorized"
  }
 ]
