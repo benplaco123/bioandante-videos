@@ -97,15 +97,17 @@ def facebook(path, e):
 
 def youtube(path, e):
     c = json.loads(os.environ['YT_CLIENT'])['installed']
-    a = json.loads(urllib.request.urlopen(c['token_uri'], urllib.parse.urlencode(dict(refresh_token=os.environ['YT_REFRESH'],
+    try: a = json.loads(urllib.request.urlopen(c['token_uri'], urllib.parse.urlencode(dict(refresh_token=os.environ['YT_REFRESH'].strip(),
         client_id=c['client_id'], client_secret=c['client_secret'], grant_type='refresh_token')).encode()).read())['access_token']
+    except urllib.error.HTTPError as x: raise Exception(f"clave {x.code} {x.read()[:200]!r} cliente …{c['client_id'][-12:]}")
     meta = {'snippet': {'title': e.get('titulo', e['nombre'])[:100], 'description': e.get('texto_youtube', e['texto']).replace('<', '‹').replace('>', '›')[:4900], 'categoryId': str(e.get('categoria_youtube', '28')),
         **({'tags': e['etiquetas'][:30], 'defaultLanguage': 'es', 'defaultAudioLanguage': 'es'} if e.get('etiquetas') else {})},
         'status': {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False}}
     r = urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
         data=json.dumps(meta).encode(), headers={'Authorization': 'Bearer ' + a, 'Content-Type': 'application/json',
         'X-Upload-Content-Type': 'video/mp4', 'X-Upload-Content-Length': str(os.path.getsize(path))})
-    loc = urllib.request.urlopen(r).headers['Location']
+    try: loc = urllib.request.urlopen(r).headers['Location']
+    except urllib.error.HTTPError as x: raise Exception(f"subida {x.code} {x.read()[:300]!r}")
     out = subprocess.run(['curl', '-s', '-X', 'PUT', loc, '-H', 'Authorization: Bearer ' + a, '-H', 'Content-Type: video/mp4',
         '--data-binary', '@' + path], capture_output=True, text=True).stdout
     vid = json.loads(out)['id']
