@@ -6,8 +6,13 @@
   "texto": "Pudieras hacer un video donde explique los efectos secundarios del giredestrant?",
   "hora": "2026-12-08T02:53:01+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@gali_ana lo apunto !!"
+   }
+  ],
+  "respondido": true,
   "video": "Cáncer de mama: 25 años esperando una pastilla mejor 💊🎗️\n\nEl cáncer de",
   "enlace": "https://www.instagram.com/reel/Dgf5f5zICTN/"
  },
@@ -164,13 +169,8 @@
   "texto": "👏👏❤️",
   "hora": "2026-12-03T19:41:11+0000",
   "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@breakingcells 🙌❤️ sígueme, que hay más 😉"
-   }
-  ],
-  "respondido": true,
+  "respuestas": [],
+  "respondido": false,
   "video": "Cáncer de mama: 25 años esperando una pastilla mejor 💊🎗️\n\nEl cáncer de",
   "enlace": "https://www.instagram.com/reel/Dgf5f5zICTN/"
  },
