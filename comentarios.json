@@ -849,23 +849,6 @@
   "enlace": "https://www.instagram.com/reel/Df9tvb6lLt1/"
  },
  {
-  "red": "youtube",
-  "id": "UgzpmrsxrF6dbYVmNR94AaABAg",
-  "quien": "@luisfarias6267",
-  "texto": "Déjame adivinar... zurdo!",
-  "hora": "2026-11-20T05:35:07Z",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "@Bio.andante",
-    "texto": "Yo??"
-   }
-  ],
-  "respondido": true,
-  "video": "YouTube",
-  "enlace": "https://youtube.com/shorts/PRtonm74wMM"
- },
- {
   "red": "instagram",
   "id": "18134684935747410",
   "quien": "hectorkernel",
