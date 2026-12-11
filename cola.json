@@ -1,26 +1,14 @@
 [
-  {
-    "nombre": "extraccion-adn",
-    "hora": "2026-12-11T20:36:00+01:00",
-    "video": "extraccion-adn.mp4",
-    "portada": "extraccion-adn-portada.jpg",
-    "texto": "Tu ADN no se ve 🧬 Pero se puede sacar de tus células con sal y un filtro de cristal.\n\n📌 Se usa un kit de columna: un tubito con un filtro de sílice, que es básicamente cristal.\n🧼 Primero se rompen las células con un detergente, y una enzima (la proteinasa K) trocea las proteínas que envuelven el ADN.\n🧂 Luego se añade alcohol y una sal especial (sales de guanidinio, no la sal de cocina). Esa sal le quita al ADN y al cristal la capa de agua que los rodea, y el ADN se pega al filtro.\n🌀 Se centrifuga y se lava con alcohol: todo lo demás atraviesa el filtro y el ADN se queda atrapado.\n💧 Al final se echa un poco de agua sin sal: el ADN se vuelve a rodear de agua, se suelta y cae limpio a un tubo nuevo.\n📄 El método se publicó en 1990: 12 muestras purificadas en menos de 1 hora · Boom et al., J Clin Microbiol 1990.\n🔬 Es el primer paso para una prueba de paternidad, un análisis forense o buscar las mutaciones de un tumor.\n\n⚠️ En el tubo no verás nada: hay tan poco ADN que parece agua. Para saber cuánto hay se mide con luz ultravioleta.\n\nMándaselo a quien esté en prácticas de laboratorio 🔁 y sígueme para más ciencia explicada fácil.\n\n📄 Boom R et al. Rapid and simple method for purification of nucleic acids. J Clin Microbiol 1990;28(3):495-503. DOI 10.1128/jcm.28.3.495-503.1990\n\n#adn #laboratorio #biologia #ciencia #divulgacion #biologiamolecular #genetica #curiosidades",
-    "titulo": "¿Cómo se saca tu ADN? Con sal y cristal 🧬",
-    "instagram": true,
-    "facebook": true,
-    "youtube": true,
-    "prueba": false
-  },
-  {
-    "nombre": "pcr",
-    "hora": "2026-12-12T20:36:00+01:00",
-    "video": "pcr.mp4",
-    "portada": "pcr-portada.jpg",
-    "texto": "Tu ADN, copiado mil millones de veces 🧬 Sin magia: solo subiendo y bajando la temperatura. En el vídeo anterior sacamos el ADN; hoy, cómo se copia.\n\n🧪 En un tubito se mezclan tu ADN, una enzima que copia (la polimerasa), nucleótidos sueltos (las letras A, T, C y G) y dos cebadores: trocitos que marcan dónde empieza y dónde acaba el trozo que se quiere copiar.\n🔥 A 95 °C las dos hebras se separan como una cremallera.\n❄️ A unos 60 °C los cebadores se pegan a su sitio.\n🧱 A 72 °C la enzima recorre cada hebra y pone la letra que encaja: frente a una A, una T; frente a una C, una G.\n✖️ Cada vuelta duplica las copias: 2, 4, 8, 16… En 30 vueltas, más de mil millones (1.073.741.824).\n♨️ El truco es la enzima Taq: viene de Thermus aquaticus, una bacteria de aguas termales, y aguanta el calor. Antes había que añadir enzima nueva en cada vuelta. Se publicó en 1988 (Saiki et al., Science). Kary Mullis, que había inventado la PCR, ganó el Nobel de Química en 1993.\n🟧 Para verlo, las copias se meten en un gel de agarosa con corriente: el ADN tiene carga negativa y avanza hacia el polo +. Con un tinte, brilla como una raya bajo luz ultravioleta.\n🦠 La PCR del covid es una variante: el virus es de ARN, así que primero se pasa a ADN, y la máquina mide la luz en cada vuelta (PCR en tiempo real).\n\nSe usa para saber qué infección tienes, buscar enfermedades en un bebé, elegir el tratamiento de un cáncer, resolver crímenes, hacer pruebas de paternidad o comprobar que la comida es lo que dice la etiqueta.\n\nMándaselo a quien estudie biología 🔁 y sígueme para más ciencia explicada fácil.\n\n📄 Saiki RK et al. Primer-directed enzymatic amplification of DNA with a thermostable DNA polymerase. Science 1988;239(4839):487-491. DOI 10.1126/science.2448875\n\n#pcr #adn #biologiamolecular #laboratorio #biologia #ciencia #divulgacion #genetica",
-    "titulo": "¿Qué hace una PCR? Copia tu ADN 🧬",
-    "instagram": true,
-    "facebook": true,
-    "youtube": true,
-    "prueba": false
-  }
+ {
+  "nombre": "pcr",
+  "hora": "2026-12-12T20:36:00+01:00",
+  "video": "pcr.mp4",
+  "portada": "pcr-portada.jpg",
+  "texto": "Tu ADN, copiado mil millones de veces 🧬 Sin magia: solo subiendo y bajando la temperatura. En el vídeo anterior sacamos el ADN; hoy, cómo se copia.\n\n🧪 En un tubito se mezclan tu ADN, una enzima que copia (la polimerasa), nucleótidos sueltos (las letras A, T, C y G) y dos cebadores: trocitos que marcan dónde empieza y dónde acaba el trozo que se quiere copiar.\n🔥 A 95 °C las dos hebras se separan como una cremallera.\n❄️ A unos 60 °C los cebadores se pegan a su sitio.\n🧱 A 72 °C la enzima recorre cada hebra y pone la letra que encaja: frente a una A, una T; frente a una C, una G.\n✖️ Cada vuelta duplica las copias: 2, 4, 8, 16… En 30 vueltas, más de mil millones (1.073.741.824).\n♨️ El truco es la enzima Taq: viene de Thermus aquaticus, una bacteria de aguas termales, y aguanta el calor. Antes había que añadir enzima nueva en cada vuelta. Se publicó en 1988 (Saiki et al., Science). Kary Mullis, que había inventado la PCR, ganó el Nobel de Química en 1993.\n🟧 Para verlo, las copias se meten en un gel de agarosa con corriente: el ADN tiene carga negativa y avanza hacia el polo +. Con un tinte, brilla como una raya bajo luz ultravioleta.\n🦠 La PCR del covid es una variante: el virus es de ARN, así que primero se pasa a ADN, y la máquina mide la luz en cada vuelta (PCR en tiempo real).\n\nSe usa para saber qué infección tienes, buscar enfermedades en un bebé, elegir el tratamiento de un cáncer, resolver crímenes, hacer pruebas de paternidad o comprobar que la comida es lo que dice la etiqueta.\n\nMándaselo a quien estudie biología 🔁 y sígueme para más ciencia explicada fácil.\n\n📄 Saiki RK et al. Primer-directed enzymatic amplification of DNA with a thermostable DNA polymerase. Science 1988;239(4839):487-491. DOI 10.1126/science.2448875\n\n#pcr #adn #biologiamolecular #laboratorio #biologia #ciencia #divulgacion #genetica",
+  "titulo": "¿Qué hace una PCR? Copia tu ADN 🧬",
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false
+ }
 ]
