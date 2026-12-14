@@ -1,6 +1,30 @@
 [
  {
   "red": "instagram",
+  "id": "17923101783533713",
+  "quien": "bio.andante",
+  "texto": "Pues eso, mucha ayuda de dios pero con el tijeretazo ya veremos 😢. Tú crees que mantendrán el ministerio ?",
+  "hora": "2026-12-14T21:15:38+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "«Que brille en España la ciencia y la investigación». Lo dijo Abascal ",
+  "enlace": "https://www.instagram.com/reel/Dg8VEZoOfey/"
+ },
+ {
+  "red": "instagram",
+  "id": "18136254349829443",
+  "quien": "pedrosanchy",
+  "texto": "Es que la ciencia con la ayuda de dios, que no está científicamente demostrada su existencia, va a requerir mucha fe para creer que va a avanzar",
+  "hora": "2026-12-14T21:03:24+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "«Que brille en España la ciencia y la investigación». Lo dijo Abascal ",
+  "enlace": "https://www.instagram.com/reel/Dg8VEZoOfey/"
+ },
+ {
+  "red": "instagram",
   "id": "18121348706275959",
   "quien": "alexmonzo_nutricionista",
   "texto": "👏👏 cuánto menos mejor",
@@ -420,56 +444,5 @@
   "respondido": false,
   "video": "💉 «La vacuna del sarampión causa autismo». Así nació el bulo… y así se",
   "enlace": "https://www.instagram.com/reel/DgIsa-6k3eI/"
- },
- {
-  "red": "instagram",
-  "id": "18642446077044674",
-  "quien": "javirod_3",
-  "texto": "Estafa climática.",
-  "hora": "2026-11-21T17:14:59+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@javirod_3 qué parte te parece estafa? En la última glaciación la Tierra estaba solo unos 6 °C más fría de media y había hielo encima de media Europa"
-   }
-  ],
-  "respondido": true,
-  "video": "🧊 ¿Dos grados no son nada? Vamos con datos.\n\n🧊 «Dos grados no son nada",
-  "enlace": "https://www.instagram.com/reel/DgAkmXJlHZc/"
- },
- {
-  "red": "instagram",
-  "id": "17921860773516747",
-  "quien": "miguel128070",
-  "texto": "Además ahora va a subir 2 grados en 100-200 años mientras q la glaciación tardo decenas de miles",
-  "hora": "2026-11-21T16:52:41+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@miguel128070 esa es la clave: la salida de la glaciación llevó miles de años y esto va en un siglo o dos. A muchos seres vivos no les da tiempo a adaptarse"
-   }
-  ],
-  "respondido": true,
-  "video": "🧊 ¿Dos grados no son nada? Vamos con datos.\n\n🧊 «Dos grados no son nada",
-  "enlace": "https://www.instagram.com/reel/DgAkmXJlHZc/"
- },
- {
-  "red": "instagram",
-  "id": "18025309538943701",
-  "quien": "milena_gamboablum",
-  "texto": "La gente dice 2 grados no es nada pero porque piensan que es local sin pensar en la media global que es lo que se refiere cuando se habla de la subida de temperatura, 2 grados locales no son mucho y puede ser una temporada mas calurosa de lo normal, pero 2 grados más en la media es mucho, ejemplo nuestro cuerpo, de normal estamos en 36.5°c, si nos calentamos a 38.5°c ya se considera fiebre ademas de que para que la media suba 2 grados en los continentes tienen que subir 4 o mas",
-  "hora": "2026-11-21T16:40:15+0000",
-  "oculto": false,
-  "respuestas": [
-   {
-    "quien": "bio.andante",
-    "texto": "@milena_gamboablum eso es: en un día tu ciudad puede cambiar 15 °C, pero la media de todo el planeta casi no se mueve. Por eso 2 °C globales es muchísimo 🌍"
-   }
-  ],
-  "respondido": true,
-  "video": "🧊 ¿Dos grados no son nada? Vamos con datos.\n\n🧊 «Dos grados no son nada",
-  "enlace": "https://www.instagram.com/reel/DgAkmXJlHZc/"
  }
 ]
