@@ -6,8 +6,13 @@
   "texto": "Sabes cómo se llama al ruido que hacen las cigüeñas con sus picos? Pues te lo digo yo! CROTOREO. Ale, ya sabes una cosita más!! 😄",
   "hora": "2026-12-15T22:06:00+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@eldestwitch 😮😮 ni ideaaaaa 😝😝"
+   }
+  ],
+  "respondido": true,
   "video": "Los nuevos billetes de euro no llevarán puentes inventados: llevarán p",
   "enlace": "https://www.instagram.com/reel/Dg-n1rThun-/"
  },
