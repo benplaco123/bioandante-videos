@@ -873,5 +873,11 @@
   "youtube": "https://youtube.com/shorts/EFQ8bB-RSDM",
   "facebook_portada": "ok",
   "youtube_portada": "ok"
+ },
+ {
+  "nombre": "toros-tve",
+  "hora_real": "2026-12-16T20:44:35.055435+00:00",
+  "facebook": "FALLO 104205331290536/video_reels: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ASiuIe59s4B5UzbEsL62EYJ\"}}",
+  "youtube": "FALLO clave 400 b'{\\n  \"error\": \"invalid_grant\",\\n  \"error_description\": \"Token has been expired or revoked.\"\\n}' cliente …rcontent.com"
  }
 ]
