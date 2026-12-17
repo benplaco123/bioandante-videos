@@ -154,5 +154,29 @@
   "youtube": false,
   "prueba": true,
   "hora": "2026-12-23T20:36:00+01:00"
+ },
+ {
+  "nombre": "sanidad-universal-3d-corta",
+  "video": "sanidad-universal-3d-corta.mp4",
+  "portada": "sanidad-universal-3d-corta-portada.jpg",
+  "texto": "¿Qué vecino prefieres: uno diagnosticado o uno sin diagnosticar? 🏠🦠\n\nAbascal dice que la sanidad será «nacional», no universal, y que a los demás les quedan las urgencias.\n\nPero a la tuberculosis, al sarampión o a la gripe les da igual el pasaporte. Quien no puede ir al médico no se diagnostica, no se trata y sigue contagiando en el metro, en el trabajo o en tu escalera. Cuando llega a urgencias, ya es tarde para él y para los demás.\n\nY encima sale más caro: en Alemania, limitar la atención a los solicitantes de asilo costó más por persona que darles acceso normal.\n\nNadie contagia por su origen. El problema es quedarse sin médico.\n\n⚠️ Las personas y los microbios son un dibujo y no están a escala.\n\n¿Médico para todo el mundo, sí o no? Te leo 👇\nCompártelo 🔁 y sígueme para más.\n\n📄 Fuentes:\n· Bozorgmehr y Razum, PLoS One, 2015 (doi 10.1371/journal.pone.0131483).\n· Declaraciones de Santiago Abascal (corte real al inicio del vídeo).\n· Texturas de tela adaptadas de glsl-studies (Gökay Aydoğan, licencia MIT).\n\n#sanidaduniversal #sanidadpublica #tuberculosis #saludpublica #ciencia #divulgacion #vecinos",
+  "titulo": "¿Qué vecino prefieres? 🏠",
+  "instagram": true,
+  "facebook": false,
+  "youtube": false,
+  "prueba": true,
+  "hora": "2026-12-17T22:58:50+01:00"
+ },
+ {
+  "nombre": "sanidad-universal-3d",
+  "video": "sanidad-universal-3d.mp4",
+  "portada": "sanidad-universal-3d-portada.jpg",
+  "texto": "¿Y si tu vecino tiene tuberculosis y no puede ir al médico? 🏥🔒\n\nAbascal dice que la sanidad va a ser «nacional» y no universal. Pero a una bacteria le da igual de dónde seas: si a alguien no lo diagnostican ni lo tratan, puede seguir contagiando a cualquiera.\n\nEn España ya se probó:\n📅 2012: un decreto deja a los inmigrantes sin papeles solo con urgencias, embarazo y menores.\n🕯️ Un estudio compara su mortalidad antes y después: unas 80 muertes más al año en los tres primeros años.\n🚪 2018: se da marcha atrás.\n\nY en Alemania, limitar la atención a los solicitantes de asilo salió más caro por persona que darles acceso normal.\n\nNadie contagia por su origen. El problema es quedarse sin médico.\n\nPara que no te líes:\n⚠️ Las personas, los colores y los microbios son un dibujo y no están a escala.\n⚠️ Las 80 muertes son una estimación del estudio, no un recuento caso a caso.\n\n¿Médico para todo el mundo, sí o no? Te leo 👇\nCompártelo 🔁 y sígueme para más.\n\n📄 Fuentes:\n· Juanmartí Mestres, López-Casasnovas y Vall Castelló, European Economic Review, 2021.\n· Bozorgmehr y Razum, PLoS One, 2015 (doi 10.1371/journal.pone.0131483).\n· Real Decreto-ley 16/2012 y Real Decreto-ley 7/2018 (BOE).\n· Texturas de tela adaptadas de glsl-studies (Gökay Aydoğan, licencia MIT).\n\n#sanidaduniversal #sanidadpublica #tuberculosis #saludpublica #ciencia #divulgacion #epidemiologia",
+  "titulo": "¿Sin papeles, sin médico? 🏥",
+  "instagram": true,
+  "facebook": false,
+  "youtube": false,
+  "prueba": true,
+  "hora": "2026-12-18T19:30:00+01:00"
  }
 ]
