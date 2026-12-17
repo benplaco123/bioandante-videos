@@ -1,6 +1,30 @@
 [
  {
   "red": "instagram",
+  "id": "17919168009571921",
+  "quien": "jjaraiz1983",
+  "texto": "Mi gata sabe bioquímica porque la tengo al lado del escritorio y cada cierto tiempo cierro el libro y se lo explico 😂",
+  "hora": "2026-12-17T19:35:41+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "Tu gato no te ignora. Te está diciendo otra cosa. 🐱\n\nApartar la mirada",
+  "enlace": "https://www.instagram.com/p/Dg57iSfD60-/"
+ },
+ {
+  "red": "instagram",
+  "id": "18040193564910100",
+  "quien": "asturiesantitaurina",
+  "texto": "Compartimos!",
+  "hora": "2026-12-17T19:30:13+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "🐂 «El toro no sufre». Vale, hablemos de biología.\n\n📺 Almeida avanza qu",
+  "enlace": "https://www.instagram.com/reel/DhBYvTziwFY/"
+ },
+ {
+  "red": "instagram",
   "id": "17915978181567876",
   "quien": "j_r_i_l_a",
   "texto": "ES UNA ABERRACIÓN.",
@@ -27,6 +51,10 @@
    {
     "quien": "bio.andante",
     "texto": "@aliciaggss totalmente 🐂 tú qué harías primero: quitarlas de la tele pública o prohibirlas del todo?"
+   },
+   {
+    "quien": "aliciaggss",
+    "texto": "@bio.andante prohibirlas totalmente"
    }
   ],
   "respondido": true,
@@ -69,6 +97,10 @@
    {
     "quien": "bio.andante",
     "texto": "@3sandrarijackpi a ver si las quitan ya no??"
+   },
+   {
+    "quien": "3sandrarijackpi",
+    "texto": "@bio.andante e que é asa3sinato! Oxalá 🙏🏻!"
    }
   ],
   "respondido": true,
@@ -185,6 +217,10 @@
    {
     "quien": "chaopescao.tv",
     "texto": "@sernajl  ay no! Yo no! Que miedo!"
+   },
+   {
+    "quien": "bolboreta82",
+    "texto": "@sernajl hincar, cateto de mierda, hincar."
    }
   ],
   "respondido": true,
@@ -344,6 +380,10 @@
    {
     "quien": "bio.andante",
     "texto": "@pedrosanchy jaja mucha fe y algo de presupuesto 😅 tú crees que mantendrán el ministerio?"
+   },
+   {
+    "quien": "pedrosanchy",
+    "texto": "@bio.andante si lo mantienen será para darle cupo a VOX asi como de segunda división"
    }
   ],
   "respondido": true,
