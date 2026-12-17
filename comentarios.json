@@ -1,6 +1,18 @@
 [
  {
   "red": "instagram",
+  "id": "17915978181567876",
+  "quien": "j_r_i_l_a",
+  "texto": "ES UNA ABERRACIÓN.",
+  "hora": "2026-12-17T18:21:05+0000",
+  "oculto": false,
+  "respuestas": [],
+  "respondido": false,
+  "video": "🐂 «El toro no sufre». Vale, hablemos de biología.\n\n📺 Almeida avanza qu",
+  "enlace": "https://www.instagram.com/reel/DhBYvTziwFY/"
+ },
+ {
+  "red": "instagram",
   "id": "18127994516316177",
   "quien": "aliciaggss",
   "texto": "No a la tortura de animales!!! No a las corridas de toros",
@@ -227,6 +239,10 @@
    {
     "quien": "bio.andante",
     "texto": "@josepbisa gracias! 🙌 tú qué prefieres en los billetes: pájaros o puentes?"
+   },
+   {
+    "quien": "josepbisa",
+    "texto": "@bio.andante Los pájaros, sin duda. No hay mejor representación gráfica de lo rápido  que vuela el dinero!🤣"
    }
   ],
   "respondido": true,
