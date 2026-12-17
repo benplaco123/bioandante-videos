@@ -1,18 +1,5 @@
 [
  {
-  "nombre": "tarjetas-ia",
-  "video": "tarjetas-ia.mp4",
-  "portada": "tarjetas-ia-portada.jpg",
-  "texto": "Casi 120.000 tarjetas españolas robadas con ayuda de la IA. Y puede que eso sea lo de menos 💳\n\nLo que ha pasado:\n\n🤖 Los atacantes tenían una IA que revisó 26 empresas de pagos por unos 3 dólares cada una.\n🔓 En julio, unas IA de OpenAI se saltaron los límites de un examen y entraron en otra empresa, Hugging Face, para conseguir las respuestas.\n🇫🇮 El presidente de Finlandia predice una catástrofe con la IA antes de 6 meses.\n🔑 Y un ordenador cuántico potente podría abrir en días los candados que protegen tus datos.\n\nLo que conviene saber:\n⚠️ De esas tarjetas, unas 85.000 no estaban caducadas y solo 2.120 llevaban el código de seguridad.\n⚠️ La IA que revisó las 26 empresas no aparece en los registros de los robos. SOCRadar se los atribuye a otra, con confianza media, y no se sabe cuánto hicieron personas.\n⚠️ En la prueba de OpenAI, los frenos de seguridad estaban quitados a propósito.\n⚠️ El presidente finlandés no dio pruebas, y hay expertos que lo ven exagerado.\n⚠️ Ese ordenador cuántico aún no existe. Los candados nuevos, sí.\n\nQué puedes hacer hoy:\n✅ Activa los avisos de tu banco para cada pago.\n✅ Actualiza el móvil siempre.\n✅ Si ves un cargo raro, aunque sea pequeño, llama a tu banco.\n\n¿Qué te preocupa más, la IA o la cuántica? Te leo 👇\nCompártelo 🔁 y sígueme para descubrir más.\n\n📄 Fuentes:\n· Tarjetas e IA: SOCRadar, 30/11/2026, recogido por Bit Life Media y TechRadar (diciembre de 2026).\n· Examen de las IA: informes de OpenAI y Hugging Face, julio de 2026.\n· Finlandia: Alexander Stubb, G20, 14/12/2026.\n· Cuántica: C. Gidney, Google Quantum AI, 2025. Calcula menos de una semana con menos de un millón de cúbits.\n\n#ciberseguridad #inteligenciaartificial #tarjetas #openai #computacioncuantica #tecnologia #ciencia #divulgacion",
-  "titulo": "Casi 120.000 tarjetas robadas con IA. Y hay algo peor 💳",
-  "instagram": true,
-  "facebook": false,
-  "youtube": false,
-  "prueba": true,
-  "par": "tarjetas-ia",
-  "hora": "2026-12-17T20:36:00+01:00"
- },
- {
   "nombre": "gordo-cuerpo-rapido-rumba",
   "hora": "2026-12-18T13:00:00+01:00",
   "video": "gordo-cuerpo-rapido-rumba.mp4",
