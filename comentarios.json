@@ -99,6 +99,14 @@
    {
     "quien": "chaopescao.tv",
     "texto": "@sernajl ah bueno! Pues nada te la ponemos a tí"
+   },
+   {
+    "quien": "sernajl",
+    "texto": "@chaopescao.tv  inténtalo"
+   },
+   {
+    "quien": "chaopescao.tv",
+    "texto": "@sernajl  ay no! Yo no! Que miedo!"
    }
   ],
   "respondido": true,
