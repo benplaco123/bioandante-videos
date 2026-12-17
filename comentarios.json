@@ -6,8 +6,13 @@
   "texto": "ES UNA ABERRACIÓN.",
   "hora": "2026-12-17T18:21:05+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@j_r_i_l_a sígueme y comparte 🔁🙏🏻 para más"
+   }
+  ],
+  "respondido": true,
   "video": "🐂 «El toro no sufre». Vale, hablemos de biología.\n\n📺 Almeida avanza qu",
   "enlace": "https://www.instagram.com/reel/DhBYvTziwFY/"
  },
@@ -98,6 +103,10 @@
    {
     "quien": "bio.andante",
     "texto": "@evalilith.art jaja ojalá fuera tan fácil 😅 tú llevas mucho con el veganismo?"
+   },
+   {
+    "quien": "evalilith.art",
+    "texto": "@bio.andante No es por fácil, es por buscar la trampa legal. Sólo un año, desde que se murió Minino no mato ni a los mosquitos. Llevaba 15 años sin comer carne de granja... A lo sumo"
    }
   ],
   "respondido": true,
@@ -352,6 +361,14 @@
    {
     "quien": "bio.andante",
     "texto": "@alexmonzo_nutricionista eso es 🙌 a ti te siguen diciendo lo de la copita para el corazón?"
+   },
+   {
+    "quien": "alexmonzo_nutricionista",
+    "texto": "@bio.andante aún sigue el mito si 😅"
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "@alexmonzo_nutricionista tú lo oirás todos los días imagino 🫠🫠"
    }
   ],
   "respondido": true,
@@ -708,6 +725,10 @@
    {
     "quien": "bio.andante",
     "texto": "@081226.c jajaja con 5 en la de 8 toca tubo de agua sí o sí 😂 qué tal las prácticas de enfermería?"
+   },
+   {
+    "quien": "081226.c",
+    "texto": "@bio.andante pues es lo q hago chaval 🥺"
    }
   ],
   "respondido": true,
