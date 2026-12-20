@@ -10,6 +10,10 @@
    {
     "quien": "bio.andante",
     "texto": "@seila_dietista es que todos lo son no?"
+   },
+   {
+    "quien": "seila_dietista",
+    "texto": "@bio.andante ¡Sin duda!"
    }
   ],
   "respondido": true,
