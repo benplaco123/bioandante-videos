@@ -6,8 +6,13 @@
   "texto": "¿Es que hay que elegir? ❤️",
   "hora": "2026-12-19T21:43:23+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "@seila_dietista es que todos lo son no?"
+   }
+  ],
+  "respondido": true,
   "video": "5 descubrimientos que cambiaron la historia para siempre. Y casi nadie",
   "enlace": "https://www.instagram.com/p/Dg55IBcD4Hj/"
  },
@@ -86,6 +91,10 @@
    {
     "quien": "pedrosanchy",
     "texto": "@bio.andante a ver, desayuno, sobremesa y merienda 3 cubos de café (italiana de 6 tazas para mi solo). En la bici entre semana salidas de 2 horas si hay series 100 mg de cafeína en gel de Chos y los fines de semana, rutas largas 200 mg de cafeína y un café solo doble a mitad de salida. Cada gel con 100 mg es almo mas que un expreso doble. El día que mas unos 1900 mg de cafeína. En carreras de fondo de 7/9 horas no te cuento aunque voy alternando geles con y sin"
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "@pedrosanchy 😳😳😳 no te dormirás no!!"
    }
   ],
   "respondido": true,
