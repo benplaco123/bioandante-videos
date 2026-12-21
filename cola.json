@@ -1,17 +1,5 @@
 [
  {
-  "nombre": "alcoholimetro",
-  "video": "alcoholimetro.mp4",
-  "portada": "alcoholimetro-portada.jpg",
-  "texto": "Moneda en la boca, chicle, caramelo de menta… ¿alguno te salva del alcoholímetro? 🎄🚗\n\nSpoiler: ninguno. Y la razón está dentro del aparato:\n\n🔋 Cuando soplas, el aire llega al sensor: una pastilla con platino por las dos caras. Ojo, no es la pila que da energía al aparato (esa es la batería). Esta pastilla no guarda energía: produce corriente con el alcohol de tu aliento.\n🍷 El platino agarra el alcohol de tu aliento y lo convierte en ácido acético, el ácido del vinagre.\n⚡ Al hacerlo suelta electrones: cuanto más alcohol, más corriente. Esa corriente es la cifra de la pantalla.\n🫁 Pero el aparato quiere el aire del fondo de los pulmones. Ahí la sangre suelta parte de su alcohol al aire: en España se cuenta que ese aire lleva unas 2.000 veces menos que la sangre (0,25 mg/l en aire = 0,5 g/l en sangre).\n\nPor eso la moneda, el chicle y la menta no sirven: solo tapan el olor de la boca, y el alcohol sale de la sangre.\n\nPara que no te líes:\n⚠️ Límite general: 0,25 mg/l en aire (0,15 si eres conductor novel o profesional).\n⚠️ De 0,25 a 0,50: 500 € y 4 puntos (1.000 € si reincides). Más de 0,50: 1.000 € y 6 puntos. Más de 0,60 ya es delito.\n⚠️ Estos días la DGT hace controles especiales de Navidad.\n⚠️ El 2.000 es una media: en otros países usan 2.100, y cambia un poco de una persona a otra.\n⚠️ Los colores, las moléculas y las piezas del vídeo son un dibujo, no están a escala.\n\nLo único que funciona: si vas a conducir, no bebas. 🥂❌\n\n¿Conocías algún otro «truco»? Te leo 👇\nMándaselo a quien conduce después de la cena 🔁 y sígueme para descubrir más.\n\n📄 Fuentes:\n· Sensor del alcoholímetro (en inglés, «fuel cell»): Wikipedia, «Breathalyzer», y patente US9038436B2.\n· Multas y límites: DGT, notas de prensa del 15 dic 2025, 11 jul 2025 y 16 dic 2024.\n· Trucos que no funcionan: Motor16, Motor.es, Carwow y Autofácil.\n\n#alcoholimetro #navidad #dgt #conducir #alcohol #ciencia #divulgacion #curiosidades #salud",
-  "titulo": "¿Alguno engaña al alcoholímetro? 🎄🚗",
-  "instagram": true,
-  "facebook": false,
-  "youtube": false,
-  "prueba": true,
-  "hora": "2026-12-21T20:30:00+01:00"
- },
- {
   "nombre": "test-100-canceres-electronica",
   "hora": "2026-12-22T16:00:00+01:00",
   "video": "test-100-canceres-electronica.mp4",
