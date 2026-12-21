@@ -10,6 +10,10 @@
    {
     "quien": "bio.andante",
     "texto": "Piensas que solo quieren recaudar ??"
+   },
+   {
+    "quien": "el_press_banca",
+    "texto": "@bio.andante obviamente"
    }
   ],
   "respondido": true,
