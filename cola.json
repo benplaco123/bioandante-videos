@@ -1,17 +1,5 @@
 [
  {
-  "nombre": "test-embarazo",
-  "video": "test-embarazo.mp4",
-  "portada": "test-embarazo-portada.jpg",
-  "texto": "Tres minutos, dos rayas y tu vida ya no es la misma. ¿Pero cómo lo sabe un trozo de papel? 🤰\n\nPorque esconde una trampa microscópica:\n\n💧 La orina sube por el papel y se encuentra con miles de anticuerpos: unas piezas con forma de Y que solo agarran la hormona del embarazo. Cada uno lleva pegada una bolita.\n✨ En muchos tests esa bolita es de oro. Es tan pequeña (unas 2.000 veces más fina que un pelo) que no se ve dorada, se ve rosa o roja.\n🪤 Más adelante hay otros anticuerpos clavados al papel. Agarran la hormona por el otro lado y la dejan ahí, con su bolita.\n🔴 Se juntan miles de bolitas y aparece la raya.\n✅ La otra raya es la de control. Solo dice que el test ha funcionado.\n\n¿Y el digital? Dentro lleva el mismo tipo de tira. Una luz la alumbra, un sensor busca la raya y la pantalla te lo escribe.\n\nPara que no te líes:\n⚠️ No abras un test digital: lleva pilas, y el resultado que vale es el de la pantalla, no las rayas de dentro.\n⚠️ Lee cada test cuando diga su prospecto. Algunos tardan tres minutos, otros más.\n⚠️ Si tienes dudas con el resultado, repítelo a los pocos días o habla con tu médico o farmacéutico.\n⚠️ No todas las tiras de este tipo usan oro: también las hay con bolitas de plástico teñido.\n⚠️ Los colores y las formas del vídeo son un dibujo. En la realidad todo eso es muchísimo más pequeño, y no está a escala.\n\n¿Tú sabías lo del oro? Te leo 👇\nCompártelo 🔁 y sígueme para descubrir más.\n\n📄 Fuentes:\n· FDA, expediente K200913 (test digital: tira, luces y lector).\n· Prospecto de Clearblue (pilas, no desmontar).\n· Bolitas de oro: FDA, expedientes K043443 y K123844, y manual de nanoComposix (oro de 40 nanómetros).\n· Desmontaje de un test digital: Foone, 2020, vía Hackaday.\n\n#embarazo #testdeembarazo #anticuerpos #ciencia #divulgacion #salud #biologia #curiosidades",
-  "titulo": "¿Cómo sabe un papel que estás embarazada? 🤰",
-  "instagram": true,
-  "facebook": false,
-  "youtube": false,
-  "prueba": true,
-  "hora": "2026-12-22T20:36:00+01:00"
- },
- {
   "nombre": "herpes-labial",
   "video": "herpes-labial.mp4",
   "portada": "herpes-labial-portada.jpg",
