@@ -1,17 +1,5 @@
 [
  {
-  "nombre": "test-100-canceres-electronica",
-  "hora": "2026-12-22T16:00:00+01:00",
-  "video": "test-100-canceres-electronica.mp4",
-  "portada": "test-100-canceres-electronica-portada.jpg",
-  "texto": "Por tu sangre viajan restos de tus células, y cada uno lleva escrito de qué órgano viene. Este análisis los lee 🔎\n\nSi uno está mal escrito, puede ser la señal de un tumor. Y como el nombre del órgano todavía se entiende, los médicos saben por dónde empezar a mirar.\n\nEs la idea de Galleri, el primer análisis de este tipo que aprueba Estados Unidos (15 de diciembre de 2026). Según la empresa que lo fabrica, GRAIL, reconoce unos 100 tipos y subtipos de cáncer.\n\nLo bueno 👍\nEn el estudio, 77 de cada 100 avisos resultaron ser cáncer. Y busca algunos que hoy no tienen prueba de rutina, como el de páncreas.\n\nLo que falta ✋\nEncontró 35 de cada 100 cánceres detectados durante el año siguiente: un resultado limpio no significa que no haya nada. Y todavía no está demostrado que salve vidas; en un gran ensayo británico no se cumplió el objetivo principal.\n\nPor eso no sustituye a la mamografía, la citología ni a ninguna de tus revisiones. Es para mayores de 50, con receta, y cuesta 799 dólares.\n\n(Las «etiquetas» del vídeo son una comparación: en el ADN son marcas químicas, la metilación.)\n\n¿Querrías saberlo antes de notar nada, o prefieres no saberlo? Cuéntamelo 💬\nSi conoces a alguien a quien le interese, pásaselo, y sígueme para más ciencia sin complicaciones.\n\nFuentes: FDA (15/12/2026, estudio PATHFINDER 2) · GRAIL, nota de prensa (dic. 2026) · Moss et al., Nature Communications 2018, 9:5068 · Queen Mary University of London, ensayo NHS-Galleri (2026) · USPSTF 2019, cribado de páncreas.\n\n#galleri #deteccionprecoz #biotecnologia #genetica #saludpublica #noticiasdeciencia",
-  "instagram": true,
-  "facebook": false,
-  "youtube": false,
-  "prueba": true,
-  "par": "test-100-canceres"
- },
- {
   "nombre": "test-embarazo",
   "video": "test-embarazo.mp4",
   "portada": "test-embarazo-portada.jpg",
