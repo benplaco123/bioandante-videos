@@ -10,5 +10,113 @@
   "youtube": false,
   "prueba": false,
   "hora": "2026-12-25T19:45:00+01:00"
+ },
+ {
+  "nombre": "alcoholimetro",
+  "video": "alcoholimetro.mp4",
+  "portada": "alcoholimetro-portada.jpg",
+  "texto": "Moneda en la boca, chicle, caramelo de menta… ¿alguno te salva del alcoholímetro? 🎄🚗\n\nSpoiler: ninguno. Y la razón está dentro del aparato:\n\n🔋 Cuando soplas, el aire llega al sensor: una pastilla con platino por las dos caras. Ojo, no es la pila que da energía al aparato (esa es la batería). Esta pastilla no guarda energía: produce corriente con el alcohol de tu aliento.\n🍷 El platino agarra el alcohol de tu aliento y lo convierte en ácido acético, el ácido del vinagre.\n⚡ Al hacerlo suelta electrones: cuanto más alcohol, más corriente. Esa corriente es la cifra de la pantalla.\n🫁 Pero el aparato quiere el aire del fondo de los pulmones. Ahí la sangre suelta parte de su alcohol al aire: en España se cuenta que ese aire lleva unas 2.000 veces menos que la sangre (0,25 mg/l en aire = 0,5 g/l en sangre).\n\nPor eso la moneda, el chicle y la menta no sirven: solo tapan el olor de la boca, y el alcohol sale de la sangre.\n\nPara que no te líes:\n⚠️ Límite general: 0,25 mg/l en aire (0,15 si eres conductor novel o profesional).\n⚠️ De 0,25 a 0,50: 500 € y 4 puntos (1.000 € si reincides). Más de 0,50: 1.000 € y 6 puntos. Más de 0,60 ya es delito.\n⚠️ Estos días la DGT hace controles especiales de Navidad.\n⚠️ El 2.000 es una media: en otros países usan 2.100, y cambia un poco de una persona a otra.\n⚠️ Los colores, las moléculas y las piezas del vídeo son un dibujo, no están a escala.\n\nLo único que funciona: si vas a conducir, no bebas. 🥂❌\n\n¿Conocías algún otro «truco»? Te leo 👇\nMándaselo a quien conduce después de la cena 🔁 y sígueme para descubrir más.\n\n📄 Fuentes:\n· Sensor del alcoholímetro (en inglés, «fuel cell»): Wikipedia, «Breathalyzer», y patente US9038436B2.\n· Multas y límites: DGT, notas de prensa del 15 dic 2025, 11 jul 2025 y 16 dic 2024.\n· Trucos que no funcionan: Motor16, Motor.es, Carwow y Autofácil.\n\n#alcoholimetro #navidad #dgt #conducir #alcohol #ciencia #divulgacion #curiosidades #salud",
+  "titulo": "¿Alguno engaña al alcoholímetro? 🎄🚗",
+  "instagram": false,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-24T17:00:00+01:00"
+ },
+ {
+  "nombre": "cellgemma-holo",
+  "video": "cellgemma-holo.mp4",
+  "portada": "cellgemma-holo-portada.jpg",
+  "texto": "Hay tumores que el sistema inmune no ve. Google ha usado una inteligencia artificial para encenderlos 🎯🧬\n\nLas células CAR-T son soldados del sistema inmune entrenados para cazar tumores. Se guían por una señal en la superficie del tumor, una proteína llamada GPNMB. El problema: algunos tumores casi no la tienen, son invisibles para ellos, y los soldados pasan de largo.\n\nAhí entra CellGemma, el nuevo modelo de Google DeepMind. Cada célula tiene unos 20.000 genes, como recetas, y según cuáles estén encendidos es de piel, de hígado o de tumor. CellGemma lee esa lista como una frase y predice qué cambia cuando entra un fármaco. Aprendió de más de 564 millones de estados de células.\n\nCon ella buscaron, entre unos 15.000 fármacos y más de un millón de pruebas virtuales, los que hacen que el tumor encienda su señal. Luego lo probaron de verdad en el laboratorio, con células de cáncer de tiroides: varios funcionaron, el tumor se llenó de señales y las CAR-T lo destruyeron.\n\nCon prudencia: es una prueba de concepto en células en una placa, no en personas, y no es un tratamiento. Los resultados los cuenta Google, que creó el modelo, y aún los tiene que revisar la comunidad científica.\n\n¿Conoces a alguien que trabaje con células? Etiquétalo 👇 y compártelo con 🔁 si te ha parecido interesante.\n\nFuentes:\n· Google DeepMind · presentación de CellGemma (blog), 1 dic 2026\n· Google DeepMind · página del modelo CellGemma\n· Preprint: «Predicting Transcriptional Responses to Diverse Perturbations with CellGemma»\n\nInformación divulgativa: no sustituye la consulta con tu médico.\n\n#cart #inmunoterapia #cellgemma #googledeepmind #inteligenciaartificial #cancer #ciencia #divulgacion #biologia #ciencianoesaburrida",
+  "titulo": "Una IA de Google destapa tumores invisibles 🎯🧬",
+  "instagram": false,
+  "facebook": false,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-25T18:00:00+01:00"
+ },
+ {
+  "nombre": "centrifuga-tubos",
+  "video": "centrifuga-tubos.mp4",
+  "portada": "centrifuga-tubos-portada.jpg",
+  "texto": "¿Tú también equilibras la centrífuga con un tubo de agua? No siempre hace falta 🧪⚖️\n\nAl girar, cada tubo tira hacia fuera con muchísima fuerza. Si esas fuerzas no se anulan, el rotor se descentra, la centrífuga vibra y hasta puede moverse por la mesa.\n\nPor eso los ponemos por parejas, uno enfrente del otro. Pero tres tubos separados por igual, en triángulo, también se anulan entre ellos. Y como las fuerzas se suman, puedes combinar: una pareja y un triángulo son cinco tubos equilibrados. Sin agua.\n\nHay hasta una regla matemática: en un rotor de 24 huecos puedes equilibrar cualquier número de tubos… menos 1 y 23.\n\n¿Quieres el esquema con todas las combinaciones? Escríbeme TUBO por mensaje en Instagram (@bio.andante) y te lo mando 📩\n\nOjo: todos los tubos tienen que pesar lo mismo, y sigue siempre las instrucciones de tu centrífuga.\n\nFuente de la regla: G. Sivek (2010), «On vanishing sums of distinct roots of unity», Integers 10.\n\n#centrifuga #laboratorio #biologia #ciencia #divulgacion #fisica #labtips #ciencianoesaburrida",
+  "titulo": "¿Equilibras la centrífuga con un tubo de agua? 🧪⚖️",
+  "instagram": false,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-26T16:00:00+01:00"
+ },
+ {
+  "nombre": "giredestrant",
+  "video": "giredestrant.mp4",
+  "portada": "giredestrant-portada.jpg",
+  "texto": "Cáncer de mama: 25 años esperando una pastilla mejor 💊🎗️\n\nEl cáncer de mama más frecuente (7 de cada 10 casos) crece alimentándose de estrógenos. Por eso, después de operarlo, se toma durante 5 años tamoxifeno o un inhibidor de la aromatasa. Funcionan, pero hasta 1 de cada 4 pacientes recae en 5 años, y desde principios de los 2000 ningún tratamiento hormonal nuevo los había superado.\n\nEl giredestrant hace algo distinto: no solo tapa el receptor de estrógeno, hace que la célula lo destruya. En el ensayo lidERA, con más de 4.000 pacientes, a los 3 años la enfermedad había vuelto (o la paciente había fallecido) en el 10,4 % con el tratamiento de siempre y en el 7,6 % con giredestrant. De cada 10 recaídas, se evitan unas 3.\n\nCon prudencia: el seguimiento es de menos de 3 años y este cáncer puede volver mucho después; aún no se sabe si alarga la vida; no se comparó con lo que hoy se añade en los casos de más riesgo (inhibidores de CDK4/6); y a más pacientes se les bajó el pulso (11 % frente a 3 %), casi siempre sin notarlo. El ensayo lo financió Roche, que fabrica el fármaco. La FDA lo aprobó en Estados Unidos el 23 de noviembre; en Europa todavía no está autorizado.\n\n¿Sabías que hay cuatro tipos principales de cáncer de mama? Si quieres entenderlos bien, mira el vídeo de mi compañero Saúl, @breakingcells 👈\n\nFuentes:\n· Geyer et al., NEJM 2026 (ensayo lidERA) · doi 10.1056/NEJMoa2608669\n· FDA · aprobación del 23 nov 2026\n· NCI SEER · subtipos de cáncer de mama\nFoto (recortada): Ed Uthman · CC BY 2.0 · https://commons.wikimedia.org/wiki/File:Invasive_Lobular_Carcinoma,_Estrogen_Receptor_(42352322550).jpg\n\nInformación divulgativa: no sustituye la consulta con tu médico.\n\n#cancerdemama #cancer #oncologia #ciencia #divulgacion #medicina #biologia #salud #ciencianoesaburrida",
+  "titulo": "Cáncer de mama: 25 años esperando una pastilla mejor 💊🎗️",
+  "instagram": false,
+  "facebook": false,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-26T20:00:00+01:00"
+ },
+ {
+  "nombre": "gata-tres-colores",
+  "video": "gata-tres-colores.mp4",
+  "portada": "gata-tres-colores-portada.jpg",
+  "texto": "¿Tu gato tiene estos tres colores? Entonces es gata, casi seguro. 🐈\n\nY la culpa es de un cromosoma, el X:\n\n🧡 La orden «naranja» o «negro» va escrita en el X. En cada X solo cabe una. (El blanco va aparte: es pelo sin pintar.)\n♂️ El macho tiene un solo X: le toca un color o el otro.\n♀️ La hembra tiene dos, uno de su madre y otro de su padre. Puede llevar las dos órdenes.\n🎲 Cuando es una bolita de células, cada una apaga un X al azar. Sus hijas heredan lo que eligió: una familia de células, una mancha.\n\nY tu madre también está hecha a manchas. Y tú, si eres mujer, igual. Solo que no se os ven.\n\nPara que no te líes:\n⚠️ «Casi» seguro: hay machos de tres colores, pero son muy raros. Muchos tienen un X de más o mezclan dos tipos de células.\n⚠️ Una hembra también puede ser toda naranja o toda negra, si sus dos X llevan la misma orden.\n⚠️ Lo habitual en una mujer son dos X, pero hay excepciones.\n⚠️ El X apagado no se apaga del todo: algunos de sus genes siguen funcionando.\n⚠️ Lo que cambia el color a naranja es un trocito de ADN que falta junto al gen ARHGAP36. Cómo lo enciende exactamente aún se está investigando.\n⚠️ Las células, los cromosomas y las caritas de gato son un dibujo: no están a escala. Las franjas de la espalda son una forma de verlo, no su dibujo exacto.\n\n¿Tienes una gata así en casa? Enséñanosla 👇\n\n📄 Fuentes:\n· Kaelin et al., Current Biology, 2025 (gen del color naranja).\n· Toh et al., Current Biology, 2025 (gen del color naranja).\n· David et al., G3, 2014 (manchas blancas, gen KIT).\n· Leaman et al., Veterinary Record, 1999 (machos de tres colores).\n· MedlinePlus Genetics (apagado del X).\n\n#gatos #gata #genetica #cromosomas #biologia #ciencia #divulgacion #curiosidades #adn",
+  "titulo": "¿Tres colores? Es gata (casi seguro) 🐈",
+  "instagram": false,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-27T16:00:00+01:00"
+ },
+ {
+  "nombre": "test-embarazo",
+  "video": "test-embarazo.mp4",
+  "portada": "test-embarazo-portada.jpg",
+  "texto": "Tres minutos, dos rayas y tu vida ya no es la misma. ¿Pero cómo lo sabe un trozo de papel? 🤰\n\nPorque esconde una trampa microscópica:\n\n💧 La orina sube por el papel y se encuentra con miles de anticuerpos: unas piezas con forma de Y que solo agarran la hormona del embarazo. Cada uno lleva pegada una bolita.\n✨ En muchos tests esa bolita es de oro. Es tan pequeña (unas 2.000 veces más fina que un pelo) que no se ve dorada, se ve rosa o roja.\n🪤 Más adelante hay otros anticuerpos clavados al papel. Agarran la hormona por el otro lado y la dejan ahí, con su bolita.\n🔴 Se juntan miles de bolitas y aparece la raya.\n✅ La otra raya es la de control. Solo dice que el test ha funcionado.\n\n¿Y el digital? Dentro lleva el mismo tipo de tira. Una luz la alumbra, un sensor busca la raya y la pantalla te lo escribe.\n\nPara que no te líes:\n⚠️ No abras un test digital: lleva pilas, y el resultado que vale es el de la pantalla, no las rayas de dentro.\n⚠️ Lee cada test cuando diga su prospecto. Algunos tardan tres minutos, otros más.\n⚠️ Si tienes dudas con el resultado, repítelo a los pocos días o habla con tu médico o farmacéutico.\n⚠️ No todas las tiras de este tipo usan oro: también las hay con bolitas de plástico teñido.\n⚠️ Los colores y las formas del vídeo son un dibujo. En la realidad todo eso es muchísimo más pequeño, y no está a escala.\n\n¿Tú sabías lo del oro? Te leo 👇\nCompártelo 🔁 y sígueme para descubrir más.\n\n📄 Fuentes:\n· FDA, expediente K200913 (test digital: tira, luces y lector).\n· Prospecto de Clearblue (pilas, no desmontar).\n· Bolitas de oro: FDA, expedientes K043443 y K123844, y manual de nanoComposix (oro de 40 nanómetros).\n· Desmontaje de un test digital: Foone, 2020, vía Hackaday.\n\n#embarazo #testdeembarazo #anticuerpos #ciencia #divulgacion #salud #biologia #curiosidades",
+  "titulo": "¿Cómo sabe un papel que estás embarazada? 🤰",
+  "instagram": false,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-27T19:00:00+01:00"
+ },
+ {
+  "nombre": "herpes-labial",
+  "video": "herpes-labial.mp4",
+  "portada": "herpes-labial-portada.jpg",
+  "texto": "Un beso pudo dejarte un virus en la cabeza. Para siempre. 😳\n\nEs el de la calentura, el herpes labial. Sale en el labio, pero no vive ahí:\n\n💋 Primero se multiplica en el labio y sale la ampolla.\n🩹 La piel se cura, pero algunos virus ya se han colado en un nervio.\n🚶 Dentro del nervio hay motores diminutos que llevan carga (el de este viaje se llama dineína). El virus se sube a uno y viaja gratis hasta el final del cable, más o menos a la altura de la oreja.\n😴 Allí mete su ADN en una neurona y se duerme.\n💊 Las pastillas lo frenan cuando hace copias: cuelan una pieza falsa en la máquina que copia su ADN y la atascan. Dormido no hace ninguna, así que no pueden eliminarlo.\n⏰ Un resfriado, mucho sol o una racha de estrés lo despiertan. Baja por el mismo cable y por eso suele salir en el mismo sitio.\n\nLo llevan casi dos de cada tres personas de menos de 50 años, y la mayoría casi ni lo nota.\n\nPara que no te líes:\n⚠️ Bebés: para un recién nacido puede ser muy grave. Si tienes una calentura, ni un beso. Si un recién nacido tiene ampollas, fiebre, no quiere comer o está muy apagado, a urgencias.\n⚠️ También se contagia sin calentura a la vista, aunque con la herida el riesgo es mayor.\n⚠️ «En la cabeza» no es «en el cerebro»: se esconde en un nudo de nervios que está al lado, dentro del cráneo.\n⚠️ ¿Y el frío? Mucha gente lo nota, pero no está claro que el frío por sí solo lo despierte. Los resfriados, sí.\n⚠️ Los colores y las formas son un dibujo: no está a escala.\n\n¿A ti te sale siempre en el mismo sitio? Te leo 👇\nCompártelo 🔁 y sígueme para descubrir más.\n\n📄 Fuentes:\n· Organización Mundial de la Salud (OMS), herpes simple: 3.800 millones de personas menores de 50 años, el 64 %.\n· NHS (sanidad británica), herpes neonatal y calenturas.\n· DermNet, herpes simple.\n· Cómo viaja y se duerme en las neuronas: PMC6950448 y PMC3989139.\n\n#herpeslabial #calentura #virus #salud #ciencia #divulgacion #biologia #bebes #curiosidades",
+  "titulo": "Un beso pudo dejarte un virus en la cabeza 😳",
+  "instagram": false,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-28T15:30:00+01:00"
+ },
+ {
+  "nombre": "lunar-que-cambia",
+  "video": "lunar-que-cambia.mp4",
+  "portada": "lunar-que-cambia-portada.jpg",
+  "texto": "Tienes un lunar que no se parece a ninguno. Búscalo ahora. 🔍\n\nEse es el que importa. Y no, tener un lunar raro no significa que tengas cáncer. Pero merece que lo miren:\n\n🟤 Debajo de cada lunar hay melanocitos, las células que fabrican tu pigmento.\n🧬 En la mayoría de los lunares comunes un gen, BRAF, cambia. Es como pisar el acelerador: BRAF avisa a MEK, MEK a ERK, y ERK le dice al núcleo «divídete». Con el cambio, ese aviso no se apaga.\n🛑 Pero ese mismo acelerador también activa un freno: la célula crece un poco y se para. Por eso un lunar benigno puede durar décadas.\n💥 El problema llega si se rompen más frenos. Unas células crecen más que otras y el borde se vuelve irregular, aparecen varios colores y la forma deja de ser simétrica.\n🔤 Los dermatólogos usan la regla ABCDE (asimetría, borde, color, diámetro y evolución). La letra que más importa es la última: si cambia, enséñalo.\n\nPara que no te líes:\n⚠️ Cambiar no significa melanoma seguro: hay lunares benignos que cambian con la edad.\n⚠️ «Si no duele, no es nada» es falso: un melanoma puede no doler nada.\n⚠️ Casi 7 de cada 10 melanomas nacen en piel donde no había lunar: una mancha nueva que no se parece a nada también hay que enseñarla.\n⚠️ Esto no diagnostica nada desde casa. Si un lunar crece, sangra, pica o cambia de color, no esperes y ve a tu médico o dermatólogo.\n⚠️ Las células, las proteínas y los frenos son un esquema: no está a escala.\n\n¿Cuál es tu patito feo? Te leo 👇\nCompártelo 🔁 y sígueme para descubrir más.\n\n📄 Fuentes:\n· Abbasi et al., JAMA 2004: regla ABCDE y evolución.\n· Scope et al., Arch Dermatol 2008: signo del patito feo.\n· McNeal et al., eLife 2021: BRAF V600E y parada de la división en melanocitos.\n· Pollock et al., Nature Genetics 2003: BRAF en lunares benignos.\n· Pampena et al., JAAD 2017: la mayoría de los melanomas nacen sin lunar previo.\n\n#lunar #melanoma #piel #dermatologia #cancerdepiel #ciencia #divulgacion #biologia #salud #curiosidades",
+  "titulo": "¿Tienes un lunar que no se parece a ninguno? 🔍",
+  "instagram": false,
+  "facebook": false,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-28T19:30:00+01:00"
+ },
+ {
+  "nombre": "tarjetas-ia-b",
+  "video": "tarjetas-ia-b.mp4",
+  "portada": "tarjetas-ia-b-portada.jpg",
+  "texto": "«Actualización disponible». Y tú: «Más tarde» 📱\n\nNo pasa nada por dejarlo un día. El problema es dejarlo siempre: en esas actualizaciones vienen los arreglos de seguridad y, ahora también, candados nuevos para proteger tus datos 🔐\n\n¿Para qué hacen falta candados nuevos? Porque alguien puede robar hoy tus datos, guardarlos cerrados y esperar años para abrirlos.\n\n¿Y por qué esperar? Porque el candado que protege tu banco o tu historial médico es muy bueno. A un ordenador normal le llevaría millones de años. A uno cuántico muy potente, quizá días.\n\nEse ordenador todavía no existe. Y los candados pensados para resistirlo ya están llegando a móviles y webs.\n\nMientras tanto, la IA ya da sustos hoy:\n💳 Ojo, esto no pasó por no actualizar el móvil, pero enseña cómo está el patio. La empresa de seguridad SOCRadar encontró casi 120.000 tarjetas españolas en el servidor de unos delincuentes que usaban IA. Muchas estaban caducadas, y no se sabe cuánto hizo la máquina y cuánto las personas.\n🧪 En julio, unas IA de OpenAI se saltaron los límites de una prueba, hecha con los frenos quitados a propósito, y entraron en otra empresa.\n🇫🇮 El presidente de Finlandia habla de una catástrofe antes de 6 meses. No dio pruebas y hay expertos que no lo comparten.\n\nDos cosas que puedes hacer en un minuto:\n1️⃣ Pon los avisos de pago en la app de tu banco.\n2️⃣ Instala esa actualización que llevas semanas posponiendo.\n\n¿Cuántas actualizaciones tienes pendientes? Confiesa 👇\nPásaselo a quien siempre le da a «Más tarde» 🔁 y sígueme.\n\n📄 Fuentes: SOCRadar (30/11/2026), vía Bit Life Media y TechRadar · OpenAI y Hugging Face (julio de 2026) · Alexander Stubb, G20 (14/12/2026) · C. Gidney, Google Quantum AI (2025).\n\n#cuantica #privacidad #hackers #ia #banco #seguridad #movil #curiosidades",
+  "titulo": "¿Nunca actualizas el móvil? Mira esto 📱",
+  "instagram": false,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-30T15:30:00+01:00"
  }
 ]
