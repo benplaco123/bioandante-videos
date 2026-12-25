@@ -166,5 +166,17 @@
   "youtube": true,
   "prueba": false,
   "hora": "2026-12-27T20:45:00+01:00"
+ },
+ {
+  "nombre": "henrietta",
+  "video": "henrietta.mp4",
+  "portada": "henrietta-portada.jpg",
+  "texto": "Esta mujer murió en 1951. Sus células siguen vivas hoy. 🧫\n\nSe llamaba Henrietta Lacks. En el hospital le quitaron un trocito del tumor y lo mandaron a un laboratorio sin preguntarle. Allí pasó algo que nadie había visto: sus células no se morían. Se duplicaban cada día.\n\n¿Por qué? Las células normales se dividen unas 50 veces y se paran. En las suyas se había colado un virus, el del papiloma, que quitó los frenos. Eso fue lo que la mató, y es lo que las mantiene vivas.\n\nSe llaman HeLa, por HEnrietta LAcks.\n\nLos matices:\n⚠️ Son células de su tumor, no células sanas.\n⚠️ Firmó la autorización de la operación, pero nadie le dijo que usarían la muestra para investigar. Entonces era habitual.\n⚠️ La cuenta atrás es una comparación: el virus del papiloma 18 desactiva dos frenos de la célula (p53 y Rb) y otra pieza, la telomerasa, hace que la cuenta no llegue a cero.\n⚠️ «Más de cien mil estudios» son publicaciones científicas.\n⚠️ Con la polio, sirvieron para estudiar el virus y probar la vacuna.\n⚠️ La vacuna del papiloma no lleva sus células. Previene la infección, no la cura.\n⚠️ Su familia llegó a acuerdos con dos empresas, en 2023 y en 2026.\n⚠️ Las escenas son un dibujo: colores, tamaños y caras son inventados.\n\n📄 Fuentes:\n· Embryo Project Encyclopedia (Arizona State University), «Henrietta Lacks» y «HeLa Cell Line», 2020.\n· I. Martinez, The Conversation, actualizado en 2026.\n· McGill, Office for Science and Society.\n\n🎨 Algunas texturas están adaptadas de glsl-studies (© 2026 Gökay Aydoğan, licencia MIT). Mapas de la Tierra y la Luna: Solar System Scope (CC BY 4.0).\n\n#henriettalacks #hela #celulas #cancer #vph #vacunas #historiadelaciencia #biologia #ciencia",
+  "titulo": "Murió en 1951. Sus células siguen vivas 🧫",
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "prueba": true,
+  "hora": "2026-12-28T18:00:00+01:00"
  }
 ]
