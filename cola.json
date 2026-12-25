@@ -154,5 +154,17 @@
   "youtube": true,
   "prueba": false,
   "hora": "2026-12-26T18:00:00+01:00"
+ },
+ {
+  "nombre": "desfibrilador",
+  "video": "desfibrilador.mp4",
+  "portada": "desfibrilador-portada.jpg",
+  "texto": "El desfibrilador no arranca el corazón. Lo para. ⚡🫀\n\nUn corazón late cuando casi todas sus células se encogen en orden, siguiendo una señal eléctrica:\n\n🔌 La señal sale de arriba (el nodo sinusal) y se reparte por unos «cables» del propio corazón.\n🟢 Al llegar a cada célula, se suelta calcio.\n💪 Con el calcio, unos hilos gruesos (miosina) agarran a otros finos (actina) y tiran. La célula se encoge.\n\nEn una fibrilación ventricular hay señales dando vueltas por todas partes. Cada trozo se encoge por su lado: el corazón tiembla, pero no bombea.\n\nEl chispazo apaga ese caos de golpe. Y entonces la señal de arriba puede volver a mandar.\n\n🚨 Si alguien se desploma, no responde y no respira con normalidad:\n1️⃣ Llama al 112 y pon el altavoz.\n2️⃣ Empieza el masaje: fuerte y rápido, en el centro del pecho.\n3️⃣ Que alguien traiga un desfibrilador (DEA). Enciéndelo y haz lo que te diga. Lo puede usar cualquiera, y solo da la descarga si hace falta.\n4️⃣ Después de la descarga, sigue con el masaje. No esperes a ver si late.\n\nPara ser exactos:\n⚠️ No siempre funciona, y a veces hacen falta varias descargas.\n⚠️ Con la línea plana (asistolia) la descarga no sirve: lo que toca es masaje y medicación.\n⚠️ El desfibrilador también se usa en otra arritmia, la taquicardia ventricular sin pulso.\n⚠️ En la vida real las palas o parches van en el pecho, no sobre el corazón. En el vídeo están así para que se vea.\n⚠️ Los colores y los tamaños son un dibujo: la electricidad no se ve.\n\n📄 Fuentes:\n· Manual MSD, parada cardiaca y desfibrilación.\n· Resuscitation Council UK, guías 2025.\n· Contracción y calcio: Gambardella y otros (PMC5889357).\n\n🎨 Modelo del corazón: 3DPrintForHealth, NIH 3D 3DPX-001549 (CC0). Rayos adaptados de glsl-studies, de gokayfem (MIT).\n\n#corazon #desfibrilador #rcp #primerosauxilios #biologia #ciencia #divulgacion #salud",
+  "titulo": "El desfibrilador no arranca el corazón: lo para ⚡🫀",
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-27T20:45:00+01:00"
  }
 ]
