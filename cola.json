@@ -142,5 +142,17 @@
   "youtube": true,
   "prueba": false,
   "hora": "2026-12-29T19:45:00+01:00"
+ },
+ {
+  "nombre": "rana-embarazo",
+  "video": "rana-embarazo.mp4",
+  "portada": "rana-embarazo-portada.jpg",
+  "texto": "Hace 80 años, tu test de embarazo podía ser una rana. 🐸\n\nCómo funcionaba:\n\n💉 Le inyectaban a la rana orina de la mujer en la espalda.\n🌙 La dejaban en un tarro toda la noche.\n🥚 Si por la mañana había huevos, la mujer estaba embarazada.\n\n¿El truco? La rana pone huevos cuando le llega una hormona. En el embarazo, el cuerpo fabrica otra muy parecida (la hCG) y parte sale en la orina. La rana la confundía con la suya.\n\nLos test de hoy buscan esa misma hCG, pero con anticuerpos: por eso salen rayas y no huevos.\n\nLos matices:\n⚠️ La rana es Xenopus laevis, la rana de uñas africana. La prueba se usó sobre todo entre los años 30 y los 60.\n⚠️ «Casi siempre»: con ranas bien cuidadas, la fiabilidad que se publicó era cercana al 100 %.\n⚠️ Las 1.500 ranas las importó un laboratorio de Edimburgo en 1937.\n⚠️ Las dos hormonas no son iguales, pero encajan en el mismo sitio.\n⚠️ Quién la inventó se discutió: Lancelot Hogben vio la reacción; Shapiro y Zwarenstein publicaron las primeras pruebas en mujeres.\n⚠️ La escena es un dibujo: los sobres, los colores y los tamaños son inventados.\n\n📄 Fuentes:\n· Gurdon y Hopwood, Int J Dev Biol, 2000.\n· Science History Institute, 2017 y 2025.\n\n🎨 Algunas texturas están adaptadas de glsl-studies (© 2026 Gökay Aydoğan, licencia MIT).\n\n#rana #embarazo #testdeembarazo #hormonas #hcg #historiadelaciencia #biologia #ciencia",
+  "titulo": "Hace 80 años, tu test de embarazo era una rana 🐸",
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "prueba": false,
+  "hora": "2026-12-26T18:00:00+01:00"
  }
 ]
