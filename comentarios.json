@@ -172,8 +172,13 @@
   "texto": "O sea, que no me va a tocar la lotería….😂😂😂😂😂",
   "hora": "2026-12-22T08:53:15+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "bio.andante",
+    "texto": "Jajaja, parece que no 😂 ¿A ti te sale el tendón de la muñeca o no? Sígueme para más vídeos así ✋"
+   }
+  ],
+  "respondido": true,
   "video": "Para un momento y hazlo: pulgar con meñique, y la muñeca un poco hacia",
   "enlace": "https://www.instagram.com/reel/DhF9D1ls_il/"
  },
@@ -247,6 +252,10 @@
    {
     "quien": "bio.andante",
     "texto": "¿Crees que llegará la abolición en España o antes se quedarán sin público?"
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "Ojalá. ¿Crees que llegará por ley o porque se queden sin público? Sígueme, que sigo con estos temas 🐂"
    }
   ],
   "respondido": true,
@@ -264,6 +273,10 @@
    {
     "quien": "bio.andante",
     "texto": "Exacto. ¿Por qué crees que todavía se defiende como cultura?"
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "Exacto. ¿Por qué crees que todavía se defiende como cultura? Sígueme, que sigo con estos temas 🐂"
    }
   ],
   "respondido": true,
@@ -314,6 +327,10 @@
    {
     "quien": "bio.andante",
     "texto": "💔 ¿Qué es lo que más te duele de todo esto? Sígueme, que sigo contándolo con datos."
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "💔 ¿Qué es lo que más te duele de todo esto? Sígueme, que sigo contándolo con datos"
    }
   ],
   "respondido": true,
@@ -331,6 +348,10 @@
    {
     "quien": "bio.andante",
     "texto": "¿Qué crees que busca quien paga por verlo: tradición, espectáculo o costumbre?"
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "Es horrible, sí. ¿Qué crees que busca quien paga por verlo: tradición, espectáculo o costumbre? Sígueme, que sigo con estos temas"
    }
   ],
   "respondido": true,
@@ -348,6 +369,10 @@
    {
     "quien": "bio.andante",
     "texto": "¿Crees que la abolición llegará por ley o por falta de público? Sígueme, que sigo con estos temas."
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "Ojalá. ¿Crees que llegará por ley o porque se queden sin público? Sígueme, que sigo con estos temas 🐂"
    }
   ],
   "respondido": true,
@@ -365,6 +390,10 @@
    {
     "quien": "bio.andante",
     "texto": "¿También en fiestas populares o solo en plazas de toros?"
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "Totalmente. ¿Qué harías primero: quitarlos de la tele pública o prohibirlos del todo? Sígueme, que sigo con estos temas"
    }
   ],
   "respondido": true,
@@ -420,6 +449,10 @@
    {
     "quien": "neferelena",
     "texto": "@bio.andante Pues no creo que el problema esté en el desconocimiento del dato fisiológico o metabólico, sino en que el sufrimiento no se ve o se minimiza porque para los pro tauromaquia es algo cultural y una tragedia artística que se normaliza. Ven bravura en el animal no huída o sufrimiento, muerte digna en la lucha (más que en un matadero), admiran la coreografía y la estética del toreo y del torero, y la valentía, temple y riesgo a la muerte del torero. Nadie se para a empatizar con el animal, y si lo hace, se justifican esos 15min con los 4 años en la dehesa. Sin embargo, no está de más que esos datos salieran en las conversaciones para que la próxima vez más allá de una estocada no pudieran evitar fijarse en lo que está sientiendo el animal."
+   },
+   {
+    "quien": "bio.andante",
+    "texto": "Eso es. Ven bravura donde hay un animal intentando escapar. ¿Crees que el dato cambia algo o ya está todo decidido por costumbre?"
    }
   ],
   "respondido": true,
