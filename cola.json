@@ -40,7 +40,7 @@
   "prueba": true,
   "instagram": true,
   "facebook": false,
-  "youtube": false,
+  "youtube": true,
   "nombre": "creatina-2d",
   "video": "creatina-2d.mp4",
   "portada": "creatina-2d-portada.jpg",
