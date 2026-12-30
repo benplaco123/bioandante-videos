@@ -34,5 +34,24 @@
   "youtube": true,
   "prueba": true,
   "hora": "2026-12-30T20:45:00+01:00"
+ },
+ {
+  "hora": "2027-01-01T20:45:00+01:00",
+  "titulo": "2026: supimos más de lo que entendemos",
+  "prueba": true,
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "etiquetas": [
+   "ciencia",
+   "2026",
+   "biología",
+   "Artemis II",
+   "inteligencia artificial"
+  ],
+  "nombre": "hitos-2026",
+  "video": "hitos-2026.mp4",
+  "portada": "hitos-2026-portada.jpg",
+  "texto": "2026: el año en que supimos más de lo que entendemos.\n\nLetra pequeña:\n💧 SpudCell: estudio aún sin revisar.\n👂 OTOF: un solo tipo de sordera, ensayo pequeño.\n💊 Daraxonrasib: 13,2 meses de mediana frente a 6,7. No cura.\n∞ Riemann: sin publicar en revista. Lo firman un matemático de Anthropic y Claude, la IA con la que hago mis vídeos.\n\nImágenes ilustrativas. Fuentes y créditos, en comentarios."
  }
 ]
