@@ -17,5 +17,46 @@
   "video": "hitos-2026.mp4",
   "portada": "hitos-2026-portada.jpg",
   "texto": "2026: el año en que supimos más de lo que entendemos.\n\nLetra pequeña:\n💧 SpudCell: estudio aún sin revisar.\n👂 OTOF: un solo tipo de sordera, ensayo pequeño.\n💊 Daraxonrasib: 13,2 meses de mediana frente a 6,7. No cura.\n∞ Riemann: sin publicar en revista. Lo firman un matemático de Anthropic y Claude, la IA con la que hago mis vídeos.\n\nImágenes ilustrativas. Fuentes y créditos, en comentarios."
+ },
+ {
+  "hora": "2027-01-02T20:45:00+01:00",
+  "titulo": "La regla de los 5 segundos, a prueba 🍉",
+  "prueba": true,
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "etiquetas": [
+   "ciencia",
+   "biología",
+   "bacterias",
+   "regla de los 5 segundos",
+   "comida"
+  ],
+  "nombre": "cinco-segundos",
+  "video": "cinco-segundos.mp4",
+  "portada": "cinco-segundos-portada.jpg",
+  "texto": "Cada colonia empezó en un segundo en el suelo.\n\nEn el laboratorio, con sandía sobre acero, pasó el 91 % de las bacterias en menos de un segundo. En alfombra, mucho menos. Lo que más cuenta es la humedad. Que te siente mal depende de qué haya en ese suelo.\n\nPlacas recreadas. No abras placas con colonias en casa.\nFuente: Miranda y Schaffner, 2016.\n#bacterias #comida"
+ },
+ {
+  "hora": "2027-01-03T20:45:00+01:00",
+  "prueba": true,
+  "instagram": true,
+  "facebook": false,
+  "youtube": false,
+  "nombre": "tatuaje-latam",
+  "video": "tatuaje-latam.mp4",
+  "portada": "tatuaje-latam-portada.jpg",
+  "texto": "Tu tatuaje no está pintado. Está tragado.\n\nUnas células de tu piel, los macrófagos, se comen la tinta y no logran digerirla. Cuando una muere, la suelta y la vecina se la traga. Por eso dura tanto.\n\n⚠️ Ese relevo se vio en ratones. Que también pase tras el láser es una propuesta de los autores.\n\n📄 Baranska, 2018 (PMC5881467)\n#tatuajes"
+ },
+ {
+  "hora": "2027-01-05T20:45:00+01:00",
+  "prueba": true,
+  "instagram": true,
+  "facebook": false,
+  "youtube": false,
+  "nombre": "hielo-latam",
+  "video": "hielo-latam.mp4",
+  "portada": "hielo-latam-portada.jpg",
+  "texto": "Un hielo en el cuello puede bajarte una migraña. 🧊\n\nBajo esa piel pasa sangre que va a tu cabeza, y el frío podría enfriarla. En 55 personas, a los 30 min el dolor bajó un 32 %; sin frío, subió un 31 %.\n\n⚠️ Estudio pequeño, sin cegar, de quien diseñó el collar. No cura. Si es brutal y repentino, o con fiebre: emergencias.\n\n📄 PMC3727573 · 3D: BodyParts3D, CC BY 4.0\n#migraña"
  }
 ]
