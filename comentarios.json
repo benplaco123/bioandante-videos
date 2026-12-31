@@ -6,8 +6,13 @@
   "texto": "Wao",
   "hora": "2026-12-31T03:42:20+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "Bioandante",
+    "texto": "Dairo Patiño comparte si te gustó!"
+   }
+  ],
+  "respondido": true,
   "video": "El desfibrilador no arranca el corazón. Lo para. ⚡🫀\n\nUn corazón late c",
   "enlace": "https://www.facebook.com/reel/1148760011320691/"
  },
@@ -18,8 +23,13 @@
   "texto": "A",
   "hora": "2026-12-31T01:08:53+0000",
   "oculto": false,
-  "respuestas": [],
-  "respondido": false,
+  "respuestas": [
+   {
+    "quien": "Bioandante",
+    "texto": "Sebastián Chuviru Fajardo comparte si te gustó!"
+   }
+  ],
+  "respondido": true,
   "video": "El desfibrilador no arranca el corazón. Lo para. ⚡🫀\n\nUn corazón late c",
   "enlace": "https://www.facebook.com/reel/1148760011320691/"
  },
