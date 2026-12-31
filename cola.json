@@ -110,8 +110,8 @@
   "titulo": "¿Creatina o colágeno? Mira quién pagó los estudios 💪",
   "prueba": true,
   "instagram": true,
-  "facebook": false,
-  "youtube": false,
+  "facebook": true,
+  "youtube": true,
   "etiquetas": [
    "biología",
    "ciencia",
