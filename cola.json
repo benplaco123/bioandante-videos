@@ -16,7 +16,8 @@
   "nombre": "hitos-2026",
   "video": "hitos-2026.mp4",
   "portada": "hitos-2026-portada.jpg",
-  "texto": "2026: el año en que supimos más de lo que entendemos.\n\nLetra pequeña:\n💧 SpudCell: estudio aún sin revisar.\n👂 OTOF: un solo tipo de sordera, ensayo pequeño.\n💊 Daraxonrasib: 13,2 meses de mediana frente a 6,7. No cura.\n∞ Riemann: sin publicar en revista. Lo firman un matemático de Anthropic y Claude, la IA con la que hago mis vídeos.\n\nImágenes ilustrativas. Fuentes y créditos, en comentarios."
+  "texto": "2026: el año en que supimos más de lo que entendemos.\n\nLetra pequeña:\n💧 SpudCell: estudio aún sin revisar.\n👂 OTOF: un solo tipo de sordera, ensayo pequeño.\n💊 Daraxonrasib: 13,2 meses de mediana frente a 6,7. No cura.\n∞ Riemann: sin publicar en revista. Lo firman un matemático de Anthropic y Claude, la IA con la que hago mis vídeos.\n\nImágenes ilustrativas. Fuentes y créditos, en comentarios.",
+  "comentario": "Fuentes: NASA · FDA · Regeneron · bioRxiv 10.64898/2026.07.01.735724 · Nature · IEEE Spectrum · CNBC.\nImágenes hechas con código. Tierra, Luna y planetas: mapas de la NASA. Naves: Clarence365 (CC BY 4.0). Cerebro y páncreas: BodyParts3D, © The Database Center for Life Science (CC BY 4.0). Oreja: escaneo de Lee Perry-Smith, Infinite-Realities (CC BY 3.0), modificado. Texturas: Gökay Aydoğan, glsl-studies (MIT) y Poly Haven (CC0). Música: «celestial choir 2» (Pixabay)."
  },
  {
   "hora": "2027-01-02T20:45:00+01:00",
@@ -35,7 +36,8 @@
   "nombre": "cinco-segundos",
   "video": "cinco-segundos.mp4",
   "portada": "cinco-segundos-portada.jpg",
-  "texto": "Cada colonia empezó en un segundo en el suelo.\n\nEn el laboratorio, con sandía sobre acero, pasó el 91 % de las bacterias en menos de un segundo. En alfombra, mucho menos. Lo que más cuenta es la humedad. Que te siente mal depende de qué haya en ese suelo.\n\nPlacas recreadas. No abras placas con colonias en casa.\nFuente: Miranda y Schaffner, 2016.\n#bacterias #comida"
+  "texto": "Cada colonia empezó en un segundo en el suelo.\n\nEn el laboratorio, con sandía sobre acero, pasó el 91 % de las bacterias en menos de un segundo. En alfombra, mucho menos. Lo que más cuenta es la humedad. Que te siente mal depende de qué haya en ese suelo.\n\nPlacas recreadas. No abras placas con colonias en casa.\nFuente: Miranda y Schaffner, 2016.\n#bacterias #comida",
+  "comentario": "📄 Fuente: Miranda y Schaffner, 2016, Applied and Environmental Microbiology 82:6490 (PMC5066366).\n\nUsaron una bacteria inofensiva, en laboratorio. El 91 % es sandía sobre acero; de la alfombra a la sandía pasó entre el 0,2 y el 1 %.\n\n🧊 Modelos: Poly Haven (CC0). Texturas: glsl-studies, Gökay Aydoğan (MIT)."
  },
  {
   "hora": "2027-01-05T03:00:00+01:00",
@@ -46,7 +48,8 @@
   "nombre": "hielo-latam",
   "video": "hielo-latam.mp4",
   "portada": "hielo-latam-portada.jpg",
-  "texto": "Un hielo en el cuello puede bajarte una migraña. 🧊\n\nBajo esa piel pasa sangre que va a tu cabeza, y el frío podría enfriarla. En 55 personas, a los 30 min el dolor bajó un 32 %; sin frío, subió un 31 %.\n\n⚠️ Estudio pequeño, sin cegar, de quien diseñó el collar. No cura. Si es brutal y repentino, o con fiebre: emergencias.\n\n📄 PMC3727573 · 3D: BodyParts3D, CC BY 4.0\n#migraña"
+  "texto": "Un hielo en el cuello puede bajarte una migraña. 🧊\n\nBajo esa piel pasa sangre que va a tu cabeza, y el frío podría enfriarla. En 55 personas, a los 30 min el dolor bajó un 32 %; sin frío, subió un 31 %.\n\n⚠️ Estudio pequeño, sin cegar, de quien diseñó el collar. No cura. Si es brutal y repentino, o con fiebre: emergencias.\n\n📄 PMC3727573 · 3D: BodyParts3D, CC BY 4.0\n#migraña",
+  "comentario": "Usaron un collar de gel congelado, no un hielo suelto, delante del cuello durante 30 min. Se inscribieron 101 personas y se analizaron 55. Con hielo suelto, muévelo: quieto puede quemar. También a emergencias si hay debilidad o problemas para hablar o ver.\nSprouse-Blum y col., 2013.\nCabeza y cerebro: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (modificado).\nTexturas: glsl-studies, © 2026 Gökay Aydoğan, licencia MIT (adaptadas)."
  },
  {
   "hora": "2027-01-05T20:45:00+01:00",
@@ -65,7 +68,8 @@
   "nombre": "tatuaje",
   "video": "tatuaje.mp4",
   "portada": "tatuaje-portada.jpg",
-  "texto": "No llevas un tatuaje. Llevas una indigestión.\n\nLa aguja mete tinta y tus defensas se la comen, pero no hay quien la digiera. Muere una, traga otra.\n\n⚠️ El relevo está visto en ratones, no en personas. Lo del láser lo proponen los autores, sin probarlo.\n\n📄 J Exp Med, 2018 · doi 10.1084/jem.20171608\n🧊 3D: DJMaesen y sayshong (CC BY 4.0)\n#tatuaje #piel"
+  "texto": "No llevas un tatuaje. Llevas una indigestión.\n\nLa aguja mete tinta y tus defensas se la comen, pero no hay quien la digiera. Muere una, traga otra.\n\n⚠️ El relevo está visto en ratones, no en personas. Lo del láser lo proponen los autores, sin probarlo.\n\n📄 J Exp Med, 2018 · doi 10.1084/jem.20171608\n🧊 3D: DJMaesen y sayshong (CC BY 4.0)\n#tatuaje #piel",
+  "comentario": "📄 Fuente: Baranska et al., 2018, J Exp Med, doi 10.1084/jem.20171608. En ratones: al eliminar esas células (macrófagos) soltaron la tinta, el dibujo no cambió y a los 90 días la tenían macrófagos nuevos.\n\nEn la piel también captan tinta otras células, como los fibroblastos (Dodig, 2024, PMC11739707).\n\n🧊 Modelos 3D: brazo de DJMaesen y máquina de tatuar de sayshong (Sketchfab, CC BY 4.0), modificados."
  },
  {
   "hora": "2027-01-07T20:45:00+01:00",
@@ -84,7 +88,8 @@
   "nombre": "moscas-volantes",
   "video": "moscas-volantes.mp4",
   "portada": "moscas-volantes-portada.jpg",
-  "texto": "Eso que flota en tu vista está dentro de tu ojo.\n\nSon grumos de fibras en el gel que lo llena, y lo que ves es su sombra en la retina. La mayoría son inofensivas.\n\nVe a urgencias si de golpe ves muchas más, destellos o una cortina oscura.\n\nFuentes: NEI y NHS. No sustituye a tu médico.\n3D CC BY: BodyParts3D, TrentPierce, wipek, alexreed12345.\n#ojos #salud"
+  "texto": "Eso que flota en tu vista está dentro de tu ojo.\n\nSon grumos de fibras en el gel que lo llena, y lo que ves es su sombra en la retina. La mayoría son inofensivas.\n\nVe a urgencias si de golpe ves muchas más, destellos o una cortina oscura.\n\nFuentes: NEI y NHS. No sustituye a tu médico.\n3D CC BY: BodyParts3D, TrentPierce, wipek, alexreed12345.\n#ojos #salud",
+  "comentario": "📄 Fuentes: National Eye Institute, «Floaters» · NHS, «Floaters and flashes in the eyes» · PMC9203484 (el gel del ojo).\n\n🧊 Modelos 3D (CC BY 4.0): cuerpo, ojo, músculos y nervios de BodyParts3D, © The Database Center for Life Science; ojo de cerca de TrentPierce; Palau de les Arts de wipek; MacBook Pro de alexreed12345. Otros: Poly Haven (CC0). Texturas: glsl-studies, Gökay Aydoğan (MIT)."
  },
  {
   "hora": "2027-01-10T20:45:00+01:00",
@@ -103,7 +108,8 @@
   "nombre": "hielo",
   "video": "hielo.mp4",
   "portada": "hielo-portada.jpg",
-  "texto": "Si te empieza una migraña, hielo en el cuello.\n\nProbaron un collar congelado y el mismo sin congelar. Media hora después, con frío el dolor había bajado un tercio; sin frío, había subido un tercio. El porqué aún es una hipótesis.\n\n⚠️ 55 personas; a la mitad les volvió. Si es brutal y repentino, o con fiebre: urgencias.\n\n📄 Sprouse-Blum, 2013 · 🧠 BodyParts3D, CC BY 4.0\n#migraña #cefalea"
+  "texto": "Si te empieza una migraña, hielo en el cuello.\n\nProbaron un collar congelado y el mismo sin congelar. Media hora después, con frío el dolor había bajado un tercio; sin frío, había subido un tercio. El porqué aún es una hipótesis.\n\n⚠️ 55 personas; a la mitad les volvió. Si es brutal y repentino, o con fiebre: urgencias.\n\n📄 Sprouse-Blum, 2013 · 🧠 BodyParts3D, CC BY 4.0\n#migraña #cefalea",
+  "comentario": "Usaron un collar de gel congelado, no un cubito, delante del cuello durante 30 min. Se apuntaron 101 personas y se analizaron 55. Con hielo suelto, muévelo: quieto puede quemar. También a urgencias si hay debilidad o problemas para hablar o ver.\nSin cegar, y firmado por quien diseñó el collar. Sprouse-Blum y col., 2013.\nCabeza y cerebro: BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International (modificado).\nTexturas: glsl-studies, © 2026 Gökay Aydoğan, licencia MIT (adaptadas)."
  },
  {
   "hora": "2027-01-08T20:45:00+01:00",
@@ -122,7 +128,8 @@
   "nombre": "creatina",
   "video": "creatina.mp4",
   "portada": "creatina-portada.jpg",
-  "texto": "¿Creatina o colágeno? Mira quién pagó los estudios.\n\nCreatina: rellena la reserva que gasta el músculo en los últimos segundos de esfuerzo. 3-5 g al día; sin carga, tarda unas 4 semanas.\n\nColágeno: lo digieres en piezas y el cuerpo las reparte. En 23 ensayos la piel mejoraba; en los no pagados por la industria, no.\n\n📄 ISSN 2017 · Myung y Park, 2025\nEuro: caitoor, CC BY 4.0\n#creatina #colágeno"
+  "texto": "¿Creatina o colágeno? Mira quién pagó los estudios.\n\nCreatina: rellena la reserva que gasta el músculo en los últimos segundos de esfuerzo. 3-5 g al día; sin carga, tarda unas 4 semanas.\n\nColágeno: lo digieres en piezas y el cuerpo las reparte. En 23 ensayos la piel mejoraba; en los no pagados por la industria, no.\n\n📄 ISSN 2017 · Myung y Park, 2025\nEuro: caitoor, CC BY 4.0\n#creatina #colágeno",
+  "comentario": "Hay otros suplementos con buenas pruebas (cafeína, por ejemplo): aquí solo se comparan estos dos. «El más barato» es por dosis diaria, con precios orientativos de España de diciembre de 2026. La industria discute cómo se clasificó quién pagó cada ensayo. La digestión del colágeno empieza en el estómago y termina en el intestino.\nTexturas y modelos: glsl-studies (MIT); euro de caitoor, Sketchfab (CC BY 4.0); salas y maderas de Poly Haven (CC0).\nFuentes: posición de la ISSN sobre la creatina, 2017 · Myung y Park, 2025."
  },
  {
   "hora": "2027-01-03T20:45:00+01:00",
@@ -141,7 +148,8 @@
   "nombre": "gemelos",
   "video": "gemelos.mp4",
   "portada": "gemelos-portada.jpg",
-  "texto": "Esos gemelos idénticos empezaron siendo una sola célula.\n\nGemelos idénticos: un óvulo, un espermatozoide y un embrión que se parte en dos. Comparten casi todo su ADN.\n\nMellizos: dos óvulos y dos espermatozoides. Se parecen como dos hermanos. Liberar dos óvulos puede venir de familia; partirse en dos, casi nunca.\n\n📄 Monden 2021 · Jonsson 2021 · MedlinePlus\n#gemelos #genética"
+  "texto": "Esos gemelos idénticos empezaron siendo una sola célula.\n\nGemelos idénticos: un óvulo, un espermatozoide y un embrión que se parte en dos. Comparten casi todo su ADN.\n\nMellizos: dos óvulos y dos espermatozoides. Se parecen como dos hermanos. Liberar dos óvulos puede venir de familia; partirse en dos, casi nunca.\n\n📄 Monden 2021 · Jonsson 2021 · MedlinePlus\n#gemelos #genética",
+  "comentario": "📄 Fuentes de este vídeo\n\n• Cómo se forman y qué viene de familia: MedlinePlus Genetics y genome.gov\n• Cuántos nacen: Monden et al., 2021, Human Reproduction 36(6):1666\n• Las pequeñas diferencias en su ADN: Jonsson et al., 2021, Nature Genetics, doi 10.1038/s41588-020-00755-1\n\nEl momento exacto en que el embrión se parte en dos aún se investiga."
  },
  {
   "hora": "2027-01-09T03:00:00+01:00",
@@ -152,7 +160,8 @@
   "nombre": "tatuaje-latam",
   "video": "tatuaje-latam.mp4",
   "portada": "tatuaje-latam-portada.jpg",
-  "texto": "Tu tatuaje no está pintado. Está tragado.\n\nUnas células de tu piel, los macrófagos, se comen la tinta y no logran digerirla. Cuando una muere, la suelta y la vecina se la traga. Por eso dura tanto.\n\n⚠️ Ese relevo se vio en ratones. Que también pase tras el láser es una propuesta de los autores.\n\n📄 Baranska, 2018 (PMC5881467)\n#tatuajes"
+  "texto": "Tu tatuaje no está pintado. Está tragado.\n\nUnas células de tu piel, los macrófagos, se comen la tinta y no logran digerirla. Cuando una muere, la suelta y la vecina se la traga. Por eso dura tanto.\n\n⚠️ Ese relevo se vio en ratones. Que también pase tras el láser es una propuesta de los autores.\n\n📄 Baranska, 2018 (PMC5881467)\n#tatuajes",
+  "comentario": "Las células se llaman macrófagos. Baranska y col., J Exp Med, 2018: en ratones, al eliminarlos soltaron la tinta, el dibujo no cambió y a los 90 días la tenían macrófagos nuevos.\n🧊 Modelos 3D: brazo de DJMaesen y máquina de tatuar de sayshong (Sketchfab, CC BY 4.0), modificados."
  },
  {
   "hora": "2027-01-02T03:00:00+01:00",
