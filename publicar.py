@@ -2,7 +2,8 @@
 """Se ejecuta en GitHub cada 15 min. Publica lo de cola.json cuya hora ya ha llegado.
 
 Cada entrada: {"nombre", "hora": "2026-11-17T20:45:00+01:00", "video": "<archivo en la release 'cola'>",
-  "texto", "portada_ms" (opcional), "prueba": false, "facebook": true, "youtube": false, "titulo" (para YouTube)}
+  "texto", "portada_ms" (opcional), "prueba": false, "facebook": true, "youtube": false, "titulo" (para YouTube),
+  "comentario" (opcional): primer comentario, con las fuentes, que se pone en cada red nada más publicar}
 Los vídeos esperan como archivos de la release 'cola'; tras publicarse se borran.
 Las claves vienen de los secretos del repositorio y nunca se imprimen.
 """
@@ -21,6 +22,30 @@ def call(path, data=None, tok=IGT):
     except urllib.error.HTTPError as e: raise RuntimeError(path.split('?')[0] + ': ' + e.read().decode()[:300])
 
 NOTAS = {}   # what happened with each cover, saved in hecho.json
+IDS = {}     # id of what has just been published on each network, for the first comment
+
+def primer_comentario(k, e):
+    """First comment (sources and credits). If it fails, the video stays published and is NOT retried: only noted."""
+    t = (e.get('comentario') or '').strip()
+    if not t or k not in IDS: return
+    err = ''
+    for i in range(4):   # a reel just published may take a moment to accept comments
+        if i: time.sleep(20)
+        try:
+            if k == 'youtube':
+                vid, a = IDS[k]
+                urllib.request.urlopen(urllib.request.Request('https://www.googleapis.com/youtube/v3/commentThreads?part=snippet', method='POST',
+                    data=json.dumps({'snippet': {'videoId': vid, 'topLevelComment': {'snippet': {'textOriginal': t}}}}).encode(),
+                    headers={'Authorization': 'Bearer ' + a, 'Content-Type': 'application/json'}), timeout=60).read()
+            else: call(f'{IDS[k]}/comments', {'message': t}, tok=IGT if k == 'instagram' else PT)
+            NOTAS[k + '_comentario'] = 'ok'; print(k, 'comentario OK'); return
+        except urllib.error.HTTPError as x: err = f'{x.code} {x.read()[:200]!r}'
+        except TimeoutError as x: err = 'sin respuesta: puede que esté puesto'; break   # never risk posting it twice
+        except Exception as x:
+            err = str(x)[:200]
+            if 'timed out' in err: break
+    # not the word used for failed networks: programar.py and the clean-up look for that one
+    NOTAS[k + '_comentario'] = 'no se pudo: ' + err; print(k, 'comentario: no se pudo', err)
 
 def portada_de_instagram(e):
     """Facebook/YouTube catch-up of a reel that is already on Instagram: take the cover it has there (same caption)."""
@@ -56,7 +81,7 @@ def instagram(url, e):
         if st.get('status_code') == 'FINISHED': break
         if st.get('status_code') == 'ERROR': raise RuntimeError('Instagram: ' + str(st.get('status')))
         time.sleep(10)
-    p = call(f'{IGID}/media_publish', {'creation_id': c['id']})
+    p = call(f'{IGID}/media_publish', {'creation_id': c['id']}); IDS['instagram'] = p['id']
     return call(f"{p['id']}?fields=permalink").get('permalink')
 
 def carrusel(e):
@@ -74,7 +99,7 @@ def carrusel(e):
     for _ in range(30):
         if call(f"{c['id']}?fields=status_code").get('status_code') == 'FINISHED': break
         time.sleep(5)
-    p = call(f'{IGID}/media_publish', {'creation_id': c['id']})
+    p = call(f'{IGID}/media_publish', {'creation_id': c['id']}); IDS['instagram'] = p['id']
     return call(f"{p['id']}?fields=permalink").get('permalink')
 
 def carrusel_fb(e):
@@ -92,6 +117,7 @@ def facebook(path, e):
     if '"success":true' not in r.stdout: raise RuntimeError('Facebook: ' + r.stdout[:200])
     call(f'{PID}/video_reels', {'upload_phase': 'finish', 'video_id': s['video_id'], 'video_state': 'PUBLISHED',
         'description': e['texto']}, tok=PT)
+    IDS['facebook'] = s['video_id']
     if os.path.exists('p.jpg'): NOTAS['facebook_portada'] = fb_portada(s['video_id'])
     return 'https://www.facebook.com/reel/' + s['video_id']
 
@@ -110,7 +136,7 @@ def youtube(path, e):
     except urllib.error.HTTPError as x: raise Exception(f"subida {x.code} {x.read()[:300]!r}")
     out = subprocess.run(['curl', '-s', '-X', 'PUT', loc, '-H', 'Authorization: Bearer ' + a, '-H', 'Content-Type: video/mp4',
         '--data-binary', '@' + path], capture_output=True, text=True).stdout
-    vid = json.loads(out)['id']
+    vid = json.loads(out)['id']; IDS['youtube'] = (vid, a)
     if os.path.exists('p.jpg'):
         t = subprocess.run(['curl', '-s', '-X', 'POST', f'https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}', '-H', 'Authorization: Bearer ' + a, '-H', 'Content-Type: image/jpeg', '--data-binary', '@p.jpg'], capture_output=True, text=True).stdout
         NOTAS['youtube_portada'] = 'ok' if '"items"' in t else 'FALLO ' + t[:200]
@@ -147,6 +173,8 @@ def main():
         if not e.get(k, k == 'instagram' and e.get('tipo') != 'clase'): continue
         try: res[k] = f(arg, e); print(k, 'OK', res[k])
         except Exception as x: res[k] = 'FALLO ' + str(x); print(k, 'FALLO', x)
+    for k in ('instagram', 'facebook', 'youtube'):
+        if k in res and not res[k].startswith('FALLO'): primer_comentario(k, e)
     res.update(NOTAS); print('portadas', NOTAS)
     cola.remove(e); hecho.append(res)
     # a failed network is tried again 20 min later, up to 3 times, only on the networks that failed (Instagram's 2207076 is often transient)
