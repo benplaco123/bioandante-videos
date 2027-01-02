@@ -174,5 +174,25 @@
   "portada": "mantenimiento-latam-portada.jpg",
   "texto": "¿Amaneces con la carpa armada? Tu cerebro estaba en revisión.\n\nCada noche hay de 3 a 5 erecciones en sueño REM y casi ni se notan. Una explicación: el locus coeruleus se apaga y deja de frenarlas. Quizá sirvan para llevar oxígeno al tejido.\n\nCerebro: BodyParts3D, CC BY 4.0\n#sueño #cuerpohumano",
   "comentario": "📄 De dónde salen los datos\n\n• De 3 a 5 por noche, en REM: Wang et al., PMID 35070824\n• El freno (explicación propuesta, aún se discute): Bancroft 2005, Journal of Endocrinology 186:411\n• El oxígeno (hipótesis): Montorsi y Oettel 2005, PMID 16422802\n\n🧠 Modelo del cerebro: BodyParts3D, © The Database Center for Life Science, CC BY 4.0"
+ },
+ {
+  "hora": "2027-01-02T11:09:00+01:00",
+  "titulo": "2026: supimos más de lo que entendemos",
+  "prueba": false,
+  "instagram": false,
+  "facebook": false,
+  "youtube": true,
+  "etiquetas": [
+   "ciencia",
+   "2026",
+   "biología",
+   "Artemis II",
+   "inteligencia artificial"
+  ],
+  "nombre": "hitos-2026-youtube",
+  "video": "hitos-2026-youtube.mp4",
+  "portada": "hitos-2026-youtube-portada.jpg",
+  "texto": "2026: el año en que supimos más de lo que entendemos.\n\nLetra pequeña:\n💧 SpudCell: estudio aún sin revisar.\n👂 OTOF: un solo tipo de sordera, ensayo pequeño.\n💊 Daraxonrasib: 13,2 meses de mediana frente a 6,7. No cura.\n∞ Riemann: sin publicar en revista. Lo firman un matemático de Anthropic y Claude, la IA con la que hago mis vídeos.\n\nImágenes ilustrativas. Fuentes y créditos, en comentarios.",
+  "comentario": "Fuentes: NASA · FDA · Regeneron · bioRxiv 10.64898/2026.07.01.735724 · Nature · IEEE Spectrum · CNBC.\nImágenes hechas con código. Tierra, Luna y planetas: mapas de la NASA. Naves: Clarence365 (CC BY 4.0). Cerebro y páncreas: BodyParts3D, © The Database Center for Life Science (CC BY 4.0). Oreja: escaneo de Lee Perry-Smith, Infinite-Realities (CC BY 3.0), modificado. Texturas: Gökay Aydoğan, glsl-studies (MIT) y Poly Haven (CC0)."
  }
 ]
