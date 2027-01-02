@@ -206,5 +206,25 @@
   "portada": "escaner-latam-portada.jpg",
   "texto": "¿Tomografía o resonancia? Abrimos las dos máquinas para que lo veas.\n\nUna gira y te dibuja en rebanadas con rayos X. La otra pone en fila el agua de tu cuerpo y escucha lo que responde.\n\nLa que te toca depende de lo que buscan. Los tumores son recreaciones.\n\nFuentes: NIBIB y RadiologyInfo. No reemplaza a tu médico.\n3D CC BY: BodyParts3D, HuBMAP. Escáneres: 3D Slicer.\n#tomografia #resonancia",
   "comentario": "Fuentes: NIBIB, RadiologyInfo, MedlinePlus, NHS y mriquestions.\nEn la resonancia, el tono de cada tejido cambia según cómo se haga el estudio: aquí la grasa se ve clara y el líquido, oscuro.\nTomografía de tórax (CTChest) y resonancia de cabeza (MRHead): datos de muestra de 3D Slicer (slicer.org). El nódulo del pulmón y el tumor del cerebro son recreaciones.\nÓrganos: BodyParts3D, © The Database Center for Life Science, CC BY 4.0; Visible Human / HuBMAP, CC BY 4.0 (modificados).\nSala y texturas: Poly Haven y ambientCG, CC0; glsl-studies, © 2026 Gökay Aydoğan, licencia MIT (adaptadas)."
+ },
+ {
+  "hora": "2027-01-10T21:03:00+01:00",
+  "titulo": "Pipeteo directo o inverso: cuándo usar cada uno",
+  "prueba": false,
+  "instagram": true,
+  "facebook": true,
+  "youtube": false,
+  "etiquetas": [
+   "pipeta",
+   "laboratorio",
+   "biotecnología",
+   "biología",
+   "ciencia"
+  ],
+  "nombre": "pipeteo-reel",
+  "video": "pipeteo-reel.mp4",
+  "portada": "pipeteo-reel-portada.jpg",
+  "texto": "Directo para lo que fluye, inverso para lo que se pega.\n\nUn líquido viscoso deja una película dentro de la punta, y esa película es volumen que pierdes. En inverso aspiras un poco de más: dispensas lo justo y lo que sobra se queda dentro.\n\n💬 Comenta PIPETA y sígueme: te mando la guía.\n\n📄 Sartorius y Thermo Fisher · 🧪 Pipeta 3D: Ruslan Abbasov, CC BY-SA 4.0\n#pipeta #laboratorio",
+  "comentario": "📄 Fuentes: guías de pipeteo directo e inverso de Sartorius y de Thermo Fisher Scientific. Interior de la pipeta: guía de Eppendorf y patente US9221046.\n\n🧪 Modelo 3D: «Mechanical Pipette», de Ruslan Abbasov (3DLab), CC BY-SA 4.0; modificado, y la versión modificada se comparte con la misma licencia. Sala y pared: Poly Haven (CC0). Líquidos, gotas y espuma: a partir de glsl-studies, © 2026 Gökay Aydoğan, licencia MIT."
  }
 ]
