@@ -174,5 +174,37 @@
   "portada": "mantenimiento-latam-portada.jpg",
   "texto": "¿Amaneces con la carpa armada? Tu cerebro estaba en revisión.\n\nCada noche hay de 3 a 5 erecciones en sueño REM y casi ni se notan. Una explicación: el locus coeruleus se apaga y deja de frenarlas. Quizá sirvan para llevar oxígeno al tejido.\n\nCerebro: BodyParts3D, CC BY 4.0\n#sueño #cuerpohumano",
   "comentario": "📄 De dónde salen los datos\n\n• De 3 a 5 por noche, en REM: Wang et al., PMID 35070824\n• El freno (explicación propuesta, aún se discute): Bancroft 2005, Journal of Endocrinology 186:411\n• El oxígeno (hipótesis): Montorsi y Oettel 2005, PMID 16422802\n\n🧠 Modelo del cerebro: BodyParts3D, © The Database Center for Life Science, CC BY 4.0"
+ },
+ {
+  "hora": "2027-01-05T20:45:00+01:00",
+  "titulo": "TAC y resonancia: por dentro no se parecen en nada 🧲",
+  "prueba": false,
+  "instagram": true,
+  "facebook": true,
+  "youtube": true,
+  "etiquetas": [
+   "biología",
+   "ciencia",
+   "TAC",
+   "resonancia magnética",
+   "salud"
+  ],
+  "nombre": "escaner",
+  "video": "escaner.mp4",
+  "portada": "escaner-portada.jpg",
+  "texto": "TAC y resonancia parecen iguales. Por dentro, no se parecen en nada.\n\nEl TAC mide cuánto frena tu cuerpo los rayos X. La resonancia escucha la señal que devuelve tu agua.\n\nNinguna es mejor: depende de qué haya que ver. Los tumores son recreaciones.\n\nFuentes: NIBIB y RadiologyInfo. No sustituye a tu médico.\n3D CC BY: BodyParts3D, HuBMAP. Escáneres: 3D Slicer.\n#resonancia #TAC",
+  "comentario": "Fuentes: NIBIB, RadiologyInfo, MedlinePlus, NHS y mriquestions.\nEl color de cada tejido en la resonancia cambia según cómo se haga la prueba: aquí, la grasa sale clara y el líquido oscuro.\nTAC de tórax (CTChest) y resonancia de cabeza (MRHead): datos de muestra de 3D Slicer (slicer.org). El bulto del pulmón y el tumor del cerebro son recreaciones.\nÓrganos: BodyParts3D, © The Database Center for Life Science, CC BY 4.0; Visible Human / HuBMAP, CC BY 4.0 (modificados).\nSala y texturas: Poly Haven y ambientCG, CC0; glsl-studies, © 2026 Gökay Aydoğan, licencia MIT (adaptadas)."
+ },
+ {
+  "hora": "2027-01-14T03:00:00+01:00",
+  "prueba": true,
+  "instagram": true,
+  "facebook": false,
+  "youtube": false,
+  "nombre": "escaner-latam",
+  "video": "escaner-latam.mp4",
+  "portada": "escaner-latam-portada.jpg",
+  "texto": "¿Tomografía o resonancia? Abrimos las dos máquinas para que lo veas.\n\nUna gira y te dibuja en rebanadas con rayos X. La otra pone en fila el agua de tu cuerpo y escucha lo que responde.\n\nLa que te toca depende de lo que buscan. Los tumores son recreaciones.\n\nFuentes: NIBIB y RadiologyInfo. No reemplaza a tu médico.\n3D CC BY: BodyParts3D, HuBMAP. Escáneres: 3D Slicer.\n#tomografia #resonancia",
+  "comentario": "Fuentes: NIBIB, RadiologyInfo, MedlinePlus, NHS y mriquestions.\nEn la resonancia, el tono de cada tejido cambia según cómo se haga el estudio: aquí la grasa se ve clara y el líquido, oscuro.\nTomografía de tórax (CTChest) y resonancia de cabeza (MRHead): datos de muestra de 3D Slicer (slicer.org). El nódulo del pulmón y el tumor del cerebro son recreaciones.\nÓrganos: BodyParts3D, © The Database Center for Life Science, CC BY 4.0; Visible Human / HuBMAP, CC BY 4.0 (modificados).\nSala y texturas: Poly Haven y ambientCG, CC0; glsl-studies, © 2026 Gökay Aydoğan, licencia MIT (adaptadas)."
  }
 ]
